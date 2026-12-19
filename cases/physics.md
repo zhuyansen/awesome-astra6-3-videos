@@ -1,6 +1,6 @@
 # Physics & materials
 
-31 works, 5 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+32 works, 5 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [Orange peel 3D with juice and pith strings](https://x.com/0xRhinoX/status/2132897817500786699) | — | — | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [Hexagon bouncing ball physics test](https://x.com/goodside/status/2131894788362486042) | — | — | [@goodside](https://x.com/goodside) | — |
 | [Jelly mandarin physics simulation](https://x.com/semichenkko/status/2131874689819521099) | — | Claude | [@semichenkko](https://x.com/semichenkko) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131874689819521099) |
+| [Browser tornado simulation](https://x.com/BlendiByl/status/2133409253071171844) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [Interactive liquid glass material effect](https://x.com/AmirMushich/status/2131825532946047164) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [8-string guitar physics engine](https://x.com/fuoeba/status/2132056565926740469) | — | — | [@fuoeba](https://x.com/fuoeba) | — |
 | [Shredded paper pieces reassembling on table](https://x.com/xiaoyuboi/status/2132731237018280024) | — | — | [@xiaoyuboi](https://x.com/xiaoyuboi) | — |

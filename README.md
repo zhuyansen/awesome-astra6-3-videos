@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **1654** works, each with 5,000+ views on the original post (260,089,731 in total); **178** are same-prompt comparisons against Claude, Gemini and others, and **300** include the prompt the creator shared (106 full prompts). Updated daily (last update: 2026-12-18).
+Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **1668** works, each with 5,000+ views on the original post (271,924,121 in total); **180** are same-prompt comparisons against Claude, Gemini and others, and **300** include the prompt the creator shared (106 full prompts). Updated daily (last update: 2026-12-19).
 
 Browse with covers that open the original video on X, one-click prompt copy and filters by category and rival model: **[jasonzhu.ai/en/prompts/gpt-6-3-astra](https://jasonzhu.ai/en/prompts/gpt-6-3-astra)**
 
@@ -21,14 +21,14 @@ Browse with covers that open the original video on X, one-click prompt copy and 
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (529) · [Animation & motion](#animation--motion) (405) · [Video editing](#video-editing) (161) · [Games](#games) (332) · [Physics & materials](#physics--materials) (31) · [Machines & cutaways](#machines--cutaways) (24) · [Simulations](#simulations) (50) · [Websites & UI](#websites--ui) (102) · [Vector drawings](#vector-drawings) (20)
+[3D scenes](#3d-scenes) (534) · [Animation & motion](#animation--motion) (407) · [Video editing](#video-editing) (161) · [Games](#games) (336) · [Physics & materials](#physics--materials) (32) · [Machines & cutaways](#machines--cutaways) (24) · [Simulations](#simulations) (52) · [Websites & UI](#websites--ui) (102) · [Vector drawings](#vector-drawings) (20)
 
 - **Reasoning effort** (only when the creator wrote it next to the model name; a post naming several counts for each): Max 18 · xhigh 11 · high 8 · medium 2 · low 1
-- **Compared with**: Claude 130 · Gemini 33 · GPT-6.2 / GPT-6 29 · DeepSeek 7 · Qwen 4 · Grok 4 · MiniMax 3 · Kimi 1 · Meta Muse 1
+- **Compared with**: Claude 131 · Gemini 35 · GPT-6.2 / GPT-6 29 · DeepSeek 7 · Qwen 4 · Grok 4 · MiniMax 3 · Kimi 1 · Meta Muse 1
 
 ## 3D scenes
 
-529 works · [full list](cases/scene3d.md)
+534 works · [full list](cases/scene3d.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Animation & motion
 
-405 works · [full list](cases/motion.md)
+407 works · [full list](cases/motion.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Games
 
-332 works · [full list](cases/game.md)
+336 works · [full list](cases/game.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Physics & materials
 
-31 works · [full list](cases/physics.md)
+32 works · [full list](cases/physics.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Simulations
 
-50 works · [full list](cases/sim.md)
+52 works · [full list](cases/sim.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -163,7 +163,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## What gets included
 
-- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-18). Screenshot-only posts are left out.
+- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-19). Screenshot-only posts are left out.
 - The creator's own text says GPT-6.3 Astra made it; a mention only inside a quoted post doesn't count, nor does Astra 6.3 doing a small part of the work. Only things it built in code and videos it edited are listed; clips straight out of Sora, Veo or Seedance are left out. Same-prompt comparisons are included.
 - Effort levels follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

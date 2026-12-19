@@ -1,6 +1,6 @@
 # Games
 
-332 works, 46 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+336 works, 46 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@
 | [Mecha flight game](https://x.com/op7418/status/2132077646934888751) | — | — | [@op7418](https://x.com/op7418) | — |
 | [Fayfa mountain racing game](https://x.com/NawafAi_/status/2132919590774816879) | — | — | [@NawafAi_](https://x.com/NawafAi_) | — |
 | [Playable 3D city game built from scratch](https://x.com/Arm4x/status/2132194769207992803) | — | — | [@Arm4x](https://x.com/Arm4x) | — |
+| [Chase-and-hide game demo](https://x.com/TamilTechOffici/status/2133456794785825132) | — | — | [@TamilTechOffici](https://x.com/TamilTechOffici) | — |
 | [Game built in Unreal Engine](https://x.com/_MaxBlade/status/2131582084250567106) | — | — | [@_MaxBlade](https://x.com/_MaxBlade) | — |
 | [Shibuya GTA-style open world game](https://x.com/SuguruKun_ai/status/2131953259095204072) | — | — | [@SuguruKun_ai](https://x.com/SuguruKun_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131953259095204072) |
 | [First-person shooter game and trailer](https://x.com/RezAIT00/status/2131490871396663501) | — | — | [@RezAIT00](https://x.com/RezAIT00) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131490871396663501) |
@@ -94,6 +95,7 @@
 | [Howl's Moving Castle inspired playable game](https://x.com/BlendiByl/status/2131625330167402954) | — | Claude | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [Polish old-town wild boar escape game](https://x.com/UsefulFactory/status/2132863648255070409) | — | — | [@UsefulFactory](https://x.com/UsefulFactory) | — |
 | [Super Robot Wars-style strategy game](https://x.com/ko_to_ba_no_aya/status/2133189510657908961) | — | — | [@ko_to_ba_no_aya](https://x.com/ko_to_ba_no_aya) | — |
+| [Twenty Thousand Leagues Under the Seas 3D browser game](https://x.com/rionaifantasy/status/2133578382357168607) | — | Claude, Gemini | [@rionaifantasy](https://x.com/rionaifantasy) | — |
 | [Four AIs playing TNT Run](https://x.com/noclipepe/status/2132097936095908077) | — | Claude, Gemini, Qwen | [@noclipepe](https://x.com/noclipepe) | — |
 | [Burnout-inspired browser racing game](https://x.com/OdinLovis/status/2132738320530919862) | — | — | [@OdinLovis](https://x.com/OdinLovis) | — |
 | [Playable 3D world of 1675 Lahore](https://x.com/hammadtariq/status/2132147300189479216) | — | — | [@hammadtariq](https://x.com/hammadtariq) | — |
@@ -111,8 +113,10 @@
 | [Realistic FPS game set in Buenos Aires](https://x.com/maxifirtman/status/2131550554119655506) | — | — | [@maxifirtman](https://x.com/maxifirtman) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131550554119655506) |
 | [Grocery store shopper training game](https://x.com/venturetwins/status/2132205251981877555) | — | — | [@venturetwins](https://x.com/venturetwins) | — |
 | [Browser-based 3D zombie game in Three.js](https://x.com/ElsiomX/status/2131721918780957134) | — | — | [@ElsiomX](https://x.com/ElsiomX) | — |
+| [First-person shooter demo set in a Cameroon village](https://x.com/AllanLomie/status/2133465725465510296) | — | — | [@AllanLomie](https://x.com/AllanLomie) | — |
 | [Game built in two minutes](https://x.com/nothoney77/status/2132317330134933951) | — | — | [@nothoney77](https://x.com/nothoney77) | — |
 | [Chess match between two AI-coded engines](https://x.com/vikasjkn/status/2133130880315162740) | — | Gemini | [@vikasjkn](https://x.com/vikasjkn) | — |
+| [Playable 3D endless runner lizard game](https://x.com/oguzsai/status/2133419415991377976) | — | Gemini | [@oguzsai](https://x.com/oguzsai) | — |
 | [Van Gogh scenes flight game](https://x.com/simonxxoo/status/2131821471932751977) | — | — | [@simonxxoo](https://x.com/simonxxoo) | — |
 | [Basketball game character model improvements](https://x.com/Burgess_33/status/2132144784114630675) | — | — | [@Burgess_33](https://x.com/Burgess_33) | — |
 | [Stormbreak Cove coastal par-3 golf hole](https://x.com/johnfurr538500/status/2131501203842371800) | — | — | [@johnfurr538500](https://x.com/johnfurr538500) | — |

@@ -1,6 +1,6 @@
 # 游戏
 
-共 332 个作品，其中 46 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 336 个作品，其中 46 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@
 | [机甲飞行游戏](https://x.com/op7418/status/2132077646934888751) | — | — | [@op7418](https://x.com/op7418) | — |
 | [费法山区赛车游戏](https://x.com/NawafAi_/status/2132919590774816879) | — | — | [@NawafAi_](https://x.com/NawafAi_) | — |
 | [从零构建的可玩 3D 城市游戏](https://x.com/Arm4x/status/2132194769207992803) | — | — | [@Arm4x](https://x.com/Arm4x) | — |
+| [躲避追逐游戏演示](https://x.com/TamilTechOffici/status/2133456794785825132) | — | — | [@TamilTechOffici](https://x.com/TamilTechOffici) | — |
 | [虚幻引擎制作的游戏](https://x.com/_MaxBlade/status/2131582084250567106) | — | — | [@_MaxBlade](https://x.com/_MaxBlade) | — |
 | [涩谷版 GTA 风格开放世界游戏](https://x.com/SuguruKun_ai/status/2131953259095204072) | — | — | [@SuguruKun_ai](https://x.com/SuguruKun_ai) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131953259095204072) |
 | [第一人称射击游戏与预告片](https://x.com/RezAIT00/status/2131490871396663501) | — | — | [@RezAIT00](https://x.com/RezAIT00) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131490871396663501) |
@@ -94,6 +95,7 @@
 | [受《哈尔的移动城堡》启发的可玩游戏](https://x.com/BlendiByl/status/2131625330167402954) | — | Claude | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [波兰老城躲避野猪游戏](https://x.com/UsefulFactory/status/2132863648255070409) | — | — | [@UsefulFactory](https://x.com/UsefulFactory) | — |
 | [机战风格战略游戏](https://x.com/ko_to_ba_no_aya/status/2133189510657908961) | — | — | [@ko_to_ba_no_aya](https://x.com/ko_to_ba_no_aya) | — |
+| [《海底两万里》3D 网页游戏](https://x.com/rionaifantasy/status/2133578382357168607) | — | Claude, Gemini | [@rionaifantasy](https://x.com/rionaifantasy) | — |
 | [四个 AI 对战 TNT Run 游戏](https://x.com/noclipepe/status/2132097936095908077) | — | Claude, Gemini, Qwen | [@noclipepe](https://x.com/noclipepe) | — |
 | [受火爆狂飙启发的浏览器赛车游戏](https://x.com/OdinLovis/status/2132738320530919862) | — | — | [@OdinLovis](https://x.com/OdinLovis) | — |
 | [可游玩的 1675 年拉合尔 3D 世界](https://x.com/hammadtariq/status/2132147300189479216) | — | — | [@hammadtariq](https://x.com/hammadtariq) | — |
@@ -111,8 +113,10 @@
 | [布宜诺斯艾利斯写实第一人称射击游戏](https://x.com/maxifirtman/status/2131550554119655506) | — | — | [@maxifirtman](https://x.com/maxifirtman) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131550554119655506) |
 | [超市采购员培训模拟游戏](https://x.com/venturetwins/status/2132205251981877555) | — | — | [@venturetwins](https://x.com/venturetwins) | — |
 | [基于 Three.js 的浏览器 3D 丧尸游戏](https://x.com/ElsiomX/status/2131721918780957134) | — | — | [@ElsiomX](https://x.com/ElsiomX) | — |
+| [喀麦隆村庄题材第一人称射击演示](https://x.com/AllanLomie/status/2133465725465510296) | — | — | [@AllanLomie](https://x.com/AllanLomie) | — |
 | [两分钟制作的小游戏](https://x.com/nothoney77/status/2132317330134933951) | — | — | [@nothoney77](https://x.com/nothoney77) | — |
 | [两款 AI 编写引擎的国际象棋对局](https://x.com/vikasjkn/status/2133130880315162740) | — | Gemini | [@vikasjkn](https://x.com/vikasjkn) | — |
+| [可玩的 3D 无尽跑酷蜥蜴游戏](https://x.com/oguzsai/status/2133419415991377976) | — | Gemini | [@oguzsai](https://x.com/oguzsai) | — |
 | [梵高画作场景飞行游戏](https://x.com/simonxxoo/status/2131821471932751977) | — | — | [@simonxxoo](https://x.com/simonxxoo) | — |
 | [篮球游戏角色模型 24 小时持续优化成果](https://x.com/Burgess_33/status/2132144784114630675) | — | — | [@Burgess_33](https://x.com/Burgess_33) | — |
 | [Stormbreak Cove 海岸三杆洞高尔夫](https://x.com/johnfurr538500/status/2131501203842371800) | — | — | [@johnfurr538500](https://x.com/johnfurr538500) | — |

@@ -1,11 +1,12 @@
 # Animation & motion
 
-405 works, 97 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+407 works, 97 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [OpenAI launch film](https://x.com/OpenAI/status/2131466959531442389) | — | GPT-6.2 / GPT-6 | [@OpenAI](https://x.com/OpenAI) | — |
 | [Disappearing dog optical illusion](https://x.com/UlisesDavid__/status/2132155810046242963) | — | — | [@UlisesDavid__](https://x.com/UlisesDavid__) | — |
+| [First-person Interstellar black hole sequence](https://x.com/coolish/status/2133449115992506742) | — | — | [@coolish](https://x.com/coolish) | — |
 | [Witch Hat Atelier scene in Blender](https://x.com/filicroval/status/2131738485178486833) | — | — | [@filicroval](https://x.com/filicroval) | — |
 | [Motion-defined bird optical illusion](https://x.com/altryne/status/2131510830248399006) | — | — | [@altryne](https://x.com/altryne) | — |
 | [Optical illusion where dog vanishes when paused](https://x.com/lgnacioduh/status/2132280887144575139) | — | — | [@lgnacioduh](https://x.com/lgnacioduh) | — |
@@ -84,6 +85,7 @@
 | [Higgsfield AI launch video](https://x.com/baran__robin/status/2131546810984603878) | — | — | [@baran__robin](https://x.com/baran__robin) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131546810984603878) |
 | [Time-symmetric 3D trefoil knot animation and score](https://x.com/VoidStateKate/status/2132133385216671928) | — | — | [@VoidStateKate](https://x.com/VoidStateKate) | — |
 | [Audio-reactive digital stage show](https://x.com/ShamiWeb3/status/2132659711673880915) | — | — | [@ShamiWeb3](https://x.com/ShamiWeb3) | — |
+| [VFX prototype recreated as game effects](https://x.com/kevin_t_ngo/status/2133594565752021034) | — | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [F1 cars battling in the rain at Spa](https://x.com/EpiphanyFall/status/2131694236802416728) | — | — | [@EpiphanyFall](https://x.com/EpiphanyFall) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131694236802416728) |
 | [City-scale spatial animation from code](https://x.com/JibrilQanqadar/status/2132188114567446657) | — | — | [@JibrilQanqadar](https://x.com/JibrilQanqadar) | — |
 | [Live2D-style character animation](https://x.com/manaimovie/status/2132469072839500277) | — | — | [@manaimovie](https://x.com/manaimovie) | — |

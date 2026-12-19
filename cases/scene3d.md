@@ -1,6 +1,6 @@
 # 3D scenes
 
-529 works, 112 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+534 works, 112 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -10,11 +10,13 @@
 | [Animated 3D scene built in Blender](https://x.com/wcaianime/status/2133280934900502541) | — | Claude | [@wcaianime](https://x.com/wcaianime) | — |
 | [3D reconstruction of Old Summer Palace](https://x.com/Khazix0918/status/2132275712455540912) | — | — | [@Khazix0918](https://x.com/Khazix0918) | — |
 | [Personalized psychedelic Blender simulation](https://x.com/creatine_cycle/status/2131916056247849321) | — | — | [@creatine_cycle](https://x.com/creatine_cycle) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131916056247849321) |
+| [3D San Francisco skyline with LiDAR terrain](https://x.com/TahsinAmio/status/2133626748017459411) | — | — | [@TahsinAmio](https://x.com/TahsinAmio) | — |
 | [Detailed 3D scene in Three.js](https://x.com/norio/status/2131707015533871262) | Max | — | [@norio](https://x.com/norio) | — |
 | [Space elevator 3D one-shot scene](https://x.com/Khazix0918/status/2132261867829821913) | — | — | [@Khazix0918](https://x.com/Khazix0918) | — |
 | [Montage of 3D scenes, a dungeon game and a UI redesign](https://x.com/davis7/status/2131482130106773628) | — | — | [@davis7](https://x.com/davis7) | — |
 | [Afterlight global illumination browser demo](https://x.com/Dimillian/status/2131676819099361417) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [3D Naruto village environment](https://x.com/EHuanglu/status/2132033447434895560) | — | — | [@EHuanglu](https://x.com/EHuanglu) | — |
+| [3D key model recreated from photos](https://x.com/skalskip92/status/2133621869232160816) | — | — | [@skalskip92](https://x.com/skalskip92) | — |
 | [House floor plan tool with 3D and walkthrough views](https://x.com/adrianabelarde/status/2131606865507414464) | — | — | [@adrianabelarde](https://x.com/adrianabelarde) | — |
 | [Sagrada Familia 144-year construction timelapse](https://x.com/krishnerkar/status/2131877531280347304) | — | — | [@krishnerkar](https://x.com/krishnerkar) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131877531280347304) |
 | [NES 3D engine prototype running on MMC5 hardware](https://x.com/benjedwards/status/2133306912720486587) | — | — | [@benjedwards](https://x.com/benjedwards) | — |
@@ -29,6 +31,7 @@
 | [3D game character MetaHuman refinement](https://x.com/AINetworkTech/status/2132153159888073077) | — | — | [@AINetworkTech](https://x.com/AINetworkTech) | — |
 | [Angle-dependent bouba-kiki 3D shape](https://x.com/archived_videos/status/2132519761770623444) | — | — | [@archived_videos](https://x.com/archived_videos) | — |
 | [Open-source 3D human anatomy editor](https://x.com/azakhary/status/2133222828396724334) | — | — | [@azakhary](https://x.com/azakhary) | — |
+| [Interactive human body atlas site](https://x.com/aarti_bagul/status/2133596927119986726) | — | — | [@aarti_bagul](https://x.com/aarti_bagul) | — |
 | [Rigged polar expedition character 3D model](https://x.com/shmopixbzn/status/2132580779712557136) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132580779712557136) |
 | [3D visual showcase](https://x.com/sysxplore/status/2132098149766623742) | — | — | [@sysxplore](https://x.com/sysxplore) | — |
 | [Interactive BMW 240i virtual car tour](https://x.com/renapiermarini/status/2132490511998988552) | — | — | [@renapiermarini](https://x.com/renapiermarini) | — |
@@ -84,6 +87,7 @@
 | [3D avatar generated in C++ from reference sheets](https://x.com/hajimetwi3/status/2132131703481360391) | — | — | [@hajimetwi3](https://x.com/hajimetwi3) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132131703481360391) |
 | [3D rendered scene](https://x.com/LexnLin/status/2131699257438540273) | — | — | [@LexnLin](https://x.com/LexnLin) | — |
 | [Synthetic human head 3D reconstruction and rigging](https://x.com/christofsalis/status/2133110248026386445) | — | — | [@christofsalis](https://x.com/christofsalis) | — |
+| [Blender-built 3D scene](https://x.com/amidaSawaguchi/status/2133590226287333747) | — | — | [@amidaSawaguchi](https://x.com/amidaSawaguchi) | — |
 | [Keychain CO2 sensor design](https://x.com/BackplaneWorks/status/2131511128861888772) | — | Claude | [@BackplaneWorks](https://x.com/BackplaneWorks) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131511128861888772) |
 | [TSMC 2nm chip fab POV walkthrough](https://x.com/0interestrates/status/2131570192144908325) | — | — | [@0interestrates](https://x.com/0interestrates) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131570192144908325) |
 | [Original Euston Station 3D model](https://x.com/chandraiyengar9/status/2131732308453454296) | — | — | [@chandraiyengar9](https://x.com/chandraiyengar9) | — |
@@ -113,6 +117,7 @@
 | [Konark Sun Temple 3D reconstruction](https://x.com/drishtadyumn/status/2131924902651507196) | — | — | [@drishtadyumn](https://x.com/drishtadyumn) | — |
 | [Snowplow train on the Soya Line](https://x.com/KanaWorks_AI/status/2131718284865405311) | — | Claude | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
 | [Photorealistic WebGL MIDI piano player](https://x.com/xueqiaoxu/status/2132955113333629352) | — | — | [@xueqiaoxu](https://x.com/xueqiaoxu) | — |
+| [Keyboard design build](https://x.com/ItakGol/status/2133416182422409299) | — | — | [@ItakGol](https://x.com/ItakGol) | — |
 | [Twin-crescent void sickle weapon model](https://x.com/shmopixbzn/status/2133306712731836852) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133306712731836852) |
 | [3D reconstruction of Along the River During the Qingming Festival](https://x.com/Khazix0918/status/2132283582483996773) | — | — | [@Khazix0918](https://x.com/Khazix0918) | — |
 | [Photorealistic lakeside sunset 3D scene in C++ and Metal](https://x.com/onofumi_AI/status/2131894163415421082) | — | — | [@onofumi_AI](https://x.com/onofumi_AI) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131894163415421082) |

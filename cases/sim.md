@@ -1,10 +1,12 @@
 # Simulations
 
-50 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+52 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Blackjack card prediction simulator](https://x.com/highrollers_xyz/status/2133572606758625764) | — | — | [@highrollers_xyz](https://x.com/highrollers_xyz) | — |
 | [Football match stats and pitch tracking from video](https://x.com/JoaMarrod1/status/2132161164578632078) | — | — | [@JoaMarrod1](https://x.com/JoaMarrod1) | — |
+| [3D UFO encounter reconstruction and simulation](https://x.com/everestchris6/status/2133607093362159773) | — | — | [@everestchris6](https://x.com/everestchris6) | — |
 | [ESP32 Wi-Fi wave motion detection system](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132056423597322548) |
 | [Tokyo subway simulator](https://x.com/Nameiseuforico/status/2131607966805823801) | — | — | [@Nameiseuforico](https://x.com/Nameiseuforico) | — |
 | [Immune cell signaling simulator](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131507984966504682) |

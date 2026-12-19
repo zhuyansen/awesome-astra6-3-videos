@@ -1,10 +1,12 @@
 # 模拟系统
 
-共 50 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 52 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [二十一点发牌预测模拟器](https://x.com/highrollers_xyz/status/2133572606758625764) | — | — | [@highrollers_xyz](https://x.com/highrollers_xyz) | — |
 | [基于足球视频的比赛数据与球场位置追踪](https://x.com/JoaMarrod1/status/2132161164578632078) | — | — | [@JoaMarrod1](https://x.com/JoaMarrod1) | — |
+| [UFO 目击事件 3D 重建与模拟](https://x.com/everestchris6/status/2133607093362159773) | — | — | [@everestchris6](https://x.com/everestchris6) | — |
 | [基于 ESP32 的 Wi-Fi 波动人体动作检测](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132056423597322548) |
 | [东京地铁模拟器](https://x.com/Nameiseuforico/status/2131607966805823801) | — | — | [@Nameiseuforico](https://x.com/Nameiseuforico) | — |
 | [免疫细胞信号传导模拟器](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131507984966504682) |

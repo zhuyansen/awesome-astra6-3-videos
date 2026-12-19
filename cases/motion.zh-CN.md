@@ -1,11 +1,12 @@
 # 动画与动效
 
-共 405 个作品，其中 97 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 407 个作品，其中 97 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [OpenAI 官方发布短片](https://x.com/OpenAI/status/2131466959531442389) | — | GPT-6.2 / GPT-6 | [@OpenAI](https://x.com/OpenAI) | — |
 | [暂停即消失的小狗视错觉](https://x.com/UlisesDavid__/status/2132155810046242963) | — | — | [@UlisesDavid__](https://x.com/UlisesDavid__) | — |
+| [第一人称《星际穿越》黑洞穿越序列](https://x.com/coolish/status/2133449115992506742) | — | — | [@coolish](https://x.com/coolish) | — |
 | [Blender 还原《尖帽子的魔法工坊》名场面](https://x.com/filicroval/status/2131738485178486833) | — | — | [@filicroval](https://x.com/filicroval) | — |
 | [运动轮廓消失小鸟视错觉](https://x.com/altryne/status/2131510830248399006) | — | — | [@altryne](https://x.com/altryne) | — |
 | [暂停时小狗消失的视错觉动画](https://x.com/lgnacioduh/status/2132280887144575139) | — | — | [@lgnacioduh](https://x.com/lgnacioduh) | — |
@@ -84,6 +85,7 @@
 | [Higgsfield AI 发布宣传视频](https://x.com/baran__robin/status/2131546810984603878) | — | — | [@baran__robin](https://x.com/baran__robin) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131546810984603878) |
 | [时间对称三维三叶结动画与原创配乐](https://x.com/VoidStateKate/status/2132133385216671928) | — | — | [@VoidStateKate](https://x.com/VoidStateKate) | — |
 | [音频响应式的数字舞台灯光秀](https://x.com/ShamiWeb3/status/2132659711673880915) | — | — | [@ShamiWeb3](https://x.com/ShamiWeb3) | — |
+| [将视频原型重制成游戏特效](https://x.com/kevin_t_ngo/status/2133594565752021034) | — | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [斯帕赛道雨中激战的 F1 赛车](https://x.com/EpiphanyFall/status/2131694236802416728) | — | — | [@EpiphanyFall](https://x.com/EpiphanyFall) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131694236802416728) |
 | [代码生成的城市尺度空间动画](https://x.com/JibrilQanqadar/status/2132188114567446657) | — | — | [@JibrilQanqadar](https://x.com/JibrilQanqadar) | — |
 | [Live2D 风格角色动画](https://x.com/manaimovie/status/2132469072839500277) | — | — | [@manaimovie](https://x.com/manaimovie) | — |

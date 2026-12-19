@@ -4,8 +4,8 @@
  "released": "2026-12-11T00:00:00Z",
  "inclusion_rule": "Original post by the creator, a video or GIF attached, >= 5000 views on that post, and the creator's own text says GPT-6.3 Astra built it in code or edited the video; same-prompt comparisons against other models included. Seeded on 2026-12-16 from the Claude 5.5 and Gemini 4 libraries. Later posts that embed another account's upload are excluded. A few posts outside these rules were added by hand (OpenAI's launch film, a platform account's shot, a post under the like threshold); they are listed under include in scripts/astra-prompts/data/curation.json.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-18T01:24:40.878Z",
- "updated_at": "2026-12-18T01:51:35.652Z",
+ "stats_checked_at": "2026-12-19T01:21:38.274Z",
+ "updated_at": "2026-12-19T01:41:15.938Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -182,6 +182,40 @@
    "views_checked_at": "2026-12-17T13:46:40.397Z",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133449115992506742",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "第一人称《星际穿越》黑洞穿越序列",
+    "en": "First-person Interstellar black hole sequence"
+   },
+   "creator": {
+    "handle": "coolish",
+    "name": "paulwei"
+   },
+   "original_post_url": "https://x.com/coolish/status/2133449115992506742",
+   "posted_at": "2026-12-17T06:28:01.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 4368,
+     "duration_seconds": 301,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133445522824556544/img/DEn9MW9ALT5UOFdF.jpg"
+    }
+   ],
+   "views": 5552011,
+   "likes": 11389,
+   "bookmarks": 5182,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -916,6 +950,40 @@
    "resources": []
   },
   {
+   "id": "2133626748017459411",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "基于激光雷达地形的 3D 旧金山天际线",
+    "en": "3D San Francisco skyline with LiDAR terrain"
+   },
+   "creator": {
+    "handle": "TahsinAmio",
+    "name": "Tahsin Amio"
+   },
+   "original_post_url": "https://x.com/TahsinAmio/status/2133626748017459411",
+   "posted_at": "2026-12-17T18:13:52.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 106,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133624988032978944/img/gQv0Q89Xvv8onE2C.jpg"
+    }
+   ],
+   "views": 1909862,
+   "likes": 4833,
+   "bookmarks": 2091,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131707015533871262",
    "category": "scene3d",
    "reasoning_effort": [
@@ -1315,6 +1383,42 @@
    "resources": []
   },
   {
+   "id": "2133621869232160816",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "根据照片重建的 3D 钥匙模型",
+    "en": "3D key model recreated from photos"
+   },
+   "creator": {
+    "handle": "skalskip92",
+    "name": "SkalskiP"
+   },
+   "original_post_url": "https://x.com/skalskip92/status/2133621869232160816",
+   "posted_at": "2026-12-17T17:54:29.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1350,
+     "duration_seconds": 16,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133621462372065280/img/YAth9mLzB6ZLVI4x.jpg"
+    }
+   ],
+   "views": 1169637,
+   "likes": 8563,
+   "bookmarks": 3627,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [
+    "Blender"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131606865507414464",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -1607,6 +1711,40 @@
    "resources": []
   },
   {
+   "id": "2133572606758625764",
+   "category": "sim",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "二十一点发牌预测模拟器",
+    "en": "Blackjack card prediction simulator"
+   },
+   "creator": {
+    "handle": "highrollers_xyz",
+    "name": "HighRollers Club"
+   },
+   "original_post_url": "https://x.com/highrollers_xyz/status/2133572606758625764",
+   "posted_at": "2026-12-17T14:38:43.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 44,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133572326704701440/img/L0WjkE0IZy_WyyBc.jpg"
+    }
+   ],
+   "views": 933262,
+   "likes": 524,
+   "bookmarks": 353,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132161164578632078",
    "category": "sim",
    "reasoning_effort": [],
@@ -1823,6 +1961,40 @@
     "Unreal Engine 5"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133607093362159773",
+   "category": "sim",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "UFO 目击事件 3D 重建与模拟",
+    "en": "3D UFO encounter reconstruction and simulation"
+   },
+   "creator": {
+    "handle": "everestchris6",
+    "name": "Chris"
+   },
+   "original_post_url": "https://x.com/everestchris6/status/2133607093362159773",
+   "posted_at": "2026-12-17T16:55:46.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1350,
+     "duration_seconds": 12,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133607071279124481/img/N0X5XNVhv5pp3VuP.jpg"
+    }
+   ],
+   "views": 858483,
+   "likes": 1621,
+   "bookmarks": 634,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -3306,6 +3478,40 @@
     "Three.js",
     "Nvidia NeDO"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133596927119986726",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "人体三维解剖图鉴网站",
+    "en": "Interactive human body atlas site"
+   },
+   "creator": {
+    "handle": "aarti_bagul",
+    "name": "Aarti Bagul"
+   },
+   "original_post_url": "https://x.com/aarti_bagul/status/2133596927119986726",
+   "posted_at": "2026-12-17T16:15:22.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 37,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133552425395240961/img/7R-Jq74jkF8DTmH6.jpg"
+    }
+   ],
+   "views": 477542,
+   "likes": 6071,
+   "bookmarks": 4725,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -8742,6 +8948,40 @@
    "resources": []
   },
   {
+   "id": "2133456794785825132",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "躲避追逐游戏演示",
+    "en": "Chase-and-hide game demo"
+   },
+   "creator": {
+    "handle": "TamilTechOffici",
+    "name": "TamilTech ( MrTT)"
+   },
+   "original_post_url": "https://x.com/TamilTechOffici/status/2133456794785825132",
+   "posted_at": "2026-12-17T06:58:32.000Z",
+   "language": "ta",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 3840,
+     "duration_seconds": 105,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133456556226449408/img/Ie6juuTBtoGxfBso.jpg"
+    }
+   ],
+   "views": 186612,
+   "likes": 1987,
+   "bookmarks": 999,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132964165874782597",
    "category": "physics",
    "reasoning_effort": [],
@@ -10214,6 +10454,42 @@
    "bookmarks": 390,
    "views_checked_at": "2026-12-16T09:07:28.082Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133590226287333747",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "用 Blender 制作的 3D 场景",
+    "en": "Blender-built 3D scene"
+   },
+   "creator": {
+    "handle": "amidaSawaguchi",
+    "name": "さわぐち"
+   },
+   "original_post_url": "https://x.com/amidaSawaguchi/status/2133590226287333747",
+   "posted_at": "2026-12-17T15:48:44.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1080,
+     "duration_seconds": 49,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133589583338393600/img/PVtof1CnNh1ojkUp.jpg"
+    }
+   ],
+   "views": 153485,
+   "likes": 1425,
+   "bookmarks": 441,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [
+    "Blender"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -12513,6 +12789,42 @@
    "resources": []
   },
   {
+   "id": "2133594565752021034",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "将视频原型重制成游戏特效",
+    "en": "VFX prototype recreated as game effects"
+   },
+   "creator": {
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo"
+   },
+   "original_post_url": "https://x.com/kevin_t_ngo/status/2133594565752021034",
+   "posted_at": "2026-12-17T16:05:59.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 816,
+     "duration_seconds": 21,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133592769004544001/img/iGPW4bUaKbnD7uKi.jpg"
+    }
+   ],
+   "views": 123717,
+   "likes": 2615,
+   "bookmarks": 2018,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [
+    "Meta Muse Video 2"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132149332870930449",
    "category": "game",
    "reasoning_effort": [],
@@ -13703,6 +14015,40 @@
    "resources": []
   },
   {
+   "id": "2133409253071171844",
+   "category": "physics",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "浏览器龙卷风模拟",
+    "en": "Browser tornado simulation"
+   },
+   "creator": {
+    "handle": "BlendiByl",
+    "name": "Blendi"
+   },
+   "original_post_url": "https://x.com/BlendiByl/status/2133409253071171844",
+   "posted_at": "2026-12-17T03:49:37.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 36,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133408974728781824/img/IapOz-p0nhGc6U0G.jpg"
+    }
+   ],
+   "views": 109958,
+   "likes": 1090,
+   "bookmarks": 684,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131825532946047164",
    "category": "physics",
    "reasoning_effort": [],
@@ -14200,6 +14546,51 @@
     "PowerShell"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133578382357168607",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude",
+    "gemini"
+   ],
+   "title": {
+    "zh": "《海底两万里》3D 网页游戏",
+    "en": "Twenty Thousand Leagues Under the Seas 3D browser game"
+   },
+   "creator": {
+    "handle": "rionaifantasy",
+    "name": "Rion Wu"
+   },
+   "original_post_url": "https://x.com/rionaifantasy/status/2133578382357168607",
+   "posted_at": "2026-12-17T15:01:40.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 88,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133561687924207616/img/3DgIhzlpTQoxLCUJ.jpg"
+    }
+   ],
+   "views": 105020,
+   "likes": 103,
+   "bookmarks": 39,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [
+    "Opus 5.6",
+    "Gemini 4 Neon",
+    "Tripo API",
+    "Nano Banana 3",
+    "GPT Image",
+    "Blender",
+    "Three.js"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -15087,6 +15478,40 @@
    "tools_reported": [
     "Three.js"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133416182422409299",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "键盘设计作品",
+    "en": "Keyboard design build"
+   },
+   "creator": {
+    "handle": "ItakGol",
+    "name": "Itamar Golan 🤓"
+   },
+   "original_post_url": "https://x.com/ItakGol/status/2133416182422409299",
+   "posted_at": "2026-12-17T04:17:09.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 22,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133416151757557760/img/67JCtOg4Agi1R4ev.jpg"
+    }
+   ],
+   "views": 94149,
+   "likes": 1135,
+   "bookmarks": 266,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -16978,6 +17403,44 @@
    "resources": []
   },
   {
+   "id": "2133465725465510296",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "喀麦隆村庄题材第一人称射击演示",
+    "en": "First-person shooter demo set in a Cameroon village"
+   },
+   "creator": {
+    "handle": "AllanLomie",
+    "name": "Allan Lomie"
+   },
+   "original_post_url": "https://x.com/AllanLomie/status/2133465725465510296",
+   "posted_at": "2026-12-17T07:34:01.000Z",
+   "language": "fr",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 190,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133464868569088000/img/uuerTaPw5qWJcYIj.jpg"
+    }
+   ],
+   "views": 81809,
+   "likes": 1265,
+   "bookmarks": 318,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [
+    "Three.js",
+    "fal",
+    "Unreal Engine"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131851686276956167",
    "category": "scene3d",
    "reasoning_effort": [
@@ -17486,6 +17949,49 @@
    "views_checked_at": "2026-12-17T07:03:20.238Z",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133419415991377976",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "gemini"
+   ],
+   "title": {
+    "zh": "可玩的 3D 无尽跑酷蜥蜴游戏",
+    "en": "Playable 3D endless runner lizard game"
+   },
+   "creator": {
+    "handle": "oguzsai",
+    "name": "Oguz 🪼"
+   },
+   "original_post_url": "https://x.com/oguzsai/status/2133419415991377976",
+   "posted_at": "2026-12-17T04:30:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 72,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133306168361582592/img/MJUFi9aKlpsKXadY.jpg"
+    }
+   ],
+   "views": 78843,
+   "likes": 245,
+   "bookmarks": 195,
+   "views_checked_at": "2026-12-19T01:21:38.274Z",
+   "tools_reported": [
+    "JavaScript",
+    "Three.js",
+    "WebGL 2",
+    "Web Audio API",
+    "Nano Banana",
+    "Gemini"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },

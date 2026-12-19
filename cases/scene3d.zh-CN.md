@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 529 个作品，其中 112 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 534 个作品，其中 112 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -10,11 +10,13 @@
 | [用 Blender 制作的 3D 动画场景](https://x.com/wcaianime/status/2133280934900502541) | — | Claude | [@wcaianime](https://x.com/wcaianime) | — |
 | [圆明园毁前三维复原](https://x.com/Khazix0918/status/2132275712455540912) | — | — | [@Khazix0918](https://x.com/Khazix0918) | — |
 | [基于个人特征的 Blender 迷幻视觉模拟](https://x.com/creatine_cycle/status/2131916056247849321) | — | — | [@creatine_cycle](https://x.com/creatine_cycle) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131916056247849321) |
+| [基于激光雷达地形的 3D 旧金山天际线](https://x.com/TahsinAmio/status/2133626748017459411) | — | — | [@TahsinAmio](https://x.com/TahsinAmio) | — |
 | [Three.js 精细 3D 场景](https://x.com/norio/status/2131707015533871262) | Max | — | [@norio](https://x.com/norio) | — |
 | [《流浪地球 2》太空电梯一镜到底 3D 场景](https://x.com/Khazix0918/status/2132261867829821913) | — | — | [@Khazix0918](https://x.com/Khazix0918) | — |
 | [3D 场景、地牢游戏与界面改版合集](https://x.com/davis7/status/2131482130106773628) | — | — | [@davis7](https://x.com/davis7) | — |
 | [Afterlight 全局光照浏览器演示](https://x.com/Dimillian/status/2131676819099361417) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [3D 火影忍者村落场景](https://x.com/EHuanglu/status/2132033447434895560) | — | — | [@EHuanglu](https://x.com/EHuanglu) | — |
+| [根据照片重建的 3D 钥匙模型](https://x.com/skalskip92/status/2133621869232160816) | — | — | [@skalskip92](https://x.com/skalskip92) | — |
 | [带 3D 与漫游视图的住宅户型图工具](https://x.com/adrianabelarde/status/2131606865507414464) | — | — | [@adrianabelarde](https://x.com/adrianabelarde) | — |
 | [圣家堂 144 年建造历程 3D 延时](https://x.com/krishnerkar/status/2131877531280347304) | — | — | [@krishnerkar](https://x.com/krishnerkar) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131877531280347304) |
 | [在 NES 硬件上运行的三维引擎原型](https://x.com/benjedwards/status/2133306912720486587) | — | — | [@benjedwards](https://x.com/benjedwards) | — |
@@ -29,6 +31,7 @@
 | [游戏 3D 角色 MetaHuman 级精细化调整](https://x.com/AINetworkTech/status/2132153159888073077) | — | — | [@AINetworkTech](https://x.com/AINetworkTech) | — |
 | [随视角变化的尖圆两态 3D 几何体](https://x.com/archived_videos/status/2132519761770623444) | — | — | [@archived_videos](https://x.com/archived_videos) | — |
 | [开源 3D 人体解剖编辑器](https://x.com/azakhary/status/2133222828396724334) | — | — | [@azakhary](https://x.com/azakhary) | — |
+| [人体三维解剖图鉴网站](https://x.com/aarti_bagul/status/2133596927119986726) | — | — | [@aarti_bagul](https://x.com/aarti_bagul) | — |
 | [极地探险队员绑定 3D 角色模型](https://x.com/shmopixbzn/status/2132580779712557136) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132580779712557136) |
 | [三维视觉作品展示](https://x.com/sysxplore/status/2132098149766623742) | — | — | [@sysxplore](https://x.com/sysxplore) | — |
 | [交互式宝马 240i 虚拟看车体验](https://x.com/renapiermarini/status/2132490511998988552) | — | — | [@renapiermarini](https://x.com/renapiermarini) | — |
@@ -84,6 +87,7 @@
 | [基于三视图用 C++生成的 3D 虚拟形象](https://x.com/hajimetwi3/status/2132131703481360391) | — | — | [@hajimetwi3](https://x.com/hajimetwi3) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132131703481360391) |
 | [3D 渲染场景](https://x.com/LexnLin/status/2131699257438540273) | — | — | [@LexnLin](https://x.com/LexnLin) | — |
 | [合成人头 3D 重建与表情绑定](https://x.com/christofsalis/status/2133110248026386445) | — | — | [@christofsalis](https://x.com/christofsalis) | — |
+| [用 Blender 制作的 3D 场景](https://x.com/amidaSawaguchi/status/2133590226287333747) | — | — | [@amidaSawaguchi](https://x.com/amidaSawaguchi) | — |
 | [钥匙扣二氧化碳传感器设计](https://x.com/BackplaneWorks/status/2131511128861888772) | — | Claude | [@BackplaneWorks](https://x.com/BackplaneWorks) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131511128861888772) |
 | [台积电 2nm 芯片工厂第一视角漫游](https://x.com/0interestrates/status/2131570192144908325) | — | — | [@0interestrates](https://x.com/0interestrates) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131570192144908325) |
 | [原尤斯顿车站三维建筑模型](https://x.com/chandraiyengar9/status/2131732308453454296) | — | — | [@chandraiyengar9](https://x.com/chandraiyengar9) | — |
@@ -113,6 +117,7 @@
 | [科纳克太阳神庙 3D 重建](https://x.com/drishtadyumn/status/2131924902651507196) | — | — | [@drishtadyumn](https://x.com/drishtadyumn) | — |
 | [宗谷本线除雪列车三维还原](https://x.com/KanaWorks_AI/status/2131718284865405311) | — | Claude | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
 | [可自动演奏 MIDI 的写实 3D 钢琴](https://x.com/xueqiaoxu/status/2132955113333629352) | — | — | [@xueqiaoxu](https://x.com/xueqiaoxu) | — |
+| [键盘设计作品](https://x.com/ItakGol/status/2133416182422409299) | — | — | [@ItakGol](https://x.com/ItakGol) | — |
 | [双月牙虚空镰刀模型](https://x.com/shmopixbzn/status/2133306712731836852) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133306712731836852) |
 | [三维重建《清明上河图》](https://x.com/Khazix0918/status/2132283582483996773) | — | — | [@Khazix0918](https://x.com/Khazix0918) | — |
 | [C++与 Metal 渲染的湖畔日落 3D 场景](https://x.com/onofumi_AI/status/2131894163415421082) | — | — | [@onofumi_AI](https://x.com/onofumi_AI) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131894163415421082) |

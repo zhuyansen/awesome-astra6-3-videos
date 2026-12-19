@@ -1,6 +1,6 @@
 # 物理与材质
 
-共 31 个作品，其中 5 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 32 个作品，其中 5 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [带果汁和白色筋络的橘子 3D 剥皮](https://x.com/0xRhinoX/status/2132897817500786699) | — | — | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [六边形弹球物理测试](https://x.com/goodside/status/2131894788362486042) | — | — | [@goodside](https://x.com/goodside) | — |
 | [果冻橘子物理模拟](https://x.com/semichenkko/status/2131874689819521099) | — | Claude | [@semichenkko](https://x.com/semichenkko) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131874689819521099) |
+| [浏览器龙卷风模拟](https://x.com/BlendiByl/status/2133409253071171844) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [交互式液态玻璃材质效果](https://x.com/AmirMushich/status/2131825532946047164) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [八弦吉他物理引擎](https://x.com/fuoeba/status/2132056565926740469) | — | — | [@fuoeba](https://x.com/fuoeba) | — |
 | [桌面碎纸片自动拼合还原](https://x.com/xiaoyuboi/status/2132731237018280024) | — | — | [@xiaoyuboi](https://x.com/xiaoyuboi) | — |
