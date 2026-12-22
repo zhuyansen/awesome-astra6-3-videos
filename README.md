@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **1668** works, each with 5,000+ views on the original post (271,924,121 in total); **180** are same-prompt comparisons against Claude, Gemini and others, and **300** include the prompt the creator shared (106 full prompts). Updated daily (last update: 2026-12-19).
+Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **1668** works, each with 5,000+ views on the original post (272,275,527 in total); **180** are same-prompt comparisons against Claude, Gemini and others, and **300** include the prompt the creator shared (106 full prompts). Updated daily (last update: 2026-12-22).
 
 Browse with covers that open the original video on X, one-click prompt copy and filters by category and rival model: **[jasonzhu.ai/en/prompts/gpt-6-3-astra](https://jasonzhu.ai/en/prompts/gpt-6-3-astra)**
 
@@ -163,7 +163,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## What gets included
 
-- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-19). Screenshot-only posts are left out.
+- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-21). Screenshot-only posts are left out.
 - The creator's own text says GPT-6.3 Astra made it; a mention only inside a quoted post doesn't count, nor does Astra 6.3 doing a small part of the work. Only things it built in code and videos it edited are listed; clips straight out of Sora, Veo or Seedance are left out. Same-prompt comparisons are included.
 - Effort levels follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

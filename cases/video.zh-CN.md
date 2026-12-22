@@ -107,8 +107,8 @@
 | [使用 CapCut 插件剪辑的材质光影视频](https://x.com/leilamakes/status/2132123571258622354) | — | — | [@leilamakes](https://x.com/leilamakes) | — |
 | [使用 CapCut 插件剪辑的 3D 场景运镜视频](https://x.com/oleosafra0/status/2132118816385851528) | — | — | [@oleosafra0](https://x.com/oleosafra0) | — |
 | [使用 CapCut 插件剪辑的环境细节视频](https://x.com/TahirAi786/status/2132118748429475976) | — | — | [@TahirAi786](https://x.com/TahirAi786) | — |
-| [发布会幕后视频剪辑](https://x.com/reach_vb/status/2131819093120471546) | — | — | [@reach_vb](https://x.com/reach_vb) | — |
 | [调用 Screen Studio 重剪产品视频](https://x.com/gengdaJ/status/2131611509314752754) | — | — | [@gengdaJ](https://x.com/gengdaJ) | — |
+| [发布会幕后视频剪辑](https://x.com/reach_vb/status/2131819093120471546) | — | — | [@reach_vb](https://x.com/reach_vb) | — |
 | [剪映插件节奏化动作剪辑](https://x.com/Marryclaire_AI/status/2131971600782381312) | — | — | [@Marryclaire_AI](https://x.com/Marryclaire_AI) | — |
 | [短视频剪辑](https://x.com/julia_coder_/status/2132275242236313689) | — | — | [@julia_coder_](https://x.com/julia_coder_) | — |
 | [首日反响集锦剪辑视频](https://x.com/argofowl/status/2131513920863232005) | — | — | [@argofowl](https://x.com/argofowl) | — |

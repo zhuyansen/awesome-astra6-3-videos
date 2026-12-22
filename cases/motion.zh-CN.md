@@ -199,8 +199,8 @@
 | [预测 OpenAI 发布会宣传片](https://x.com/DerekNee/status/2132536692590674200) | — | — | [@DerekNee](https://x.com/DerekNee) | — |
 | [90 年代至 2020 年代版《We Didn't Start the Fire》](https://x.com/krassenstein/status/2131755260008087793) | — | — | [@krassenstein](https://x.com/krassenstein) | — |
 | [虚构耳机品牌动态图形](https://x.com/ImozemhePeniel/status/2132738432178831655) | — | — | [@ImozemhePeniel](https://x.com/ImozemhePeniel) | — |
-| [产品新功能宣传视频](https://x.com/orca_build/status/2131533376985411757) | — | — | [@orca_build](https://x.com/orca_build) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131533376985411757) |
 | [兰亭序书法笔意逆向还原测试](https://x.com/nicekate8888/status/2131603301489864815) | xhigh | Claude, Gemini | [@nicekate8888](https://x.com/nicekate8888) | — |
+| [产品新功能宣传视频](https://x.com/orca_build/status/2131533376985411757) | — | — | [@orca_build](https://x.com/orca_build) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131533376985411757) |
 | [30 秒围棋宣传动画](https://x.com/playgoYuki/status/2132080604263145796) | — | — | [@playgoYuki](https://x.com/playgoYuki) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132080604263145796) |
 | [无动画库的纯代码动画](https://x.com/dhruvalgolakiya/status/2131506439990673917) | — | — | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | — |
 | [蒂蒙马斯 10 秒故事书风预告片](https://x.com/ykbh_/status/2132145803074650164) | — | — | [@ykbh_](https://x.com/ykbh_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132145803074650164) |
@@ -232,6 +232,7 @@
 | [程序化音效设计实验](https://x.com/benwerner/status/2132656191457440096) | — | — | [@benwerner](https://x.com/benwerner) | — |
 | [赛博朋克氛围音乐视频](https://x.com/alexwg/status/2132951782183915639) | — | — | [@alexwg](https://x.com/alexwg) | — |
 | [漫画分镜转 Blender 3D 动画](https://x.com/Majin_AppSheet/status/2132007418569609376) | — | Gemini | [@Majin_AppSheet](https://x.com/Majin_AppSheet) | — |
+| [动效设计短片](https://x.com/motion_so/status/2132323066671927525) | — | Claude | [@motion_so](https://x.com/motion_so) | — |
 | [暂停后小狗消失的视觉错觉动画](https://x.com/stuntech/status/2131983745024393304) | — | — | [@stuntech](https://x.com/stuntech) | — |
 | [Three.js 广州城市宣传片](https://x.com/berryxia/status/2132081178564071631) | — | — | [@berryxia](https://x.com/berryxia) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132081178564071631) |
 | [模型主题鬼畜剪辑视频](https://x.com/blueemi99/status/2131817670559625458) | — | Claude | [@blueemi99](https://x.com/blueemi99) | — |
@@ -242,7 +243,6 @@
 | [手游抽卡演出动画](https://x.com/haru_yanagi/status/2131695771280171098) | — | — | [@haru_yanagi](https://x.com/haru_yanagi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131695771280171098) |
 | [电影质感鲸鱼跃海动画](https://x.com/shenfanlaogou/status/2131492031495340195) | — | — | [@shenfanlaogou](https://x.com/shenfanlaogou) | — |
 | [反 AI 套路创意短片](https://x.com/HououinTyouma/status/2131948233928618213) | — | — | [@HououinTyouma](https://x.com/HououinTyouma) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131948233928618213) |
-| [动效设计短片](https://x.com/motion_so/status/2132323066671927525) | — | Claude | [@motion_so](https://x.com/motion_so) | — |
 | [动态图形视频](https://x.com/LexnLin/status/2132597714261098644) | — | — | [@LexnLin](https://x.com/LexnLin) | — |
 | [内蒙古宣传片](https://x.com/binghe/status/2132097700296610300) | — | Claude | [@binghe](https://x.com/binghe) | — |
 | [水主题魔性短视频](https://x.com/pleometric/status/2131516183631495586) | — | — | [@pleometric](https://x.com/pleometric) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131516183631495586) |
@@ -297,10 +297,10 @@
 | [C++ 渲染的 4K60 三维短片](https://x.com/chetaslua/status/2133054701587562979) | — | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [演奏自身配乐的城市天际线](https://x.com/musical_chemist/status/2131973662299594909) | — | — | [@musical_chemist](https://x.com/musical_chemist) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131973662299594909) |
 | [元素周期表歌曲动画](https://x.com/AdamHoltererer/status/2131486448477991309) | — | — | [@AdamHoltererer](https://x.com/AdamHoltererer) | — |
+| [人像拼贴风短片](https://x.com/kaulabs/status/2131879998101323951) | — | Claude | [@kaulabs](https://x.com/kaulabs) | — |
 | [视频剪辑 B-roll 画面](https://x.com/xin_pai88825/status/2132373737974743108) | — | — | [@xin_pai88825](https://x.com/xin_pai88825) | — |
 | [自我介绍动态图形视频](https://x.com/baran__robin/status/2131832887301329112) | — | — | [@baran__robin](https://x.com/baran__robin) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131832887301329112) |
 | [Blender 制作的定格风格 3D 黏土动画](https://x.com/ChrisGPT/status/2131497771006046484) | — | — | [@ChrisGPT](https://x.com/ChrisGPT) | — |
-| [人像拼贴风短片](https://x.com/kaulabs/status/2131879998101323951) | — | Claude | [@kaulabs](https://x.com/kaulabs) | — |
 | [奔跑的狼视错觉动画](https://x.com/alina_aalx/status/2131507408254169238) | — | — | [@alina_aalx](https://x.com/alina_aalx) | — |
 | [带变调夹与装饰音的哥伦比亚吉他曲](https://x.com/juancopi81/status/2131611519880139019) | — | — | [@juancopi81](https://x.com/juancopi81) | — |
 | [一键生成的动态图形设计](https://x.com/ZAKEditing/status/2132647986752541182) | — | Claude | [@ZAKEditing](https://x.com/ZAKEditing) | — |

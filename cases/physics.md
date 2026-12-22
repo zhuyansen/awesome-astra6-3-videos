@@ -24,8 +24,8 @@
 | [In-browser material simulator and animation](https://x.com/fnaif831/status/2132480526111928631) | — | — | [@fnaif831](https://x.com/fnaif831) | — |
 | [Deformable 3D soft-body physics in pure code](https://x.com/mansfieldrv6/status/2132187549338832960) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
 | [Animated illustration with mesh physics](https://x.com/bokusun_devjp/status/2132015452381667651) | — | — | [@bokusun_devjp](https://x.com/bokusun_devjp) | — |
-| [Bach music physical resonance simulation](https://x.com/mgeorgi/status/2131865585998876725) | — | — | [@mgeorgi](https://x.com/mgeorgi) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131865585998876725) |
 | [Jelly physics simulation](https://x.com/vib3coded/status/2131147010770100657) | — | Claude | [@vib3coded](https://x.com/vib3coded) | — |
+| [Bach music physical resonance simulation](https://x.com/mgeorgi/status/2131865585998876725) | — | — | [@mgeorgi](https://x.com/mgeorgi) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131865585998876725) |
 | [Smashable 3D world with sledgehammer](https://x.com/Lumen59408892/status/2132960170858910042) | — | — | [@Lumen59408892](https://x.com/Lumen59408892) | — |
 | [3D deformation test](https://x.com/ShadeLurk/status/2131823539322015758) | — | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
 | [Tokyo on a jelly island](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133164968040440050) |

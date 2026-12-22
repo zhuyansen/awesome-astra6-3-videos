@@ -24,8 +24,8 @@
 | [浏览器内的材质模拟器与动画](https://x.com/fnaif831/status/2132480526111928631) | — | — | [@fnaif831](https://x.com/fnaif831) | — |
 | [纯代码实现的可变形 3D 软体物理](https://x.com/mansfieldrv6/status/2132187549338832960) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
 | [带网格变形与物理演算的动态插画](https://x.com/bokusun_devjp/status/2132015452381667651) | — | — | [@bokusun_devjp](https://x.com/bokusun_devjp) | — |
-| [巴赫音乐物理共振模拟](https://x.com/mgeorgi/status/2131865585998876725) | — | — | [@mgeorgi](https://x.com/mgeorgi) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131865585998876725) |
 | [果冻物理模拟](https://x.com/vib3coded/status/2131147010770100657) | — | Claude | [@vib3coded](https://x.com/vib3coded) | — |
+| [巴赫音乐物理共振模拟](https://x.com/mgeorgi/status/2131865585998876725) | — | — | [@mgeorgi](https://x.com/mgeorgi) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131865585998876725) |
 | [可砸碎一切的 3D 世界](https://x.com/Lumen59408892/status/2132960170858910042) | — | — | [@Lumen59408892](https://x.com/Lumen59408892) | — |
 | [三维变形测试](https://x.com/ShadeLurk/status/2131823539322015758) | — | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
 | [果冻岛上的东京城](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133164968040440050) |

@@ -52,8 +52,8 @@
 | [GTA-style Three.js game with Blender models](https://x.com/kimmonismus/status/2131522912675156443) | — | — | [@kimmonismus](https://x.com/kimmonismus) | — |
 | [Tenochtitlan eagle flight browser game](https://x.com/eminimnim/status/2132952592451829777) | — | — | [@eminimnim](https://x.com/eminimnim) | — |
 | [Web-based single-player MOBA game](https://x.com/FuSheng_0306/status/2131583084319375585) | — | — | [@FuSheng_0306](https://x.com/FuSheng_0306) | — |
-| [Rick and Morty open-world fan game](https://x.com/konstipaulus/status/2133218342785720624) | — | — | [@konstipaulus](https://x.com/konstipaulus) | — |
 | [Samurai duel in a grass field](https://x.com/JamesMalsawm/status/2132317153068032435) | — | Claude | [@JamesMalsawm](https://x.com/JamesMalsawm) | — |
+| [Rick and Morty open-world fan game](https://x.com/konstipaulus/status/2133218342785720624) | — | — | [@konstipaulus](https://x.com/konstipaulus) | — |
 | [Tree Toppers game](https://x.com/JoshDaws/status/2131888120065069135) | — | — | [@JoshDaws](https://x.com/JoshDaws) | — |
 | [Minecraft clone](https://x.com/Angaisb_/status/2131488533055463558) | — | — | [@Angaisb_](https://x.com/Angaisb_) | — |
 | [Roblox Studio showcase games](https://x.com/rplzrplz/status/2131561585781174766) | — | — | [@rplzrplz](https://x.com/rplzrplz) | — |
@@ -73,6 +73,7 @@
 | [Motorcycle racing game](https://x.com/creative_wotaku/status/2131582370704920803) | — | — | [@creative_wotaku](https://x.com/creative_wotaku) | — |
 | [Driver game training stage remaster](https://x.com/m5aoi/status/2131827936475197532) | — | — | [@m5aoi](https://x.com/m5aoi) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131827936475197532) |
 | [Multiplayer cyberpunk city game with destruction](https://x.com/Grummz/status/2132241246118871444) | — | — | [@Grummz](https://x.com/Grummz) | — |
+| [Fishing boat navigating a night storm in Three.js](https://x.com/prasenx/status/2131815679796052441) | — | Claude | [@prasenx](https://x.com/prasenx) | — |
 | [1956 Hungarian Revolution game](https://x.com/bella_artur/status/2131719671632306414) | — | — | [@bella_artur](https://x.com/bella_artur) | — |
 | [Multiplayer giantess destruction arena game](https://x.com/gtsplayground/status/2131813319468302489) | — | — | [@gtsplayground](https://x.com/gtsplayground) | — |
 | [Motion-capture guided animations in custom game](https://x.com/kevinwhinnery/status/2132224135921054016) | — | — | [@kevinwhinnery](https://x.com/kevinwhinnery) | — |
@@ -81,7 +82,6 @@
 | [Flight game over ancient Rome](https://x.com/FessonAntoine/status/2133321947312541802) | — | GPT-6.2 / GPT-6 | [@FessonAntoine](https://x.com/FessonAntoine) | — |
 | [Racing game built in 30 minutes](https://x.com/asobodesign/status/2131564782721589423) | — | — | [@asobodesign](https://x.com/asobodesign) | — |
 | [Anime fighting game prototype](https://x.com/alexmmmmichael/status/2132511568579747850) | — | — | [@alexmmmmichael](https://x.com/alexmmmmichael) | — |
-| [Fishing boat navigating a night storm in Three.js](https://x.com/prasenx/status/2131815679796052441) | — | Claude | [@prasenx](https://x.com/prasenx) | — |
 | [Fortnite recreation in Assembly and C++](https://x.com/Amirobtw/status/2132634345580154882) | — | — | [@Amirobtw](https://x.com/Amirobtw) | — |
 | [Diablo-inspired 2D/3D hybrid game](https://x.com/MengTo/status/2132739210604171482) | — | — | [@MengTo](https://x.com/MengTo) | — |
 | [Two AI models' chess games and blunders](https://x.com/kamkmgamer/status/2132149332870930449) | — | Gemini | [@kamkmgamer](https://x.com/kamkmgamer) | — |
@@ -241,6 +241,7 @@
 | [3D game prototype with Suno music](https://x.com/guruten2012/status/2132680032493752459) | — | — | [@guruten2012](https://x.com/guruten2012) | — |
 | [LiDAR Three.js racing simulator](https://x.com/gherget/status/2132215183044902999) | — | — | [@gherget](https://x.com/gherget) | — |
 | [Multiplayer pod racing game](https://x.com/MelihKarakelle/status/2131783967187890384) | — | — | [@MelihKarakelle](https://x.com/MelihKarakelle) | — |
+| [Procedural 3D open-world city game in HTML](https://x.com/RezAIT00/status/2132096974149104007) | — | Claude | [@RezAIT00](https://x.com/RezAIT00) | — |
 | [Powered-up hamster game](https://x.com/Kopa_AIgame/status/2131484188713078818) | — | — | [@Kopa_AIgame](https://x.com/Kopa_AIgame) | — |
 | [Horror game opening sequence](https://x.com/dhruvalgolakiya/status/2132906256667144297) | — | Claude | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | — |
 | [Minecraft clone in browser](https://x.com/RezAIT00/status/2131483644208496761) | — | — | [@RezAIT00](https://x.com/RezAIT00) | — |
@@ -250,9 +251,8 @@
 | [Trickcal mini-game collection prototype](https://x.com/kouroid/status/2132031088507941244) | — | — | [@kouroid](https://x.com/kouroid) | — |
 | [GTA-style game set in Guadalajara](https://x.com/elcerebrohabla/status/2132638573346374078) | — | Claude | [@elcerebrohabla](https://x.com/elcerebrohabla) | — |
 | [Dragon Ball Z inspired 3D fighting game](https://x.com/ZryMiller/status/2131918853018144772) | — | — | [@ZryMiller](https://x.com/ZryMiller) | — |
-| [Procedural 3D open-world city game in HTML](https://x.com/RezAIT00/status/2132096974149104007) | — | Claude | [@RezAIT00](https://x.com/RezAIT00) | — |
-| [Godspeed rhythm-action skating game](https://x.com/AIandDesign/status/2132262707709751618) | — | — | [@AIandDesign](https://x.com/AIandDesign) | — |
 | [1v1 MW2 sniper bot coding match](https://x.com/vtroc7/status/2131498365745783110) | — | Claude | [@vtroc7](https://x.com/vtroc7) | — |
+| [Godspeed rhythm-action skating game](https://x.com/AIandDesign/status/2132262707709751618) | — | — | [@AIandDesign](https://x.com/AIandDesign) | — |
 | [Isometric tactical SRPG demo](https://x.com/souhiro_meem_ch/status/2132744669335609481) | — | — | [@souhiro_meem_ch](https://x.com/souhiro_meem_ch) | — |
 | [Playable 3D Efteling water ride](https://x.com/Brianelvio/status/2133118711401783502) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [OVERSLOP roguelike FPS browser game](https://x.com/nater02/status/2132513214852456497) | — | — | [@nater02](https://x.com/nater02) | — |

@@ -199,8 +199,8 @@
 | [Predicted OpenAI launch film](https://x.com/DerekNee/status/2132536692590674200) | — | — | [@DerekNee](https://x.com/DerekNee) | — |
 | [90s to 2020s version of We Didn't Start the Fire](https://x.com/krassenstein/status/2131755260008087793) | — | — | [@krassenstein](https://x.com/krassenstein) | — |
 | [Fictional earbuds brand motion graphics](https://x.com/ImozemhePeniel/status/2132738432178831655) | — | — | [@ImozemhePeniel](https://x.com/ImozemhePeniel) | — |
-| [Product feature promo video](https://x.com/orca_build/status/2131533376985411757) | — | — | [@orca_build](https://x.com/orca_build) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131533376985411757) |
 | [Calligraphy stroke reconstruction test](https://x.com/nicekate8888/status/2131603301489864815) | xhigh | Claude, Gemini | [@nicekate8888](https://x.com/nicekate8888) | — |
+| [Product feature promo video](https://x.com/orca_build/status/2131533376985411757) | — | — | [@orca_build](https://x.com/orca_build) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131533376985411757) |
 | [30-second Go promotional animation](https://x.com/playgoYuki/status/2132080604263145796) | — | — | [@playgoYuki](https://x.com/playgoYuki) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132080604263145796) |
 | [Pure code animation without libraries](https://x.com/dhruvalgolakiya/status/2131506439990673917) | — | — | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | — |
 | [Timun Mas 10-second storybook teaser](https://x.com/ykbh_/status/2132145803074650164) | — | — | [@ykbh_](https://x.com/ykbh_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132145803074650164) |
@@ -232,6 +232,7 @@
 | [Procedural sound design experiment](https://x.com/benwerner/status/2132656191457440096) | — | — | [@benwerner](https://x.com/benwerner) | — |
 | [Cyberpunk ambient music video](https://x.com/alexwg/status/2132951782183915639) | — | — | [@alexwg](https://x.com/alexwg) | — |
 | [3D animation from comic storyboard](https://x.com/Majin_AppSheet/status/2132007418569609376) | — | Gemini | [@Majin_AppSheet](https://x.com/Majin_AppSheet) | — |
+| [Motion design piece](https://x.com/motion_so/status/2132323066671927525) | — | Claude | [@motion_so](https://x.com/motion_so) | — |
 | [Optical illusion where dog vanishes on pause](https://x.com/stuntech/status/2131983745024393304) | — | — | [@stuntech](https://x.com/stuntech) | — |
 | [Guangzhou city promo video in Three.js](https://x.com/berryxia/status/2132081178564071631) | — | — | [@berryxia](https://x.com/berryxia) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132081178564071631) |
 | [Self-referential brainrot video edit](https://x.com/blueemi99/status/2131817670559625458) | — | Claude | [@blueemi99](https://x.com/blueemi99) | — |
@@ -242,7 +243,6 @@
 | [Social game gacha pull animation](https://x.com/haru_yanagi/status/2131695771280171098) | — | — | [@haru_yanagi](https://x.com/haru_yanagi) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131695771280171098) |
 | [Cinematic breaching whale animation](https://x.com/shenfanlaogou/status/2131492031495340195) | — | — | [@shenfanlaogou](https://x.com/shenfanlaogou) | — |
 | [Least AI-slop video](https://x.com/HououinTyouma/status/2131948233928618213) | — | — | [@HououinTyouma](https://x.com/HououinTyouma) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131948233928618213) |
-| [Motion design piece](https://x.com/motion_so/status/2132323066671927525) | — | Claude | [@motion_so](https://x.com/motion_so) | — |
 | [Motion graphics video](https://x.com/LexnLin/status/2132597714261098644) | — | — | [@LexnLin](https://x.com/LexnLin) | — |
 | [Inner Mongolia promotional video](https://x.com/binghe/status/2132097700296610300) | — | Claude | [@binghe](https://x.com/binghe) | — |
 | [Water-themed brainrot video](https://x.com/pleometric/status/2131516183631495586) | — | — | [@pleometric](https://x.com/pleometric) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131516183631495586) |
@@ -297,10 +297,10 @@
 | [C++ rendered 4K60 3D film](https://x.com/chetaslua/status/2133054701587562979) | — | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [City skyline playing its own soundtrack](https://x.com/musical_chemist/status/2131973662299594909) | — | — | [@musical_chemist](https://x.com/musical_chemist) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131973662299594909) |
 | [Periodic table song animation](https://x.com/AdamHoltererer/status/2131486448477991309) | — | — | [@AdamHoltererer](https://x.com/AdamHoltererer) | — |
+| [Collage-style portrait video](https://x.com/kaulabs/status/2131879998101323951) | — | Claude | [@kaulabs](https://x.com/kaulabs) | — |
 | [B-roll video editing clips](https://x.com/xin_pai88825/status/2132373737974743108) | — | — | [@xin_pai88825](https://x.com/xin_pai88825) | — |
 | [Self-introduction motion graphics video](https://x.com/baran__robin/status/2131832887301329112) | — | — | [@baran__robin](https://x.com/baran__robin) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131832887301329112) |
 | [Stop-motion style 3D claymation in Blender](https://x.com/ChrisGPT/status/2131497771006046484) | — | — | [@ChrisGPT](https://x.com/ChrisGPT) | — |
-| [Collage-style portrait video](https://x.com/kaulabs/status/2131879998101323951) | — | Claude | [@kaulabs](https://x.com/kaulabs) | — |
 | [Running wolf optical illusion](https://x.com/alina_aalx/status/2131507408254169238) | — | — | [@alina_aalx](https://x.com/alina_aalx) | — |
 | [Colombian guitar piece with capo and ornaments](https://x.com/juancopi81/status/2131611519880139019) | — | — | [@juancopi81](https://x.com/juancopi81) | — |
 | [One-shot motion design sequence](https://x.com/ZAKEditing/status/2132647986752541182) | — | Claude | [@ZAKEditing](https://x.com/ZAKEditing) | — |
