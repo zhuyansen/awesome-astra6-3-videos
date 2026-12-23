@@ -1,6 +1,6 @@
 # Simulations
 
-52 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+59 works, 9 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -17,7 +17,9 @@
 | [Robot pianist RL simulation](https://x.com/wengmister/status/2132000448815190220) | — | — | [@wengmister](https://x.com/wengmister) | — |
 | [1:1 Paris Métro simulation with live data](https://x.com/Dimillian/status/2131480908460957867) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [Procedurally generated evolving fantasy city](https://x.com/emollick/status/2131471744556802165) | — | GPT-6.2 / GPT-6 | [@emollick](https://x.com/emollick) | — |
+| [Browser 3D Earth flight simulator](https://x.com/gofelixpy/status/2133190770429673736) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
 | [Sound of Math audiovisualizer](https://x.com/ailker/status/2132166573490077993) | — | — | [@ailker](https://x.com/ailker) | — |
+| [Iowa vs. Tennessee game simulation animation](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133230186883609075) |
 | [Artificial life simulation in pure code](https://x.com/gokayfem/status/2131840435026821544) | — | — | [@gokayfem](https://x.com/gokayfem) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131840435026821544) |
 | [3D model train simulator in garage](https://x.com/MatthewBerman/status/2131479836329963803) | — | — | [@MatthewBerman](https://x.com/MatthewBerman) | — |
 | [Overnight driving simulator](https://x.com/wsn0672/status/2132361712733171934) | — | — | [@wsn0672](https://x.com/wsn0672) | — |
@@ -26,6 +28,7 @@
 | [Browser-based global flight simulator](https://x.com/gofelixpy/status/2132050455282974891) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
 | [Web-based flight simulator](https://x.com/bardia_safari/status/2132258077357334854) | — | — | [@bardia_safari](https://x.com/bardia_safari) | — |
 | [Umeda underground dungeon navigation](https://x.com/sumihiro/status/2132627814503661784) | — | — | [@sumihiro](https://x.com/sumihiro) | — |
+| [3D cardiac ultrasound simulator](https://x.com/olachancemd/status/2133254422285443299) | — | — | [@olachancemd](https://x.com/olachancemd) | — |
 | [1993 football goal 3D tactical simulation](https://x.com/Talsiach/status/2132014938051035313) | — | — | [@Talsiach](https://x.com/Talsiach) | — |
 | [DDR RAM PCB routing comparison](https://x.com/seveibar/status/2131565328648073414) | high | Claude | [@seveibar](https://x.com/seveibar) | — |
 | [3v3 soccer AI training simulation](https://x.com/nickbaumann_/status/2131796222448894131) | — | — | [@nickbaumann_](https://x.com/nickbaumann_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131796222448894131) |
@@ -33,6 +36,7 @@
 | [Magnetic levitation system simulation](https://x.com/irinatoxi/status/2131683537866600706) | — | — | [@irinatoxi](https://x.com/irinatoxi) | — |
 | [Drinking 15 beers simulation in Blender](https://x.com/creatine_cycle/status/2132215480740122924) | — | — | [@creatine_cycle](https://x.com/creatine_cycle) | — |
 | [Industrial digital twin dashboard](https://x.com/leo114119/status/2131581051671859606) | — | — | [@leo114119](https://x.com/leo114119) | — |
+| [Buenos Aires 3D public transit simulator](https://x.com/0xBizk/status/2133294157292523657) | — | — | [@0xBizk](https://x.com/0xBizk) | — |
 | [Browser-based URSim robot simulator](https://x.com/neka_nat/status/2132465326906609964) | — | — | [@neka_nat](https://x.com/neka_nat) | — |
 | [Browser-based welding tool path simulation](https://x.com/JulianFried/status/2131577603496837252) | — | — | [@JulianFried](https://x.com/JulianFried) | — |
 | [Battle of the Somme artillery barrage simulation](https://x.com/john__allard/status/2131896385876439300) | — | Claude, GPT-6.2 / GPT-6 | [@john__allard](https://x.com/john__allard) | — |
@@ -40,6 +44,7 @@
 | [Browser-based 3D city with 10,000 agents](https://x.com/real_n3o/status/2132290447422931208) | — | — | [@real_n3o](https://x.com/real_n3o) | — |
 | [Real-to-sim robot hand reconstruction in MuJoCo](https://x.com/MattStr10050461/status/2131831037127008753) | — | — | [@MattStr10050461](https://x.com/MattStr10050461) | — |
 | [Mexico Beach Hurricane Michael simulation](https://x.com/PettusWX/status/2131596322247528944) | — | — | [@PettusWX](https://x.com/PettusWX) | — |
+| [Steelmaking simulator](https://x.com/ootamato/status/2133500941227966641) | — | — | [@ootamato](https://x.com/ootamato) | — |
 | [Tibo Conway's Game of Life](https://x.com/UFO2002616/status/2132527776142070009) | — | — | [@UFO2002616](https://x.com/UFO2002616) | — |
 | [Interactive 3D football VAR simulator](https://x.com/mustafaergisi/status/2131718046620492186) | — | — | [@mustafaergisi](https://x.com/mustafaergisi) | — |
 | [Mechatronics skills competition simulator](https://x.com/lorenics_ceo/status/2131632253126205671) | — | — | [@lorenics_ceo](https://x.com/lorenics_ceo) | — |
@@ -52,7 +57,9 @@
 | [Battle of Sekigahara 3D simulation](https://x.com/tomiyasu16/status/2131950039425745268) | — | — | [@tomiyasu16](https://x.com/tomiyasu16) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131950039425745268) |
 | [8-story building MEP clash simulation](https://x.com/HamidoAI1/status/2132432771851169902) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Hyper-realistic bee simulator in Three.js](https://x.com/vi4m/status/2131500383638012031) | — | — | [@vi4m](https://x.com/vi4m) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131500383638012031) |
+| [Interactive 3D GIS food bank site selection](https://x.com/kyle_e_walker/status/2133222029163987019) | — | — | [@kyle_e_walker](https://x.com/kyle_e_walker) | — |
 | [Crowd simulation inside a high-rise tower](https://x.com/dreamwieber/status/2131583766497996974) | — | — | [@dreamwieber](https://x.com/dreamwieber) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131583766497996974) |
+| [Browser tree and root growth simulator](https://x.com/BlendiByl/status/2133296032381595867) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [Miso desktop pet neural net cat](https://x.com/0interestrates/status/2131960796792099179) | — | — | [@0interestrates](https://x.com/0interestrates) | — |
 | [Big Bang CUDA simulation](https://x.com/leodev/status/2131476360766075333) | — | — | [@leodev](https://x.com/leodev) | — |
 | [MuJoCo robotics simulation environments](https://x.com/jasonkimvc/status/2132697519956119763) | — | — | [@jasonkimvc](https://x.com/jasonkimvc) | — |

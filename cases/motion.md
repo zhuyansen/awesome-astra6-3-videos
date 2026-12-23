@@ -1,6 +1,6 @@
 # Animation & motion
 
-407 works, 97 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+417 works, 97 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -127,12 +127,14 @@
 | [Beal's conjecture explained and visualized](https://x.com/amakirr/status/2132798680105373883) | — | — | [@amakirr](https://x.com/amakirr) | — |
 | [Top Gun Maverick shot-for-shot recreation](https://x.com/Flinzu/status/2132222291660677436) | — | — | [@Flinzu](https://x.com/Flinzu) | — |
 | [Direct output showcase](https://x.com/ZhaoZhaovfbc/status/2132029834578759906) | — | — | [@ZhaoZhaovfbc](https://x.com/ZhaoZhaovfbc) | — |
+| [Jujutsu Kaisen scene animation in code and Blender](https://x.com/wcaianime/status/2133656021084295585) | — | — | [@wcaianime](https://x.com/wcaianime) | — |
 | [Persistent mode promo video](https://x.com/LexnLin/status/2131512792993943833) | — | — | [@LexnLin](https://x.com/LexnLin) | — |
 | [Seven-city procedural world short film](https://x.com/victornunez/status/2132176760989233366) | — | — | [@victornunez](https://x.com/victornunez) | — |
 | [Recreated short video effect from reference](https://x.com/philvv9/status/2132017566906556863) | — | — | [@philvv9](https://x.com/philvv9) | — |
 | [AI-slop parody video](https://x.com/simonw/status/2131776958002573772) | — | — | [@simonw](https://x.com/simonw) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131776958002573772) |
 | [Physics of a warp drive educational video](https://x.com/Dr_Singularity/status/2131706881626526128) | — | — | [@Dr_Singularity](https://x.com/Dr_Singularity) | — |
 | [Juliane Koepcke survival story animation](https://x.com/devpedrolive/status/2131506479937343527) | — | — | [@devpedrolive](https://x.com/devpedrolive) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131506479937343527) |
+| [Music-synced motion graphics CASCADE](https://x.com/super_bonochin/status/2133462329170055598) | — | Claude | [@super_bonochin](https://x.com/super_bonochin) | — |
 | [One-shot product advertisement](https://x.com/Henrik_wes/status/2132239322615030190) | — | — | [@Henrik_wes](https://x.com/Henrik_wes) | — |
 | [Steam train cinematic in snowy mountains](https://x.com/lucian__03/status/2131791889229832693) | — | — | [@lucian__03](https://x.com/lucian__03) | — |
 | [Three.js vs C++ audio-visual animation](https://x.com/agi_aibusi/status/2131618129122136156) | — | — | [@agi_aibusi](https://x.com/agi_aibusi) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131618129122136156) |
@@ -146,12 +148,14 @@
 | [Code-driven YouTube explainer animations](https://x.com/AveryRunsAI/status/2132042866725695689) | — | Claude | [@AveryRunsAI](https://x.com/AveryRunsAI) | — |
 | [Fern-style 3D documentary animation](https://x.com/finnardley/status/2132406215174975870) | — | — | [@finnardley](https://x.com/finnardley) | — |
 | [3D animated short film](https://x.com/pvncher/status/2131468714155622405) | — | — | [@pvncher](https://x.com/pvncher) | — |
+| [3D animated walking creature](https://x.com/mKLAPPEREN_/status/2133483783529615777) | — | — | [@mKLAPPEREN_](https://x.com/mKLAPPEREN_) | — |
 | [Table tennis rally reconstructed from audio](https://x.com/YijiaHE1019/status/2131745854919004254) | — | — | [@YijiaHE1019](https://x.com/YijiaHE1019) | — |
 | [Persona-style rap music video](https://x.com/nayuengin/status/2131599928623341618) | — | — | [@nayuengin](https://x.com/nayuengin) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131599928623341618) |
 | [Ankara sounds and colors interactive piece](https://x.com/ubeyithatipzade/status/2132875765448352052) | — | — | [@ubeyithatipzade](https://x.com/ubeyithatipzade) | — |
 | [Product promo video for Zentor](https://x.com/Zentor_AI/status/2132509310559359093) | — | — | [@Zentor_AI](https://x.com/Zentor_AI) | — |
 | [Fan music video animation](https://x.com/mikonsukey/status/2132421841788502080) | — | — | [@mikonsukey](https://x.com/mikonsukey) | — |
 | [Orca and iceberg animated film](https://x.com/EnvolDev/status/2131848564389109886) | Max / xhigh / high / medium | — | [@EnvolDev](https://x.com/EnvolDev) | — |
+| [Open-source library of 64 reusable 3D hand animations](https://x.com/kevin_t_ngo/status/2133386894805475346) | — | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [Fern-style 3D documentary video](https://x.com/caesarscales/status/2132442932301205860) | — | — | [@caesarscales](https://x.com/caesarscales) | — |
 | [Motion-defined whale illusion](https://x.com/vctbtc/status/2131644814982885496) | — | — | [@vctbtc](https://x.com/vctbtc) | — |
 | [Live2D anime character animation](https://x.com/misakagogogo/status/2131693062883881127) | — | — | [@misakagogogo](https://x.com/misakagogogo) | — |
@@ -162,6 +166,7 @@
 | [Code-edited music video](https://x.com/midori_tatsuta/status/2132086464129446262) | — | Claude | [@midori_tatsuta](https://x.com/midori_tatsuta) | — |
 | [Particle-only animation clips](https://x.com/krypto_wurfel/status/2132154712849842522) | — | — | [@krypto_wurfel](https://x.com/krypto_wurfel) | — |
 | [Goblin and lightning warrior Blender animation](https://x.com/defimeron/status/2132590341232509145) | — | — | [@defimeron](https://x.com/defimeron) | — |
+| [Five-minute C++ generated video](https://x.com/davelee/status/2133596196325474775) | — | — | [@davelee](https://x.com/davelee) | — |
 | [How an AI sees the world, built from scratch](https://x.com/amritwt/status/2131607820596613532) | — | — | [@amritwt](https://x.com/amritwt) | — |
 | [3D drone FOV flight animation](https://x.com/JustinGorya/status/2131511504440619425) | — | — | [@JustinGorya](https://x.com/JustinGorya) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131511504440619425) |
 | [3D animated pelican cycling through eras](https://x.com/lanshu/status/2131512729165017433) | — | Claude, Gemini | [@lanshu](https://x.com/lanshu) | — |
@@ -183,12 +188,14 @@
 | [91-cut motion graphics music video](https://x.com/tokimeki3mg2/status/2131685305292112370) | — | — | [@tokimeki3mg2](https://x.com/tokimeki3mg2) | — |
 | [Animation with a top-hatted orange cartoon character](https://x.com/iruletheworldmo/status/2131547349813973127) | — | — | [@iruletheworldmo](https://x.com/iruletheworldmo) | — |
 | [English /l/ and /r/ articulation video](https://x.com/takeondo_k/status/2131527826792989036) | — | — | [@takeondo_k](https://x.com/takeondo_k) | — |
+| [Gesture-directed 3D motion animation](https://x.com/gcduncombe/status/2133670402052239476) | — | — | [@gcduncombe](https://x.com/gcduncombe) | — |
 | [Live2D head rig with hair physics](https://x.com/misakagogogo/status/2131961229275197692) | — | — | [@misakagogogo](https://x.com/misakagogogo) | — |
 | [Motion graphics video recreation with audio](https://x.com/athrix_codes/status/2132017915247661140) | — | — | [@athrix_codes](https://x.com/athrix_codes) | — |
 | [Club anthem track and beat-synced music video](https://x.com/cocktailpeanut/status/2131776862833811569) | — | — | [@cocktailpeanut](https://x.com/cocktailpeanut) | — |
 | [Christmas-themed cheetah optical illusion](https://x.com/manxlab/status/2132352285275763052) | — | — | [@manxlab](https://x.com/manxlab) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132352285275763052) |
 | [Chongqing promotional video](https://x.com/Yj0029/status/2132316768463184161) | — | Claude | [@Yj0029](https://x.com/Yj0029) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132316768463184161) |
 | [Code-driven 30-second laptop commercial](https://x.com/Just_sharon7/status/2132409873812050064) | — | — | [@Just_sharon7](https://x.com/Just_sharon7) | — |
+| [Snowy streetlamp snowman scene in Canvas 2D](https://x.com/evanpunk2077/status/2133721405891977476) | — | — | [@evanpunk2077](https://x.com/evanpunk2077) | — |
 | [Cinematic motion sequence](https://x.com/gangdotfun/status/2131716947234689422) | — | — | [@gangdotfun](https://x.com/gangdotfun) | — |
 | [Code-driven animation demo](https://x.com/YxzRainy/status/2131477807385780551) | — | — | [@YxzRainy](https://x.com/YxzRainy) | — |
 | [Apple-style Windows 98 launch video](https://x.com/ARTiV3RSE/status/2132313101907505663) | — | — | [@ARTiV3RSE](https://x.com/ARTiV3RSE) | — |
@@ -247,7 +254,9 @@
 | [Inner Mongolia promotional video](https://x.com/binghe/status/2132097700296610300) | — | Claude | [@binghe](https://x.com/binghe) | — |
 | [Water-themed brainrot video](https://x.com/pleometric/status/2131516183631495586) | — | — | [@pleometric](https://x.com/pleometric) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131516183631495586) |
 | [Procedural sci-fi movie in Three.js](https://x.com/RezAIT00/status/2131537596882825381) | — | — | [@RezAIT00](https://x.com/RezAIT00) | — |
+| [Delhi Game of Thrones style intro](https://x.com/rajanaroera/status/2133219422286528979) | — | — | [@rajanaroera](https://x.com/rajanaroera) | — |
 | [Product promo video from keyboard photos](https://x.com/jezailfunder_jp/status/2132055102672474575) | — | — | [@jezailfunder_jp](https://x.com/jezailfunder_jp) | — |
+| [Bihar Game of Thrones style intro](https://x.com/PROTONxkt8/status/2133541995390054473) | — | — | [@PROTONxkt8](https://x.com/PROTONxkt8) | — |
 | [iPhone 18 promotional video](https://x.com/TechHome100/status/2132755076104228933) | — | — | [@TechHome100](https://x.com/TechHome100) | — |
 | [Sci-fi short film made in Codex](https://x.com/axbehr/status/2132285441022018044) | — | — | [@axbehr](https://x.com/axbehr) | — |
 | [Blender-rendered short film](https://x.com/chetaslua/status/2132955089170223330) | — | — | [@chetaslua](https://x.com/chetaslua) | — |
@@ -352,6 +361,7 @@
 | [Explainer on protecting open source AI](https://x.com/BasedTorba/status/2131495222588706823) | — | — | [@BasedTorba](https://x.com/BasedTorba) | — |
 | [Uma Musume short animated comedy sketch](https://x.com/nnanchi_uma/status/2131725749719871500) | — | — | [@nnanchi_uma](https://x.com/nnanchi_uma) | — |
 | [VTech Precomputer 1000 scene demo](https://x.com/EstebanVLobos/status/2132305152212107338) | — | — | [@EstebanVLobos](https://x.com/EstebanVLobos) | — |
+| [WebGL attack visual effects](https://x.com/dken_w/status/2133546527968874909) | — | — | [@dken_w](https://x.com/dken_w) | — |
 | [x86 assembly demoscene demo for 486/VGA](https://x.com/alanb/status/2132078495052562796) | — | — | [@alanb](https://x.com/alanb) | — |
 | [Chaotic over-the-top AI slop montage](https://x.com/justalexoki/status/2131879405341524323) | — | — | [@justalexoki](https://x.com/justalexoki) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131879405341524323) |
 | [Character lyric music video](https://x.com/rascal8023/status/2131959400462180772) | — | — | [@rascal8023](https://x.com/rascal8023) | — |

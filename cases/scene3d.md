@@ -1,6 +1,6 @@
 # 3D scenes
 
-534 works, 112 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+568 works, 114 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -25,6 +25,8 @@
 | [Interactive Airbnb property explorer from photos](https://x.com/MSchwaibold/status/2131883492782776766) | — | — | [@MSchwaibold](https://x.com/MSchwaibold) | — |
 | [Hyderabad miniature 3D city intro](https://x.com/saiyeniganti/status/2132312326116385243) | — | — | [@saiyeniganti](https://x.com/saiyeniganti) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132312326116385243) |
 | [Will Smith eating spaghetti in Blender](https://x.com/dogacel0/status/2132981647666807180) | — | — | [@dogacel0](https://x.com/dogacel0) | — |
+| [Earth-scale procedural planet generator in Unreal Engine](https://x.com/aGim_asf/status/2133518592830566547) | — | — | [@aGim_asf](https://x.com/aGim_asf) | — |
+| [1915 San Francisco World's Fair in 3D](https://x.com/snowmaker/status/2133667529038168225) | — | — | [@snowmaker](https://x.com/snowmaker) | — |
 | [Room sunlight and blinds height 3D simulation](https://x.com/_hansonw/status/2131932917278654816) | — | — | [@_hansonw](https://x.com/_hansonw) | — |
 | [Interactive 3D Besiktas stadium seat viewer](https://x.com/Emre1130/status/2131816970924507604) | — | — | [@Emre1130](https://x.com/Emre1130) | — |
 | [Snowy wheel 3D scene](https://x.com/EnvolDev/status/2132513253599437277) | — | Claude, GPT-6.2 / GPT-6 | [@EnvolDev](https://x.com/EnvolDev) | — |
@@ -140,6 +142,7 @@
 | [Convenience store with wide aisles](https://x.com/norio/status/2131851686276956167) | Max | — | [@norio](https://x.com/norio) | — |
 | [Christmas tree QR code generator](https://x.com/ann_nnng/status/2131592670812504109) | — | — | [@ann_nnng](https://x.com/ann_nnng) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131592670812504109) |
 | [Edinburgh Old Town 3D scene and film](https://x.com/w1379_/status/2133134972399784318) | — | — | [@w1379_](https://x.com/w1379_) | — |
+| [Sphere sightline simulation at Epic Universe](https://x.com/DominikPeters/status/2133329758234579077) | — | — | [@DominikPeters](https://x.com/DominikPeters) | — |
 | [3D dungeon RPG forest map visual upgrade](https://x.com/AieAiillust/status/2131556329366175979) | — | — | [@AieAiillust](https://x.com/AieAiillust) | — |
 | [Post-apocalyptic train station 3D scene](https://x.com/norio/status/2131761656107839488) | Max | — | [@norio](https://x.com/norio) | — |
 | [4KiB demoscene demo](https://x.com/janekm/status/2131509568417284606) | — | — | [@janekm](https://x.com/janekm) | — |
@@ -150,6 +153,7 @@
 | [Old Summer Palace 3D restoration walkthrough](https://x.com/Delroy715/status/2131678339857625329) | — | — | [@Delroy715](https://x.com/Delroy715) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131678339857625329) |
 | [3D mountain flight film and web game](https://x.com/DerekNee/status/2131346725185175783) | — | Claude | [@DerekNee](https://x.com/DerekNee) | — |
 | [Rocket launch 3D scene](https://x.com/Bhavani_00007/status/2131791562455785732) | — | Claude, Gemini, GPT-6.2 / GPT-6 | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131791562455785732) |
+| [3D Texas town tracking shot](https://x.com/eliott__mogenet/status/2133290569510043980) | — | — | [@eliott__mogenet](https://x.com/eliott__mogenet) | — |
 | [3D anime avatar model from a one-shot prompt](https://x.com/hajimetwi3/status/2132837487890550820) | — | — | [@hajimetwi3](https://x.com/hajimetwi3) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132837487890550820) |
 | [Konark Sun Temple reconstruction](https://x.com/deedydas/status/2131683559375081789) | — | Claude | [@deedydas](https://x.com/deedydas) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131683559375081789) |
 | [Neo-gothic towers in stormy ocean shader](https://x.com/emollick/status/2131606595498893821) | — | — | [@emollick](https://x.com/emollick) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131606595498893821) |
@@ -193,11 +197,13 @@
 | [1900 San Francisco YC building in Blender](https://x.com/mernit/status/2131518653451669635) | — | — | [@mernit](https://x.com/mernit) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131518653451669635) |
 | [Koi garden 3D diorama](https://x.com/vib3coded/status/2131452733442170898) | — | Claude | [@vib3coded](https://x.com/vib3coded) | — |
 | [UE5 project demo with code-made models](https://x.com/omni1896837/status/2132874537309995365) | — | Claude | [@omni1896837](https://x.com/omni1896837) | — |
+| [3D scene built with Blender and Unreal Engine](https://x.com/rewind02/status/2133222479388700760) | — | — | [@rewind02](https://x.com/rewind02) | — |
 | [Photoreal backrooms corridor scene](https://x.com/Dimillian/status/2132920704542904818) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [3D animated Plato's Protagoras](https://x.com/danshipper/status/2132149892520776097) | — | Gemini | [@danshipper](https://x.com/danshipper) | — |
 | [1784 Newton Cenotaph 3D Blender reconstruction](https://x.com/emollick/status/2131837838727467199) | — | GPT-6.2 / GPT-6 | [@emollick](https://x.com/emollick) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131837838727467199) |
 | [Japanese temple recreated in Blender](https://x.com/0xCodder/status/2132235484935954437) | — | — | [@0xCodder](https://x.com/0xCodder) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132235484935954437) |
 | [3D scene modeled and lit from reference image](https://x.com/robbietilton/status/2131913320840220768) | — | — | [@robbietilton](https://x.com/robbietilton) | — |
+| [3D character generation comparison](https://x.com/LidaMidorin/status/2133522763625447710) | — | — | [@LidaMidorin](https://x.com/LidaMidorin) | — |
 | [3D character rig and animation from dance video](https://x.com/dextune/status/2132030262678634696) | — | — | [@dextune](https://x.com/dextune) | — |
 | [Interactive 3D vivarium in Blender and Three.js](https://x.com/RobinDenmark/status/2131846968884306429) | — | — | [@RobinDenmark](https://x.com/RobinDenmark) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131846968884306429) |
 | [A Kingfisher World Built from a Sketch](https://x.com/nrqa__/status/2131717630436471058) | — | — | [@nrqa__](https://x.com/nrqa__) | — |
@@ -226,6 +232,7 @@
 | [Two-story wooden house built from floor plans](https://x.com/akionionio/status/2131694775640392026) | — | — | [@akionionio](https://x.com/akionionio) | — |
 | [3D house floor plan and painting placement](https://x.com/enginozoren/status/2132224649237078322) | — | — | [@enginozoren](https://x.com/enginozoren) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132224649237078322) |
 | [Kowloon Walled City 3D reconstruction](https://x.com/pourteaux/status/2131530787300180040) | — | — | [@pourteaux](https://x.com/pourteaux) | — |
+| [3D recreation of Epang Palace](https://x.com/hungryturbo/status/2133214459690991762) | — | — | [@hungryturbo](https://x.com/hungryturbo) | — |
 | [Interactive 3D Taj Mahal history site](https://x.com/thisiskp_/status/2132196428973842526) | — | — | [@thisiskp_](https://x.com/thisiskp_) | — |
 | [Nobu Malibu restaurant 3D Blender model](https://x.com/anvisha/status/2132285826092486946) | — | — | [@anvisha](https://x.com/anvisha) | — |
 | [Aretuza castle from The Witcher 3D scene](https://x.com/haydenbleasel/status/2131798038519967754) | — | — | [@haydenbleasel](https://x.com/haydenbleasel) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131798038519967754) |
@@ -234,9 +241,11 @@
 | [New York skyline 3D scene](https://x.com/studio_yebisu/status/2131630139553562813) | — | — | [@studio_yebisu](https://x.com/studio_yebisu) | — |
 | [3D scene built directly in Unity](https://x.com/iwaken71/status/2132140057998078306) | — | — | [@iwaken71](https://x.com/iwaken71) | — |
 | [Retro futuristic 3D room](https://x.com/MengTo/status/2131663119051350087) | — | — | [@MengTo](https://x.com/MengTo) | — |
+| [Tilt 3D browser scene](https://x.com/javpixel_art/status/2133332563414413810) | — | — | [@javpixel_art](https://x.com/javpixel_art) | — |
 | [Three.js galaxy and ringed planet scene](https://x.com/Avenoxai/status/2131483496497426749) | — | — | [@Avenoxai](https://x.com/Avenoxai) | — |
 | [Cathedral of Ice scene](https://x.com/EnvolDev/status/2131503961979212154) | — | Claude | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [3D model built to match 2D master image](https://x.com/capitolinogames/status/2133137557990834248) | Max | — | [@capitolinogames](https://x.com/capitolinogames) | — |
+| [3D walkthrough of Jerry Seinfeld's apartment](https://x.com/joelcomm/status/2133244074966515723) | — | — | [@joelcomm](https://x.com/joelcomm) | — |
 | [Cost and detail comparison](https://x.com/pr0mptcat/status/2131054081179357265) | — | Claude | [@pr0mptcat](https://x.com/pr0mptcat) | — |
 | [Taisho Asakusa 3D scene from postcards](https://x.com/KanaWorks_AI/status/2131701872264360052) | — | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
 | [Slussen to Djurgården ferry ride recreation](https://x.com/valross2/status/2132186216275775946) | — | — | [@valross2](https://x.com/valross2) | — |
@@ -256,6 +265,7 @@
 | [Low-poly 3D model comparison](https://x.com/gamemangaanime/status/2131539601630347516) | — | Claude | [@gamemangaanime](https://x.com/gamemangaanime) | — |
 | [Alpine lake flyover scene](https://x.com/EnvolDev/status/2131517659976261993) | — | Claude, GPT-6.2 / GPT-6 | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Interactive 3D 1995 computer scene](https://x.com/stevibe/status/2132082103840133228) | — | — | [@stevibe](https://x.com/stevibe) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132082103840133228) |
+| [Browser 3D scene with custom lighting engine](https://x.com/dhruvalgolakiya/status/2133650477057450274) | — | — | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | — |
 | [Abandoned Shionomiya subway station 3D scene](https://x.com/Hemi3AI/status/2131939333238370462) | — | — | [@Hemi3AI](https://x.com/Hemi3AI) | — |
 | [Giant chip fab scale comparison over Tokyo](https://x.com/ery_treasure/status/2132951334785884563) | — | — | [@ery_treasure](https://x.com/ery_treasure) | — |
 | [3D reconstruction of Old Summer Palace in Blender](https://x.com/canghe/status/2132376892452032702) | — | — | [@canghe](https://x.com/canghe) | — |
@@ -263,6 +273,7 @@
 | [C++ program built with high effort](https://x.com/farzyness/status/2132129492554420442) | high | — | [@farzyness](https://x.com/farzyness) | — |
 | [Hyderabad Cable Bridge in Blender](https://x.com/heyiammallik/status/2132452366603702672) | — | — | [@heyiammallik](https://x.com/heyiammallik) | — |
 | [3D Rolex Daytona model in Blender](https://x.com/Melothemyth777/status/2132121192668828067) | — | — | [@Melothemyth777](https://x.com/Melothemyth777) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132121192668828067) |
+| [Medieval 3D scene with stained glass and reflections](https://x.com/DenseModel/status/2133326226513379365) | — | — | [@DenseModel](https://x.com/DenseModel) | — |
 | [Animated 3D model](https://x.com/OdinLovis/status/2131501535536582760) | — | — | [@OdinLovis](https://x.com/OdinLovis) | — |
 | [Abandoned subway station 3D scene in Python](https://x.com/Hemi3AI/status/2131864004381573418) | — | — | [@Hemi3AI](https://x.com/Hemi3AI) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131864004381573418) |
 | [3D Hogwarts Castle broomstick flythrough](https://x.com/Codex_jisen/status/2132110633672028491) | — | — | [@Codex_jisen](https://x.com/Codex_jisen) | — |
@@ -273,7 +284,9 @@
 | [3D town with dappled sunlight](https://x.com/sepianote/status/2131749164241596854) | — | — | [@sepianote](https://x.com/sepianote) | — |
 | [Castle in the Sky 3D scene in C++](https://x.com/LanzhiAI/status/2131728564194340971) | — | — | [@LanzhiAI](https://x.com/LanzhiAI) | — |
 | [Blender and Unreal Engine 3D scene](https://x.com/rewind02/status/2132810957990862928) | — | — | [@rewind02](https://x.com/rewind02) | — |
+| [3D reconstruction of Qin Shi Huang's mausoleum](https://x.com/sciencedegens/status/2133548660499808270) | — | — | [@sciencedegens](https://x.com/sciencedegens) | — |
 | [3D rebuild of hometown streets](https://x.com/dylanfeltus/status/2132908361800613987) | — | — | [@dylanfeltus](https://x.com/dylanfeltus) | — |
+| [Walkable 3D luxury flagship store](https://x.com/HamidoAI1/status/2133582355520507959) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Browser-based 3D world in Three.js](https://x.com/dhruvalgolakiya/status/2132549453617988001) | — | — | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | — |
 | [Rigged and animated 3D alchemist character](https://x.com/0xKense1/status/2132115812248916282) | — | Claude | [@0xKense1](https://x.com/0xKense1) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132115812248916282) |
 | [3D Teotihuacán reconstruction in Blender](https://x.com/postandfly/status/2132306825282216364) | — | — | [@postandfly](https://x.com/postandfly) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132306825282216364) |
@@ -292,6 +305,7 @@
 | [Pure code Three.js 3D scene](https://x.com/chetaslua/status/2131738052745973885) | — | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Interactive 3D retro cassette player](https://x.com/AIwithSynthia/status/2132716642811658594) | — | — | [@AIwithSynthia](https://x.com/AIwithSynthia) | — |
 | [3D spatial reconstruction and camera calibration](https://x.com/erik_kokalj/status/2131750932090343431) | — | — | [@erik_kokalj](https://x.com/erik_kokalj) | — |
+| [3D reconstruction of Tang Daming Palace](https://x.com/heydengai/status/2133386428549853392) | — | — | [@heydengai](https://x.com/heydengai) | — |
 | [Procedural 3D tree assets in Smart Imposters Engine](https://x.com/SamGCoder/status/2131849805936898365) | — | — | [@SamGCoder](https://x.com/SamGCoder) | — |
 | [3D shot made in Blender](https://x.com/aigeboku/status/2131544224730611876) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [3D bamboo forest in Three.js](https://x.com/TypingMindApp/status/2131704488675434542) | — | Claude | [@TypingMindApp](https://x.com/TypingMindApp) | — |
@@ -311,6 +325,7 @@
 | [Interactive browser experiment](https://x.com/senyil/status/2131964953821413729) | — | — | [@senyil](https://x.com/senyil) | — |
 | [Procedural vegetation generator for Three.js](https://x.com/SamGCoder/status/2131571758138605893) | — | — | [@SamGCoder](https://x.com/SamGCoder) | — |
 | [Dual shadow-casting 3D print sculpture](https://x.com/TheMoustafa_/status/2133106001499066661) | — | — | [@TheMoustafa_](https://x.com/TheMoustafa_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133106001499066661) |
+| [Spider weaving web at night in forest](https://x.com/Kaine0x/status/2133570786380124264) | — | Claude | [@Kaine0x](https://x.com/Kaine0x) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133570786380124264) |
 | [3D model of Miyako Airport in Blender](https://x.com/Gould0100/status/2131972214295875682) | — | — | [@Gould0100](https://x.com/Gould0100) | — |
 | [3D model creation](https://x.com/kazur71507359/status/2131531227597558013) | — | — | [@kazur71507359](https://x.com/kazur71507359) | — |
 | [Browser-based Lost Ark VFX recreation in Three.js](https://x.com/GamefxAI/status/2132398050991567064) | — | — | [@GamefxAI](https://x.com/GamefxAI) | — |
@@ -356,6 +371,7 @@
 | [C++ freeform 3D character modeling](https://x.com/jurilog/status/2131995257718075595) | — | — | [@jurilog](https://x.com/jurilog) | — |
 | [Blender 3D convenience store scene and characters](https://x.com/ann_nnng/status/2131697001763148184) | — | — | [@ann_nnng](https://x.com/ann_nnng) | — |
 | [3D car models created in Blender](https://x.com/hectorVFX/status/2131715816248807451) | — | — | [@hectorVFX](https://x.com/hectorVFX) | — |
+| [3D ship and scene sequence](https://x.com/martin_casado/status/2133424035128279172) | — | — | [@martin_casado](https://x.com/martin_casado) | — |
 | [Italian market square 3D walkthrough](https://x.com/HamidoAI1/status/2131787161708147030) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Code-rendered character with translucent hair](https://x.com/manaimovie/status/2132118808454373864) | — | — | [@manaimovie](https://x.com/manaimovie) | — |
 | [Anime 3D RPG visual effects](https://x.com/EternalLink3D/status/2131942595605721306) | — | — | [@EternalLink3D](https://x.com/EternalLink3D) | — |
@@ -377,12 +393,15 @@
 | [DLF Cyber City Gurugram 3D recreation](https://x.com/ShriKaranHanda/status/2133067248323776543) | — | — | [@ShriKaranHanda](https://x.com/ShriKaranHanda) | — |
 | [Virtual synth studio in browser and VR](https://x.com/serafinsanchez_/status/2132620698640376206) | — | — | [@serafinsanchez_](https://x.com/serafinsanchez_) | — |
 | [Interactive 3D apartment from floor plan](https://x.com/StanSadokov/status/2132487419614441836) | — | — | [@StanSadokov](https://x.com/StanSadokov) | — |
+| [Three 3D worlds from code and textures](https://x.com/Bhavani_00007/status/2133257759093383516) | — | — | [@Bhavani_00007](https://x.com/Bhavani_00007) | — |
 | [3D render of a New York City block in Blender](https://x.com/gavinpurcell/status/2131844274006409349) | — | — | [@gavinpurcell](https://x.com/gavinpurcell) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131844274006409349) |
 | [1600s Taj Mahal 3D tour](https://x.com/0xaneri/status/2132243711530803411) | — | — | [@0xaneri](https://x.com/0xaneri) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132243711530803411) |
 | [Custom 3D engine trailer with global illumination](https://x.com/Dimillian/status/2131738648416866791) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [Residential neighborhood added to Green Valley](https://x.com/martin_casado/status/2131493341770772977) | — | — | [@martin_casado](https://x.com/martin_casado) | — |
+| [Fox girl 3D mesh splitting and rigging](https://x.com/Lumitri_x/status/2133247103035982115) | — | Claude | [@Lumitri_x](https://x.com/Lumitri_x) | — |
 | [Winged figure in rainbow flames, Three.js scene](https://x.com/thtbee_/status/2131501928890949632) | — | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [Drone flying through firework in Blender](https://x.com/mizugame_22/status/2132090662145470798) | — | — | [@mizugame_22](https://x.com/mizugame_22) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132090662145470798) |
+| [Coastal harbor with elevated canal ray tracer](https://x.com/teddyaisi/status/2133562241014509798) | — | — | [@teddyaisi](https://x.com/teddyaisi) | — |
 | [Fantasy night town 3D scene](https://x.com/m_ferreira28/status/2131645005865632064) | — | — | [@m_ferreira28](https://x.com/m_ferreira28) | — |
 | [Fantasy world built in code](https://x.com/su_nagomi/status/2131946760885162256) | — | — | [@su_nagomi](https://x.com/su_nagomi) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131946760885162256) |
 | [Land of the Dead 3D city from Coco](https://x.com/krishnerkar/status/2132613289121382888) | — | — | [@krishnerkar](https://x.com/krishnerkar) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132613289121382888) |
@@ -414,23 +433,29 @@
 | [Rio Carnival floating island 3D scene](https://x.com/RezAIT00/status/2131478128111354271) | — | Claude | [@RezAIT00](https://x.com/RezAIT00) | — |
 | [3D character hair and outfit with rig](https://x.com/CST_negi/status/2132235764062917002) | — | — | [@CST_negi](https://x.com/CST_negi) | — |
 | [GPU-accelerated creation with Astra](https://x.com/pradeepXkapoor/status/2132570773072289831) | — | — | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | — |
+| [Rainy Taipei night market 3D scene](https://x.com/bkase_/status/2133233689790153180) | Max | — | [@bkase_](https://x.com/bkase_) | — |
 | [Brihadiswara Temple 3D reconstruction](https://x.com/SamarthP6/status/2132512373571477623) | — | — | [@SamarthP6](https://x.com/SamarthP6) | — |
 | [Three.js interactive scene with generated assets](https://x.com/iskenderalper/status/2131741664532132146) | high | — | [@iskenderalper](https://x.com/iskenderalper) | — |
 | [One-shot 3D scene in Blender](https://x.com/AI_masaou/status/2131512759380828499) | — | — | [@AI_masaou](https://x.com/AI_masaou) | — |
 | [Photorealistic backroom pool 3D simulator](https://x.com/Dimillian/status/2131783769241813405) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
+| [Solaria City 3D scene](https://x.com/notjazii/status/2133518040591634764) | — | — | [@notjazii](https://x.com/notjazii) | — |
 | [Interactive 3D buzzer-beater replay](https://x.com/derrickcchoi/status/2131470822183444771) | — | — | [@derrickcchoi](https://x.com/derrickcchoi) | — |
 | [Abandoned pool cinema backroom simulator](https://x.com/Dimillian/status/2132078156685464015) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [Generated visual demo](https://x.com/petergostev/status/2131874732551094766) | — | — | [@petergostev](https://x.com/petergostev) | — |
 | [Three.js 3D CG movie sequence](https://x.com/korodesign/status/2131638994840748328) | — | — | [@korodesign](https://x.com/korodesign) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131638994840748328) |
 | [3D character Sumire in Blender](https://x.com/nagi_aiwatch/status/2132449523977060765) | — | — | [@nagi_aiwatch](https://x.com/nagi_aiwatch) | — |
 | [JFK live 3D flight tracker](https://x.com/KevinVaghasiya5/status/2132831095423140159) | — | — | [@KevinVaghasiya5](https://x.com/KevinVaghasiya5) | — |
+| [Tsim Sha Tsui century urban evolution 3D scene](https://x.com/hkleo999/status/2133587414061097186) | — | — | [@hkleo999](https://x.com/hkleo999) | — |
 | [Cyberpunk ship in a bottle 3D diorama](https://x.com/vib3coded/status/2132255781105946850) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132255781105946850) |
 | [3D chibi character turntable from 2D sheet](https://x.com/lkzxst/status/2132091969241243897) | — | — | [@lkzxst](https://x.com/lkzxst) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132091969241243897) |
 | [Banff lakes recreated in code](https://x.com/SammmAing/status/2133034402095436198) | — | — | [@SammmAing](https://x.com/SammmAing) | — |
+| [3D scene built with Unreal and Blender](https://x.com/egebese/status/2133535018563555487) | — | — | [@egebese](https://x.com/egebese) | — |
 | [3D fireworks festival over river and bridge](https://x.com/KanaWorks_AI/status/2132447779591168479) | — | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
+| [3D monster model with attack animation](https://x.com/vivichan_dev/status/2133534969808945284) | — | — | [@vivichan_dev](https://x.com/vivichan_dev) | — |
 | [3D miniature lap of Laguna Seca](https://x.com/joemianosf/status/2131954281016365339) | — | — | [@joemianosf](https://x.com/joemianosf) | — |
 | [Walkable 3D diorama exploration map](https://x.com/LumenGameDev/status/2131753865142022325) | — | — | [@LumenGameDev](https://x.com/LumenGameDev) | — |
 | [Sprite-stacked Porsche 930 with coded engine sound](https://x.com/dwhitedesign/status/2131530777359700018) | — | — | [@dwhitedesign](https://x.com/dwhitedesign) | — |
+| [Interactive 3D Kinmel Hall exploration](https://x.com/FreThoAI/status/2133321693116703125) | — | — | [@FreThoAI](https://x.com/FreThoAI) | — |
 | [Quick experimental build](https://x.com/BarbogDaFinka/status/2131817961774104872) | — | — | [@BarbogDaFinka](https://x.com/BarbogDaFinka) | — |
 | [3D scene built in Blender](https://x.com/argofowl/status/2131518117188919803) | — | — | [@argofowl](https://x.com/argofowl) | — |
 | [3D hard-surface character wireframe in Blender](https://x.com/hectorVFX/status/2132520442933936348) | — | — | [@hectorVFX](https://x.com/hectorVFX) | — |
@@ -447,10 +472,12 @@
 | [3D Osaka Castle model in Houdini](https://x.com/jyouryuusui/status/2132081281089638695) | — | — | [@jyouryuusui](https://x.com/jyouryuusui) | — |
 | [Alcatraz at golden hour in Blender](https://x.com/VeniceAI/status/2131794296324145282) | — | — | [@VeniceAI](https://x.com/VeniceAI) | — |
 | [Blender 3D animation showcase](https://x.com/sparklabhq/status/2131729496633954770) | — | — | [@sparklabhq](https://x.com/sparklabhq) | — |
+| [Interactive 3D mall scene in WebGPU](https://x.com/Dimillian/status/2133449711801516190) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [3D aquarium with whale shark and fish school](https://x.com/KanaWorks_AI/status/2131960036964565228) | — | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
 | [Bipedal 4m mech model for RTS game](https://x.com/kiyoshi_shin/status/2132537977113038961) | — | — | [@kiyoshi_shin](https://x.com/kiyoshi_shin) | — |
 | [Futuristic San Juan 2057 3D scene](https://x.com/francobit/status/2132139995402277238) | — | — | [@francobit](https://x.com/francobit) | — |
 | [Audi LMDh 3D model with engine internals](https://x.com/rednaxelafx_alt/status/2132678193048154287) | — | — | [@rednaxelafx_alt](https://x.com/rednaxelafx_alt) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132678193048154287) |
+| [Three.js 3D animation scenes](https://x.com/Avenoxai/status/2133215187041927585) | — | Claude, Gemini | [@Avenoxai](https://x.com/Avenoxai) | — |
 | [Realistic 3D horror scene in Blender](https://x.com/chrisfirst/status/2131873946400079959) | — | — | [@chrisfirst](https://x.com/chrisfirst) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131873946400079959) |
 | [3D product launch renders for Atlas](https://x.com/BertBeauprez/status/2132521834918940942) | — | — | [@BertBeauprez](https://x.com/BertBeauprez) | — |
 | [Walkthrough of Times Square in 1995](https://x.com/DarkFactorr/status/2132973637133119829) | — | — | [@DarkFactorr](https://x.com/DarkFactorr) | — |
@@ -462,6 +489,7 @@
 | [Cozy 3D village with vegetation and vendor stands](https://x.com/NymkinGame/status/2132525021822332962) | — | Claude | [@NymkinGame](https://x.com/NymkinGame) | — |
 | [Full neighborhood scene in Blender with music](https://x.com/leodev/status/2131538684738421025) | — | — | [@leodev](https://x.com/leodev) | — |
 | [Blender scene with animated bugs and smoke](https://x.com/VFXCentral/status/2132272397546090508) | — | — | [@VFXCentral](https://x.com/VFXCentral) | — |
+| [Tropical airport on a jelly island](https://x.com/vib3coded/status/2133581562062983342) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133581562062983342) |
 | [Visuals for QROV's unreleased track EIDOLON](https://x.com/rng_dnb/status/2132342721742540816) | — | — | [@rng_dnb](https://x.com/rng_dnb) | — |
 | [Packaging reconstructed in 3D from fragments](https://x.com/saad_im5/status/2132954225076535363) | — | — | [@saad_im5](https://x.com/saad_im5) | — |
 | [3D Gimnasia La Plata stadium with day-night cycle](https://x.com/sebastia_me/status/2132586889399996751) | — | — | [@sebastia_me](https://x.com/sebastia_me) | — |
@@ -484,6 +512,7 @@
 | [1920 Brighton West Pier 3D reconstruction](https://x.com/charliejhills/status/2131723139512217715) | — | — | [@charliejhills](https://x.com/charliejhills) | — |
 | [3D model built in 30 minutes](https://x.com/gamemangaanime/status/2132231245698572601) | — | — | [@gamemangaanime](https://x.com/gamemangaanime) | — |
 | [4K HDR Blender scene render WIP](https://x.com/dhruvalgolakiya/status/2131919648719503787) | — | — | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | — |
+| [Real-time 3D wingsuit flight experience](https://x.com/Haruk9an/status/2133361676149727669) | — | — | [@Haruk9an](https://x.com/Haruk9an) | — |
 | [Interstellar-inspired explorable 3D world](https://x.com/nicdunz/status/2132276205303050267) | — | — | [@nicdunz](https://x.com/nicdunz) | — |
 | [1610 Santiago de Compostela in Blender](https://x.com/navoltadafolla/status/2132574275781439625) | — | — | [@navoltadafolla](https://x.com/navoltadafolla) | — |
 | [3D protein reconstruction from audio echoes](https://x.com/NithinParsan/status/2132324906037833881) | — | — | [@NithinParsan](https://x.com/NithinParsan) | — |
@@ -503,6 +532,7 @@
 | [3D render of a homelab from video](https://x.com/ErikTaveras/status/2131558951837646924) | — | — | [@ErikTaveras](https://x.com/ErikTaveras) | — |
 | [1930s Taipei Dadaocheng 3D street reconstruction](https://x.com/pirrer/status/2131788345491784027) | — | — | [@pirrer](https://x.com/pirrer) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131788345491784027) |
 | [3D VFX scene in Blender and Unreal Engine](https://x.com/hectorVFX/status/2132153382894768499) | — | — | [@hectorVFX](https://x.com/hectorVFX) | — |
+| [Japanese summer festival lantern boat scene](https://x.com/teddyaisi/status/2133203646397689938) | — | — | [@teddyaisi](https://x.com/teddyaisi) | — |
 | [Realtime WebGPU 3D avatar clone with face tracking](https://x.com/npceo_/status/2132651238030467242) | — | — | [@npceo_](https://x.com/npceo_) | — |
 | [Underground garden 3D scene](https://x.com/LuisBizarro/status/2132245017146056997) | — | — | [@LuisBizarro](https://x.com/LuisBizarro) | — |
 | [3D scene render](https://x.com/kalin_t/status/2131547310484345213) | — | — | [@kalin_t](https://x.com/kalin_t) | — |
@@ -522,9 +552,12 @@
 | [Interactive 3D rainforest scene](https://x.com/mesqme/status/2132301926381588924) | — | — | [@mesqme](https://x.com/mesqme) | — |
 | [Procedural kingdom castle in Blender](https://x.com/notjazii/status/2131748752247443802) | — | — | [@notjazii](https://x.com/notjazii) | — |
 | [Príncipe Pío station train diorama](https://x.com/Nabilbg_/status/2132955730269585557) | — | — | [@Nabilbg_](https://x.com/Nabilbg_) | — |
+| [3D recreation of an office](https://x.com/thomaspark_gg/status/2133694470486999129) | — | — | [@thomaspark_gg](https://x.com/thomaspark_gg) | — |
+| [3D models of Spanish TV headquarters](https://x.com/pabloo_c5/status/2133305026160595316) | — | — | [@pabloo_c5](https://x.com/pabloo_c5) | — |
 | [3D Blender scene from image reference](https://x.com/maxescu/status/2132572760345817526) | — | — | [@maxescu](https://x.com/maxescu) | — |
 | [Classical temple ruins 3D scene](https://x.com/Mr_Salio/status/2131522345877569634) | — | — | [@Mr_Salio](https://x.com/Mr_Salio) | — |
 | [Sri Dalada Maligawa temple rebuilt in 3D](https://x.com/meaningful/status/2132814971071512658) | — | — | [@meaningful](https://x.com/meaningful) | — |
+| [Interactive 3D fighter jet takeoff scene](https://x.com/diegocabezas01/status/2133186632056447394) | — | — | [@diegocabezas01](https://x.com/diegocabezas01) | — |
 | [Procedural castle scene in Blender](https://x.com/Stefan_3D_AI/status/2131739597629698129) | — | GPT-6.2 / GPT-6 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | — |
 | [Mecha robot modeled in 3D](https://x.com/pipe_render_sub/status/2132836562996285902) | — | — | [@pipe_render_sub](https://x.com/pipe_render_sub) | — |
 | [Banana test with animated fish](https://x.com/AdamHoltererer/status/2131484453385929142) | — | — | [@AdamHoltererer](https://x.com/AdamHoltererer) | — |
@@ -533,6 +566,7 @@
 | [3D model and animation from illustration](https://x.com/akakuma0219/status/2131667015366828162) | — | — | [@akakuma0219](https://x.com/akakuma0219) | — |
 | [Skiing 3D scene in Blender](https://x.com/XRarchitect/status/2132516595486675103) | — | — | [@XRarchitect](https://x.com/XRarchitect) | — |
 | [Mohenjo-daro ancient city rebuilt in code](https://x.com/iamahmedfaraz66/status/2132717291402138091) | — | — | [@iamahmedfaraz66](https://x.com/iamahmedfaraz66) | — |
+| [Procedural 3D horse with billboard](https://x.com/scottstts/status/2133240126184767783) | — | — | [@scottstts](https://x.com/scottstts) | — |
 | [Underground environment in Unreal Engine 5](https://x.com/vib3coded/status/2132616778467709314) | — | — | [@vib3coded](https://x.com/vib3coded) | — |
 | [3D rigged Caraxes dragon animation](https://x.com/iambilalazhar/status/2132401294392570211) | — | — | [@iambilalazhar](https://x.com/iambilalazhar) | — |
 | [Parametric James Webb telescope model](https://x.com/brad_rothenberg/status/2132148739292942816) | — | — | [@brad_rothenberg](https://x.com/brad_rothenberg) | — |

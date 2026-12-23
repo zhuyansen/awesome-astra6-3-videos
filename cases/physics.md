@@ -1,6 +1,6 @@
 # Physics & materials
 
-32 works, 5 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+35 works, 5 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@
 | [Browser tornado simulation](https://x.com/BlendiByl/status/2133409253071171844) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [Interactive liquid glass material effect](https://x.com/AmirMushich/status/2131825532946047164) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [8-string guitar physics engine](https://x.com/fuoeba/status/2132056565926740469) | — | — | [@fuoeba](https://x.com/fuoeba) | — |
+| [Interactive rigged anime character with spring physics](https://x.com/Lumitri_x/status/2133611013530435664) | — | — | [@Lumitri_x](https://x.com/Lumitri_x) | — |
 | [Shredded paper pieces reassembling on table](https://x.com/xiaoyuboi/status/2132731237018280024) | — | — | [@xiaoyuboi](https://x.com/xiaoyuboi) | — |
 | [Wave simulation in C++ and Metal](https://x.com/taiyo_ai_gakuse/status/2131679502229282925) | — | — | [@taiyo_ai_gakuse](https://x.com/taiyo_ai_gakuse) | — |
 | [In-browser material simulator and animation](https://x.com/fnaif831/status/2132480526111928631) | — | — | [@fnaif831](https://x.com/fnaif831) | — |
@@ -29,6 +30,8 @@
 | [Smashable 3D world with sledgehammer](https://x.com/Lumen59408892/status/2132960170858910042) | — | — | [@Lumen59408892](https://x.com/Lumen59408892) | — |
 | [3D deformation test](https://x.com/ShadeLurk/status/2131823539322015758) | — | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
 | [Tokyo on a jelly island](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133164968040440050) |
+| [Physically modelled piano built from scratch](https://x.com/mgeorgi/status/2133569902128853293) | — | — | [@mgeorgi](https://x.com/mgeorgi) | — |
+| [Inception spinning top 3D physics simulation](https://x.com/DerekNee/status/2133492560157130874) | — | — | [@DerekNee](https://x.com/DerekNee) | — |
 | [Real-time shoreline ocean waves simulation](https://x.com/gruberbuilds/status/2132587621213786334) | — | — | [@gruberbuilds](https://x.com/gruberbuilds) | — |
 | [Refraction visual experiment](https://x.com/super_bonochin/status/2131637757596578134) | — | — | [@super_bonochin](https://x.com/super_bonochin) | — |
 | [Deformable soft-body fruit physics](https://x.com/mansfieldrv6/status/2131684293877313854) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |

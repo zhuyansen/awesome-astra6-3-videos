@@ -1,6 +1,6 @@
 # 视频剪辑
 
-共 161 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 163 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -136,6 +136,7 @@
 | [加了薪资标签和俯视视角的 NBA 回合](https://x.com/setupspawn/status/2132964573624107152) | — | — | [@setupspawn](https://x.com/setupspawn) | — |
 | [基于参考构图的 CapCut 视频剪辑](https://x.com/ivnways/status/2131813872420233505) | — | — | [@ivnways](https://x.com/ivnways) | — |
 | [大肥鱼动漫舞蹈 MV 剪辑](https://x.com/Leviwoyun/status/2131737716085911845) | — | — | [@Leviwoyun](https://x.com/Leviwoyun) | — |
+| [五年网球比赛录像同步对比](https://x.com/ricefield/status/2133453009191358492) | — | — | [@ricefield](https://x.com/ricefield) | — |
 | [替换自拍视频中的台词与配音](https://x.com/aigeboku/status/2131546300198129710) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [通过 Premiere Pro MCP 实现自动视频剪辑](https://x.com/himanshucuts/status/2132101419775963410) | — | — | [@himanshucuts](https://x.com/himanshucuts) | — |
 | [FalleN 五大精彩操作集锦](https://x.com/CelticMatheus/status/2132971462680068407) | — | — | [@CelticMatheus](https://x.com/CelticMatheus) | — |
@@ -146,6 +147,7 @@
 | [比特币协议要点总结视频](https://x.com/lylepratt/status/2131874343705538688) | — | — | [@lylepratt](https://x.com/lylepratt) | — |
 | [Hyperborea xQc 风格视频剪辑](https://x.com/samisa_btc/status/2132523037593641215) | — | — | [@samisa_btc](https://x.com/samisa_btc) | — |
 | [智能体视频剪辑展示](https://x.com/ashebytes/status/2132188345090646151) | — | — | [@ashebytes](https://x.com/ashebytes) | — |
+| [利亚姆·帕罗比赛战术分析](https://x.com/4_Ben_Media/status/2133746081657737220) | — | — | [@4_Ben_Media](https://x.com/4_Ben_Media) | — |
 | [Dario Amodei 视频混剪](https://x.com/imjustnewatai/status/2131689732363170281) | — | — | [@imjustnewatai](https://x.com/imjustnewatai) | — |
 | [奇点与加速主义主题视频剪辑](https://x.com/1337isnot1337/status/2131622011835154889) | — | — | [@1337isnot1337](https://x.com/1337isnot1337) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131622011835154889) |
 | [带地铁跑酷分屏的无厘头视频](https://x.com/NickADobos/status/2131582561059271162) | — | — | [@NickADobos](https://x.com/NickADobos) | — |

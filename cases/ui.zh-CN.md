@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 102 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 103 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -91,6 +91,7 @@
 | [非官方复刻项目](https://x.com/ChrisGPT/status/2131630131567571423) | — | — | [@ChrisGPT](https://x.com/ChrisGPT) | — |
 | [用途未说明的应用演示](https://x.com/AlanDaitch/status/2132852652903968950) | — | — | [@AlanDaitch](https://x.com/AlanDaitch) | — |
 | [The Gilded Tide 瓶中帆船体素场景](https://x.com/iiamjeph/status/2131655015723069737) | — | — | [@iiamjeph](https://x.com/iiamjeph) | — |
+| [FPSHEAVEN 网站改版设计](https://x.com/fREQUENCYCS/status/2133238685562978674) | — | — | [@fREQUENCYCS](https://x.com/fREQUENCYCS) | — |
 | [交互式 3D 蝴蝶图鉴指南](https://x.com/DeryaTR_/status/2131924562853921185) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [带激光特效的浩室音乐混音器](https://x.com/Midnightballoon/status/2132187796244963789) | — | — | [@Midnightballoon](https://x.com/Midnightballoon) | — |
 | [根据语音反馈重建的网站](https://x.com/venturetwins/status/2133050774930485477) | — | — | [@venturetwins](https://x.com/venturetwins) | — |

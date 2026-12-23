@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **1668** works, each with 5,000+ views on the original post (272,275,527 in total); **180** are same-prompt comparisons against Claude, Gemini and others, and **300** include the prompt the creator shared (106 full prompts). Updated daily (last update: 2026-12-22).
+Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **1757** works, each with 5,000+ views on the original post (277,240,167 in total); **186** are same-prompt comparisons against Claude, Gemini and others, and **305** include the prompt the creator shared (107 full prompts). Updated daily (last update: 2026-12-23).
 
 Browse with covers that open the original video on X, one-click prompt copy and filters by category and rival model: **[jasonzhu.ai/en/prompts/gpt-6-3-astra](https://jasonzhu.ai/en/prompts/gpt-6-3-astra)**
 
@@ -21,14 +21,14 @@ Browse with covers that open the original video on X, one-click prompt copy and 
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (534) · [Animation & motion](#animation--motion) (407) · [Video editing](#video-editing) (161) · [Games](#games) (336) · [Physics & materials](#physics--materials) (32) · [Machines & cutaways](#machines--cutaways) (24) · [Simulations](#simulations) (52) · [Websites & UI](#websites--ui) (102) · [Vector drawings](#vector-drawings) (20)
+[3D scenes](#3d-scenes) (568) · [Animation & motion](#animation--motion) (417) · [Video editing](#video-editing) (163) · [Games](#games) (368) · [Physics & materials](#physics--materials) (35) · [Machines & cutaways](#machines--cutaways) (24) · [Simulations](#simulations) (59) · [Websites & UI](#websites--ui) (103) · [Vector drawings](#vector-drawings) (20)
 
-- **Reasoning effort** (only when the creator wrote it next to the model name; a post naming several counts for each): Max 18 · xhigh 11 · high 8 · medium 2 · low 1
-- **Compared with**: Claude 131 · Gemini 35 · GPT-6.2 / GPT-6 29 · DeepSeek 7 · Qwen 4 · Grok 4 · MiniMax 3 · Kimi 1 · Meta Muse 1
+- **Reasoning effort** (only when the creator wrote it next to the model name; a post naming several counts for each): Max 19 · xhigh 11 · high 8 · medium 2 · low 1
+- **Compared with**: Claude 137 · Gemini 36 · GPT-6.2 / GPT-6 29 · DeepSeek 7 · Qwen 4 · Grok 4 · MiniMax 3 · Kimi 1 · Meta Muse 1
 
 ## 3D scenes
 
-534 works · [full list](cases/scene3d.md)
+568 works · [full list](cases/scene3d.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Animation & motion
 
-407 works · [full list](cases/motion.md)
+417 works · [full list](cases/motion.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Video editing
 
-161 works · [full list](cases/video.md)
+163 works · [full list](cases/video.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Games
 
-336 works · [full list](cases/game.md)
+368 works · [full list](cases/game.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Physics & materials
 
-32 works · [full list](cases/physics.md)
+35 works · [full list](cases/physics.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -118,22 +118,22 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Simulations
 
-52 works · [full list](cases/sim.md)
+59 works · [full list](cases/sim.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [ESP32 Wi-Fi wave motion detection system](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132056423597322548) |
 | [Immune cell signaling simulator](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131507984966504682) |
+| [Iowa vs. Tennessee game simulation animation](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133230186883609075) |
 | [Artificial life simulation in pure code](https://x.com/gokayfem/status/2131840435026821544) | — | — | [@gokayfem](https://x.com/gokayfem) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131840435026821544) |
 | [3D world explorer with real map data](https://x.com/talkaboutdesign/status/2131915898340421743) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131915898340421743) |
 | [3v3 soccer AI training simulation](https://x.com/nickbaumann_/status/2131796222448894131) | — | — | [@nickbaumann_](https://x.com/nickbaumann_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131796222448894131) |
 | [Battle of Sekigahara 3D simulation](https://x.com/tomiyasu16/status/2131950039425745268) | — | — | [@tomiyasu16](https://x.com/tomiyasu16) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131950039425745268) |
 | [Hyper-realistic bee simulator in Three.js](https://x.com/vi4m/status/2131500383638012031) | — | — | [@vi4m](https://x.com/vi4m) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131500383638012031) |
-| [Crowd simulation inside a high-rise tower](https://x.com/dreamwieber/status/2131583766497996974) | — | — | [@dreamwieber](https://x.com/dreamwieber) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131583766497996974) |
 
 ## Websites & UI
 
-102 works · [full list](cases/ui.md)
+103 works · [full list](cases/ui.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -163,7 +163,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## What gets included
 
-- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-21). Screenshot-only posts are left out.
+- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-23). Screenshot-only posts are left out.
 - The creator's own text says GPT-6.3 Astra made it; a mention only inside a quoted post doesn't count, nor does Astra 6.3 doing a small part of the work. Only things it built in code and videos it edited are listed; clips straight out of Sora, Veo or Seedance are left out. Same-prompt comparisons are included.
 - Effort levels follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

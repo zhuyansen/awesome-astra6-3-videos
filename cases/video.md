@@ -1,6 +1,6 @@
 # Video editing
 
-161 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+163 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -136,6 +136,7 @@
 | [NBA play with salary overlays and overhead view](https://x.com/setupspawn/status/2132964573624107152) | — | — | [@setupspawn](https://x.com/setupspawn) | — |
 | [CapCut video edit guided by reference framing](https://x.com/ivnways/status/2131813872420233505) | — | — | [@ivnways](https://x.com/ivnways) | — |
 | [Anime dance music video edit](https://x.com/Leviwoyun/status/2131737716085911845) | — | — | [@Leviwoyun](https://x.com/Leviwoyun) | — |
+| [Synced tennis match footage comparison](https://x.com/ricefield/status/2133453009191358492) | — | — | [@ricefield](https://x.com/ricefield) | — |
 | [Changing the spoken line in a self-recorded clip](https://x.com/aigeboku/status/2131546300198129710) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [Automated video editing via Premiere Pro MCP](https://x.com/himanshucuts/status/2132101419775963410) | — | — | [@himanshucuts](https://x.com/himanshucuts) | — |
 | [Top 5 FalleN Major plays highlight edit](https://x.com/CelticMatheus/status/2132971462680068407) | — | — | [@CelticMatheus](https://x.com/CelticMatheus) | — |
@@ -146,6 +147,7 @@
 | [Bitcoin protocol TLDR explainer video](https://x.com/lylepratt/status/2131874343705538688) | — | — | [@lylepratt](https://x.com/lylepratt) | — |
 | [Hyperborea xQc video edit](https://x.com/samisa_btc/status/2132523037593641215) | — | — | [@samisa_btc](https://x.com/samisa_btc) | — |
 | [Agentic video editing showcase](https://x.com/ashebytes/status/2132188345090646151) | — | — | [@ashebytes](https://x.com/ashebytes) | — |
+| [Tactical analysis of Liam Paro fights](https://x.com/4_Ben_Media/status/2133746081657737220) | — | — | [@4_Ben_Media](https://x.com/4_Ben_Media) | — |
 | [Dario Amodei video edit](https://x.com/imjustnewatai/status/2131689732363170281) | — | — | [@imjustnewatai](https://x.com/imjustnewatai) | — |
 | [Singularity and e/acc video edit](https://x.com/1337isnot1337/status/2131622011835154889) | — | — | [@1337isnot1337](https://x.com/1337isnot1337) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131622011835154889) |
 | [Absurdist video with Subway Surfers split-screen](https://x.com/NickADobos/status/2131582561059271162) | — | — | [@NickADobos](https://x.com/NickADobos) | — |
