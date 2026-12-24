@@ -1,6 +1,6 @@
 # 模拟系统
 
-共 59 个作品，其中 9 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 80 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -10,31 +10,47 @@
 | [基于 ESP32 的 Wi-Fi 波动人体动作检测](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132056423597322548) |
 | [东京地铁模拟器](https://x.com/Nameiseuforico/status/2131607966805823801) | — | — | [@Nameiseuforico](https://x.com/Nameiseuforico) | — |
 | [免疫细胞信号传导模拟器](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131507984966504682) |
+| [高速公路拥堵与自适应车流模拟](https://x.com/trailorxbt/status/2134633162428809691) | — | — | [@trailorxbt](https://x.com/trailorxbt) | — |
 | [迦太基围城战](https://x.com/cbot_build/status/2131515350026260753) | — | — | [@cbot_build](https://x.com/cbot_build) | — |
 | [逼真海洋生态模拟器](https://x.com/pter/status/2131511624758669562) | — | — | [@pter](https://x.com/pter) | — |
 | [法律智能体基准测试几何可视化](https://x.com/nikogrupen/status/2132318090809709028) | — | — | [@nikogrupen](https://x.com/nikogrupen) | — |
+| [卫生间飞溅与马桶设计模拟](https://x.com/amin_postik/status/2134667855945752897) | — | — | [@amin_postik](https://x.com/amin_postik) | — |
 | [Tailfin 网页版飞行模拟器](https://x.com/gofelixpy/status/2132500262023799267) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
 | [机器人钢琴家强化学习仿真](https://x.com/wengmister/status/2132000448815190220) | — | — | [@wengmister](https://x.com/wengmister) | — |
 | [巴黎地铁 1:1 实时模拟](https://x.com/Dimillian/status/2131480908460957867) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
+| [京阪本线网页版列车模拟器](https://x.com/brew_th/status/2134867264876994957) | — | — | [@brew_th](https://x.com/brew_th) | — |
+| [第 42 届超级碗假设回合推演](https://x.com/BOT23749/status/2134078256668152091) | — | — | [@BOT23749](https://x.com/BOT23749) | — |
+| [睡眠体温调节效果模拟](https://x.com/mika_systems/status/2134591188887798250) | — | — | [@mika_systems](https://x.com/mika_systems) | — |
 | [程序化生成的动态奇幻城市](https://x.com/emollick/status/2131471744556802165) | — | GPT-6.2 / GPT-6 | [@emollick](https://x.com/emollick) | — |
 | [浏览器 3D 全球模拟飞行](https://x.com/gofelixpy/status/2133190770429673736) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
 | [数学之声音画可视化](https://x.com/ailker/status/2132166573490077993) | — | — | [@ailker](https://x.com/ailker) | — |
+| [迪士尼单轨列车网络模拟](https://x.com/Brianelvio/status/2134057442258358292) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [爱荷华对阵田纳西比赛模拟动画](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133230186883609075) |
 | [纯代码编写的人工生命模拟](https://x.com/gokayfem/status/2131840435026821544) | — | — | [@gokayfem](https://x.com/gokayfem) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131840435026821544) |
 | [车库里的 3D 模型火车模拟器](https://x.com/MatthewBerman/status/2131479836329963803) | — | — | [@MatthewBerman](https://x.com/MatthewBerman) | — |
 | [通宵制作的驾驶模拟器](https://x.com/wsn0672/status/2132361712733171934) | — | — | [@wsn0672](https://x.com/wsn0672) | — |
 | [赛马轨迹与速度分析](https://x.com/Widekozo/status/2132462858474840420) | — | — | [@Widekozo](https://x.com/Widekozo) | — |
+| [公寓 5GHz 无线信号穿墙传播模拟](https://x.com/sammy_capital/status/2134746600165568734) | — | — | [@sammy_capital](https://x.com/sammy_capital) | — |
 | [基于真实地图的 3D 世界探索模拟](https://x.com/talkaboutdesign/status/2131915898340421743) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131915898340421743) |
 | [浏览器全球飞行模拟器](https://x.com/gofelixpy/status/2132050455282974891) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
+| [不同姿势下的声学模拟测试](https://x.com/atomiquest/status/2134684614203486593) | — | — | [@atomiquest](https://x.com/atomiquest) | — |
 | [网页版飞行模拟器](https://x.com/bardia_safari/status/2132258077357334854) | — | — | [@bardia_safari](https://x.com/bardia_safari) | — |
+| [未来百万年地球气候与文明演变模拟](https://x.com/0xDominiqqq/status/2134714219958604089) | — | — | [@0xDominiqqq](https://x.com/0xDominiqqq) | — |
 | [梅田地下迷宫导航系统](https://x.com/sumihiro/status/2132627814503661784) | — | — | [@sumihiro](https://x.com/sumihiro) | — |
 | [3D 心脏超声学习模拟器](https://x.com/olachancemd/status/2133254422285443299) | — | — | [@olachancemd](https://x.com/olachancemd) | — |
+| [办公室气流与逃生路线模拟](https://x.com/superalesha/status/2134636418228171050) | — | — | [@superalesha](https://x.com/superalesha) | — |
+| [自重训练生物力学模拟](https://x.com/milezxbt/status/2135163460551864686) | — | — | [@milezxbt](https://x.com/milezxbt) | — |
+| [柏林路口交通流量模拟](https://x.com/Schmidtlepp/status/2134692954396577835) | — | — | [@Schmidtlepp](https://x.com/Schmidtlepp) | — |
 | [1993 年足球进球三维战术模拟](https://x.com/Talsiach/status/2132014938051035313) | — | — | [@Talsiach](https://x.com/Talsiach) | — |
+| [旧金山湾引擎故障迫降飞行模拟](https://x.com/diegocabezas01/status/2134635931940401166) | — | — | [@diegocabezas01](https://x.com/diegocabezas01) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134635931940401166) |
+| [轮盘球体轨迹追踪落点预测脚本](https://x.com/onca1nmaker/status/2133971316499710380) | — | — | [@onca1nmaker](https://x.com/onca1nmaker) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133971316499710380) |
 | [DDR 内存 PCB 布线对比](https://x.com/seveibar/status/2131565328648073414) | high | Claude | [@seveibar](https://x.com/seveibar) | — |
 | [从零训练的 3v3 足球 AI 模拟](https://x.com/nickbaumann_/status/2131796222448894131) | — | — | [@nickbaumann_](https://x.com/nickbaumann_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131796222448894131) |
 | [吉他效果器与音箱模拟器](https://x.com/fsm_shimizu/status/2132451758165356945) | — | — | [@fsm_shimizu](https://x.com/fsm_shimizu) | — |
 | [磁悬浮系统工程仿真](https://x.com/irinatoxi/status/2131683537866600706) | — | — | [@irinatoxi](https://x.com/irinatoxi) | — |
 | [Blender 中喝 15 瓶啤酒的模拟](https://x.com/creatine_cycle/status/2132215480740122924) | — | — | [@creatine_cycle](https://x.com/creatine_cycle) | — |
+| [飞机座位碰撞安全模拟](https://x.com/offxaii/status/2134653947940134986) | — | — | [@offxaii](https://x.com/offxaii) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134653947940134986) |
+| [Three.js 火箭发射模拟](https://x.com/Bhavani_00007/status/2135359578791673967) | — | Claude, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | — |
 | [工业数字孪生大屏](https://x.com/leo114119/status/2131581051671859606) | — | — | [@leo114119](https://x.com/leo114119) | — |
 | [布宜诺斯艾利斯 3D 公共交通模拟器](https://x.com/0xBizk/status/2133294157292523657) | — | — | [@0xBizk](https://x.com/0xBizk) | — |
 | [网页版 URSim 机器人模拟器](https://x.com/neka_nat/status/2132465326906609964) | — | — | [@neka_nat](https://x.com/neka_nat) | — |
@@ -50,8 +66,11 @@
 | [机电一体化技能竞赛模拟器](https://x.com/lorenics_ceo/status/2131632253126205671) | — | — | [@lorenics_ceo](https://x.com/lorenics_ceo) | — |
 | [根据遥控手柄操作视频还原无人机飞行](https://x.com/scottish_surfer/status/2132645652270334099) | — | — | [@scottish_surfer](https://x.com/scottish_surfer) | — |
 | [可探索的利马索尔三维城市地图](https://x.com/TolyPash/status/2132949592509723024) | — | — | [@TolyPash](https://x.com/TolyPash) | — |
+| [网页版全球飞行与出行模拟器](https://x.com/talkaboutdesign/status/2134098704290255011) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | — |
+| [多机型与多机场的飞行模拟器](https://x.com/DeryaTR_/status/2134127487252844911) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [四万条沙丁鱼水族箱模拟](https://x.com/nachat_dayo/status/2131649269908300210) | — | — | [@nachat_dayo](https://x.com/nachat_dayo) | — |
 | [交互式计算机模拟构建](https://x.com/MiaAI_lab/status/2131763514520043949) | — | Claude | [@MiaAI_lab](https://x.com/MiaAI_lab) | — |
+| [城市建设与管理模拟游戏](https://x.com/DeryaTR_/status/2134462021542552041) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [单次提示生成的成品演示](https://x.com/h0kko/status/2132796245051883522) | — | — | [@h0kko](https://x.com/h0kko) | — |
 | [3D 水族箱模拟游戏](https://x.com/DeryaTR_/status/2131476340490580220) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [关原之战 3D 模拟](https://x.com/tomiyasu16/status/2131950039425745268) | — | — | [@tomiyasu16](https://x.com/tomiyasu16) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131950039425745268) |
@@ -59,7 +78,9 @@
 | [Three.js 超逼真蜜蜂模拟器](https://x.com/vi4m/status/2131500383638012031) | — | — | [@vi4m](https://x.com/vi4m) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131500383638012031) |
 | [3D 城市流动食物银行交互选址 GIS](https://x.com/kyle_e_walker/status/2133222029163987019) | — | — | [@kyle_e_walker](https://x.com/kyle_e_walker) | — |
 | [高层建筑内大规模人群模拟](https://x.com/dreamwieber/status/2131583766497996974) | — | — | [@dreamwieber](https://x.com/dreamwieber) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131583766497996974) |
+| [AI 智能体网络中的错误传播可视化](https://x.com/thegreatest_sv/status/2134645155743384054) | — | Claude | [@thegreatest_sv](https://x.com/thegreatest_sv) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134645155743384054) |
 | [浏览器树木与根系生长模拟器](https://x.com/BlendiByl/status/2133296032381595867) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [Miso 桌面神经网络宠物猫](https://x.com/0interestrates/status/2131960796792099179) | — | — | [@0interestrates](https://x.com/0interestrates) | — |
 | [CUDA 大爆炸模拟](https://x.com/leodev/status/2131476360766075333) | — | — | [@leodev](https://x.com/leodev) | — |
 | [MuJoCo 机器人仿真环境重建](https://x.com/jasonkimvc/status/2132697519956119763) | — | — | [@jasonkimvc](https://x.com/jasonkimvc) | — |
+| [实时培养皿微生物运动模拟](https://x.com/yibaili530/status/2134339502110028008) | — | — | [@yibaili530](https://x.com/yibaili530) | — |

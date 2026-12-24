@@ -1,11 +1,12 @@
 # 视频剪辑
 
-共 163 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 196 个作品，其中 15 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [梅西进球战术视频分析](https://x.com/TheMoustafa_/status/2131471102853722370) | — | — | [@TheMoustafa_](https://x.com/TheMoustafa_) | — |
 | [带歌词同步与动画的音乐视频](https://x.com/shotatykr/status/2131595702426071546) | — | — | [@shotatykr](https://x.com/shotatykr) | — |
+| [采访视频逐帧视线追踪分析](https://x.com/kazegogogo/status/2134525934208237914) | — | — | [@kazegogogo](https://x.com/kazegogogo) | — |
 | [吉米·亨德里克斯吉他演奏标注教学](https://x.com/gakonst/status/2131513729556815971) | — | — | [@gakonst](https://x.com/gakonst) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131513729556815971) |
 | [姆巴佩进球战术视频分析](https://x.com/TrungTPhan/status/2131568160235302977) | — | — | [@TrungTPhan](https://x.com/TrungTPhan) | — |
 | [《街头霸王 6》对战解说视频](https://x.com/gamemangaanime/status/2131524861654876578) | — | — | [@gamemangaanime](https://x.com/gamemangaanime) | — |
@@ -19,12 +20,15 @@
 | [《花少 2》逐帧情绪追踪视频剪辑](https://x.com/leaf_sanren/status/2131743769091535250) | — | — | [@leaf_sanren](https://x.com/leaf_sanren) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131743769091535250) |
 | [视频实时测谎分析仪表叠加](https://x.com/dotey/status/2131604945707397377) | — | — | [@dotey](https://x.com/dotey) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131604945707397377) |
 | [OpenAI 对比 Anthropic 主题剪辑](https://x.com/chazm_ball/status/2131629853804052587) | — | — | [@chazm_ball](https://x.com/chazm_ball) | — |
+| [产品发布宣传片剪辑](https://x.com/beegnyc/status/2134363157141582132) | — | — | [@beegnyc](https://x.com/beegnyc) | — |
 | [把儿子剪进《时之笛》游戏画面](https://x.com/SimEdw/status/2133274869592986035) | — | — | [@SimEdw](https://x.com/SimEdw) | — |
 | [xQc AI 事件视频剪辑合集](https://x.com/justalexoki/status/2131890338591588543) | — | — | [@justalexoki](https://x.com/justalexoki) | — |
+| [采访视频中的模拟眼球追踪叠加](https://x.com/morbianai/status/2134643413601698097) | — | — | [@morbianai](https://x.com/morbianai) | — |
 | [大相扑比赛视频剪辑与解说](https://x.com/ctgptlb/status/2131508442670227759) | — | — | [@ctgptlb](https://x.com/ctgptlb) | — |
 | [舞蹈视频剪辑与封面生成](https://x.com/MiraMusic_AI/status/2131577164231512152) | — | — | [@MiraMusic_AI](https://x.com/MiraMusic_AI) | — |
 | [在达芬奇里剪辑视频](https://x.com/ForwardEditor/status/2133091380868043059) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |
 | [橄榄球达阵精彩集锦剪辑](https://x.com/crtvTeknologist/status/2132243704861831627) | — | — | [@crtvTeknologist](https://x.com/crtvTeknologist) | — |
+| [脱口秀片段视线追踪叠加](https://x.com/andr3barroso/status/2134655079110123736) | — | — | [@andr3barroso](https://x.com/andr3barroso) | — |
 | [竞技捉人比赛视频分析与解说](https://x.com/onigotter/status/2131561817772372471) | — | — | [@onigotter](https://x.com/onigotter) | — |
 | [用 Python 和 FFmpeg 剪辑的完整音乐视频](https://x.com/Opi/status/2131805509443580335) | — | — | [@Opi](https://x.com/Opi) | — |
 | [具有空间纵深感的流畅动态视频剪辑](https://x.com/KaiteeShiks/status/2132122100605534512) | — | — | [@KaiteeShiks](https://x.com/KaiteeShiks) | — |
@@ -42,6 +46,7 @@
 | [带逐音符指法标注的吉他教学视频](https://x.com/LukeW/status/2131544195328512042) | — | — | [@LukeW](https://x.com/LukeW) | — |
 | [舞蹈视频实时姿态追踪与骨骼叠加程序](https://x.com/x_sanjin/status/2132051904394055933) | — | — | [@x_sanjin](https://x.com/x_sanjin) | — |
 | [通过 MCP 在 DaVinci 中剪辑视频](https://x.com/ForwardEditor/status/2131506886113427584) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |
+| [带音效剪辑的短视频作品](https://x.com/withbassam/status/2134211294622609730) | — | Claude | [@withbassam](https://x.com/withbassam) | — |
 | [实拍画面的传统 VFX 特效合成](https://x.com/BenJ_2051/status/2132132541750727099) | — | — | [@BenJ_2051](https://x.com/BenJ_2051) | — |
 | [关于沙特阿拉伯的视频](https://x.com/ahmedrdev/status/2132177324518854831) | — | — | [@ahmedrdev](https://x.com/ahmedrdev) | — |
 | [草地系统地平线剔除调试视频](https://x.com/Bk23544/status/2132438735132484026) | — | — | [@Bk23544](https://x.com/Bk23544) | — |
@@ -60,8 +65,10 @@
 | [逐帧修复 AI 生成的视频片段](https://x.com/PocketScreenAI/status/2133085442245570590) | — | — | [@PocketScreenAI](https://x.com/PocketScreenAI) | — |
 | [用视频分析驱动的 3D 渲染动态剪辑](https://x.com/iam_mian7/status/2131835586852123070) | — | — | [@iam_mian7](https://x.com/iam_mian7) | — |
 | [基于参考画面的特写细节展示剪辑](https://x.com/ClaraOnAI/status/2131859663721558394) | — | — | [@ClaraOnAI](https://x.com/ClaraOnAI) | — |
+| [多智能体 CLI 与 MCP 接口演示视频](https://x.com/brackin/status/2134013110071779792) | — | Grok | [@brackin](https://x.com/brackin) | — |
 | [黄仁勋爆款混剪视频](https://x.com/venturetwins/status/2131858940925448696) | — | — | [@venturetwins](https://x.com/venturetwins) | — |
 | [音 MAD 鬼畜混剪视频](https://x.com/reosteldam/status/2131839275226554387) | — | — | [@reosteldam](https://x.com/reosteldam) | — |
+| [鲑鱼跑游戏录像评分与剪辑](https://x.com/studyalot0303/status/2133208996886745310) | — | — | [@studyalot0303](https://x.com/studyalot0303) | — |
 | [腰旗橄榄球 NFL 风格集锦剪辑](https://x.com/toyotamasan/status/2131512331918258258) | — | — | [@toyotamasan](https://x.com/toyotamasan) | — |
 | [初创公司宣传视频剪辑](https://x.com/tkisrage/status/2131812858925297919) | — | — | [@tkisrage](https://x.com/tkisrage) | — |
 | [用剪映插件生成的科幻巨型机器过场视频](https://x.com/_IamAlam/status/2131811463329402960) | — | — | [@_IamAlam](https://x.com/_IamAlam) | — |
@@ -71,19 +78,25 @@
 | [《无畏契约》1v5 五杀高光集锦剪辑](https://x.com/Aonox3/status/2131723243753034021) | — | — | [@Aonox3](https://x.com/Aonox3) | — |
 | [大空间镜头路线剪辑](https://x.com/TechByKillian/status/2132144071414100461) | — | — | [@TechByKillian](https://x.com/TechByKillian) | — |
 | [韩国旅行视频剪辑](https://x.com/4xiom_/status/2131596698317451340) | — | — | [@4xiom_](https://x.com/4xiom_) | — |
+| [电视节目风格剪辑出行视频](https://x.com/masahirochaen/status/2134525059998093652) | — | — | [@masahirochaen](https://x.com/masahirochaen) | — |
 | [用剪映插件制作的 25 秒城市飞行视频](https://x.com/sairahul1/status/2132006102141391001) | — | — | [@sairahul1](https://x.com/sairahul1) | — |
 | [用 CapCut 插件剪辑的 Boss 登场视频](https://x.com/darshal_/status/2131806735182835827) | — | — | [@darshal_](https://x.com/darshal_) | — |
+| [橄榄球比赛实况战术分析叠加效果](https://x.com/TopTierStateX/status/2133741791002464735) | — | — | [@TopTierStateX](https://x.com/TopTierStateX) | — |
 | [多人对话音轨分离与空间音频处理](https://x.com/op7418/status/2131659779194180060) | — | — | [@op7418](https://x.com/op7418) | — |
+| [实时鸟鸣频谱追踪与叫声解码视频](https://x.com/doublenickk/status/2133985281787429191) | — | — | [@doublenickk](https://x.com/doublenickk) | — |
 | [通过 YMM4 MCP 制作的自我介绍视频](https://x.com/manju_summoner/status/2131546948188659731) | — | — | [@manju_summoner](https://x.com/manju_summoner) | — |
 | [基于本地文件自动剪辑的视频](https://x.com/rvm0n_/status/2131517376009298160) | — | — | [@rvm0n_](https://x.com/rvm0n_) | — |
 | [世界杯足球战术拆解视频](https://x.com/123dghas/status/2131748133667545138) | — | — | [@123dghas](https://x.com/123dghas) | — |
+| [自动收集素材与音效剪辑的视频](https://x.com/kelanoo/status/2133891456222024035) | — | — | [@kelanoo](https://x.com/kelanoo) | — |
 | [C 罗无球跑动战术分析视频](https://x.com/lospectra_/status/2131835373470773299) | — | — | [@lospectra_](https://x.com/lospectra_) | — |
 | [相册旧视频重塑为全新世界](https://x.com/yungcontent/status/2131869048082423872) | — | — | [@yungcontent](https://x.com/yungcontent) | — |
+| [逐帧追踪狗叫声翻译视频](https://x.com/pixu_alpha/status/2133954289873633705) | — | — | [@pixu_alpha](https://x.com/pixu_alpha) | — |
 | [从 9 分钟视频剪辑的 60 秒短视频](https://x.com/ChrisCoffee/status/2131539529932914715) | — | — | [@ChrisCoffee](https://x.com/ChrisCoffee) | — |
 | [舞蹈视频实时骨架追踪系统](https://x.com/Stargridcompass/status/2132047877769933051) | — | — | [@Stargridcompass](https://x.com/Stargridcompass) | — |
 | [用上传视频剪辑的成片](https://x.com/thorstenball/status/2132763736528261421) | — | — | [@thorstenball](https://x.com/thorstenball) | — |
 | [Levent Alpöge 主题视频剪辑](https://x.com/Avenoxai/status/2131757795011911973) | — | — | [@Avenoxai](https://x.com/Avenoxai) | — |
 | [使用 CapCut 插件调整节奏的视频剪辑](https://x.com/SeharShinwari/status/2131834312425349580) | — | — | [@SeharShinwari](https://x.com/SeharShinwari) | — |
+| [用提供的音频和素材剪辑的视频](https://x.com/10F9J/status/2133206942608953577) | — | — | [@10F9J](https://x.com/10F9J) | — |
 | [KSW 12 格斗赛事集锦剪辑](https://x.com/promptowy/status/2131501797529244063) | — | — | [@promptowy](https://x.com/promptowy) | — |
 | [房地产宣传视频](https://x.com/mohmdsaqallah/status/2131541909906555385) | — | — | [@mohmdsaqallah](https://x.com/mohmdsaqallah) | — |
 | [AI 视频剪辑效果对比测试](https://x.com/dashiAIxz/status/2131761705030164640) | — | Gemini | [@dashiAIxz](https://x.com/dashiAIxz) | — |
@@ -99,6 +112,7 @@
 | [牙周再生外科科普解说视频](https://x.com/DentalAkimoto/status/2131590062173540512) | — | — | [@DentalAkimoto](https://x.com/DentalAkimoto) | — |
 | [参考视频的空间视角剪辑](https://x.com/nasmaemad94/status/2132008699015098673) | — | — | [@nasmaemad94](https://x.com/nasmaemad94) | — |
 | [FC27 比赛录像战术分析视频](https://x.com/nizimarr/status/2132102574270730515) | — | — | [@nizimarr](https://x.com/nizimarr) | — |
+| [城下町历史故事短片](https://x.com/DeepMorito/status/2134574513614729295) | — | — | [@DeepMorito](https://x.com/DeepMorito) | — |
 | [Boss 战前空间感镜头剪辑](https://x.com/Quinn_Codes/status/2131972781931925613) | — | — | [@Quinn_Codes](https://x.com/Quinn_Codes) | — |
 | [使用 CapCut 插件剪辑的材质细节视频](https://x.com/_Itx_Saira_/status/2132122716929147184) | — | — | [@_Itx_Saira_](https://x.com/_Itx_Saira_) | — |
 | [灵感驱动的创意短片](https://x.com/IamKrisLondon/status/2132716987801542944) | — | — | [@IamKrisLondon](https://x.com/IamKrisLondon) | — |
@@ -108,18 +122,22 @@
 | [使用 CapCut 插件剪辑的 3D 场景运镜视频](https://x.com/oleosafra0/status/2132118816385851528) | — | — | [@oleosafra0](https://x.com/oleosafra0) | — |
 | [使用 CapCut 插件剪辑的环境细节视频](https://x.com/TahirAi786/status/2132118748429475976) | — | — | [@TahirAi786](https://x.com/TahirAi786) | — |
 | [调用 Screen Studio 重剪产品视频](https://x.com/gengdaJ/status/2131611509314752754) | — | — | [@gengdaJ](https://x.com/gengdaJ) | — |
+| [挥手成春点石成金交互特效](https://x.com/yyyole/status/2133602603489804504) | — | Gemini | [@yyyole](https://x.com/yyyole) | — |
 | [发布会幕后视频剪辑](https://x.com/reach_vb/status/2131819093120471546) | — | — | [@reach_vb](https://x.com/reach_vb) | — |
+| [剪辑后的视频](https://x.com/CodeByPoonam/status/2135343054391554387) | — | Claude | [@CodeByPoonam](https://x.com/CodeByPoonam) | — |
 | [剪映插件节奏化动作剪辑](https://x.com/Marryclaire_AI/status/2131971600782381312) | — | — | [@Marryclaire_AI](https://x.com/Marryclaire_AI) | — |
 | [短视频剪辑](https://x.com/julia_coder_/status/2132275242236313689) | — | — | [@julia_coder_](https://x.com/julia_coder_) | — |
 | [首日反响集锦剪辑视频](https://x.com/argofowl/status/2131513920863232005) | — | — | [@argofowl](https://x.com/argofowl) | — |
 | [科幻游戏预告片实拍剪辑](https://x.com/AnnaAitech01/status/2131968742284517758) | — | — | [@AnnaAitech01](https://x.com/AnnaAitech01) | — |
 | [附带工程文件的剪辑短片](https://x.com/nanyuan0412/status/2132059770861588929) | — | — | [@nanyuan0412](https://x.com/nanyuan0412) | — |
 | [音游手元视频高能剪辑](https://x.com/Ya8328/status/2131526707152928920) | — | — | [@Ya8328](https://x.com/Ya8328) | — |
+| [带音效与混音的赛博奇幻视频剪辑](https://x.com/PocketScreenAI/status/2134481935468757138) | — | — | [@PocketScreenAI](https://x.com/PocketScreenAI) | — |
 | [连续转场效果的档案视频剪辑](https://x.com/timourxyz/status/2131535063884218515) | — | — | [@timourxyz](https://x.com/timourxyz) | — |
 | [基于创作者素材剪辑的 MV](https://x.com/otosa_vt/status/2131655955259757005) | — | — | [@otosa_vt](https://x.com/otosa_vt) | — |
 | [连接多视角的穿梭视频剪辑](https://x.com/maddieworks/status/2132124194104099232) | — | — | [@maddieworks](https://x.com/maddieworks) | — |
 | [用剪映插件剪辑的 Boss 战视频](https://x.com/AITechEchoes/status/2131972347070677498) | — | — | [@AITechEchoes](https://x.com/AITechEchoes) | — |
 | [NFL 达阵战术视频解析](https://x.com/TheDocNFL/status/2131522787684876403) | — | — | [@TheDocNFL](https://x.com/TheDocNFL) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131522787684876403) |
+| [CS2 比赛回放运镜录制](https://x.com/shep_eth/status/2134191350056964099) | — | — | [@shep_eth](https://x.com/shep_eth) | — |
 | [xQc 与 AI 互动片段混剪](https://x.com/justalexoki/status/2131915514624549293) | — | — | [@justalexoki](https://x.com/justalexoki) | — |
 | [自动剪辑并加数据标注的网球视频](https://x.com/chura_tennis/status/2132825810784677954) | — | — | [@chura_tennis](https://x.com/chura_tennis) | — |
 | [用剪映插件制作的远近景推进剪辑](https://x.com/xmliisu/status/2132063415053238507) | — | — | [@xmliisu](https://x.com/xmliisu) | — |
@@ -130,12 +148,16 @@
 | [全自动动画片头视频剪辑](https://x.com/aoki_tosh/status/2132139231720190059) | — | — | [@aoki_tosh](https://x.com/aoki_tosh) | — |
 | [手机与摄像头视频自动剪辑](https://x.com/nevmed/status/2131508198003646879) | — | — | [@nevmed](https://x.com/nevmed) | — |
 | [注重口型同步的歌唱 MV 剪辑](https://x.com/guruten2012/status/2131636024812216796) | — | — | [@guruten2012](https://x.com/guruten2012) | — |
+| [直播协作制作的视频](https://x.com/duncantrussell/status/2133416864273326376) | — | — | [@duncantrussell](https://x.com/duncantrussell) | — |
+| [网球变火球的视觉特效](https://x.com/senyorfont/status/2133185719900278946) | — | — | [@senyorfont](https://x.com/senyorfont) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133185719900278946) |
+| [用 F1 引擎和进站声音重制的摇滚旋律](https://x.com/byrdo_metalhead/status/2133653457265434762) | — | — | [@byrdo_metalhead](https://x.com/byrdo_metalhead) | — |
 | [通过 MCP 在 Premiere Pro 中剪辑视频延时](https://x.com/eback_4u/status/2132007725420924960) | — | Claude | [@eback_4u](https://x.com/eback_4u) | — |
 | [一键剪辑的宣传视频](https://x.com/packyM/status/2131756994801414183) | — | — | [@packyM](https://x.com/packyM) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131756994801414183) |
 | [品牌故事视频剪辑与动效](https://x.com/orenmeetsworld/status/2131862554532319626) | — | — | [@orenmeetsworld](https://x.com/orenmeetsworld) | — |
 | [加了薪资标签和俯视视角的 NBA 回合](https://x.com/setupspawn/status/2132964573624107152) | — | — | [@setupspawn](https://x.com/setupspawn) | — |
 | [基于参考构图的 CapCut 视频剪辑](https://x.com/ivnways/status/2131813872420233505) | — | — | [@ivnways](https://x.com/ivnways) | — |
 | [大肥鱼动漫舞蹈 MV 剪辑](https://x.com/Leviwoyun/status/2131737716085911845) | — | — | [@Leviwoyun](https://x.com/Leviwoyun) | — |
+| [用厨房声音重制《Take Five》](https://x.com/cocktailpeanut/status/2133285845620957484) | — | — | [@cocktailpeanut](https://x.com/cocktailpeanut) | — |
 | [五年网球比赛录像同步对比](https://x.com/ricefield/status/2133453009191358492) | — | — | [@ricefield](https://x.com/ricefield) | — |
 | [替换自拍视频中的台词与配音](https://x.com/aigeboku/status/2131546300198129710) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [通过 Premiere Pro MCP 实现自动视频剪辑](https://x.com/himanshucuts/status/2132101419775963410) | — | — | [@himanshucuts](https://x.com/himanshucuts) | — |
@@ -146,12 +168,19 @@
 | [剪辑祖母的肉馅饼视频](https://x.com/ben_corde/status/2131519199625568544) | — | Claude | [@ben_corde](https://x.com/ben_corde) | — |
 | [比特币协议要点总结视频](https://x.com/lylepratt/status/2131874343705538688) | — | — | [@lylepratt](https://x.com/lylepratt) | — |
 | [Hyperborea xQc 风格视频剪辑](https://x.com/samisa_btc/status/2132523037593641215) | — | — | [@samisa_btc](https://x.com/samisa_btc) | — |
+| [三维模型生成与打印过程视频剪辑](https://x.com/Natzke/status/2134452573302354397) | — | — | [@Natzke](https://x.com/Natzke) | — |
+| [瑟罗米亚特尼切斯基隧道互动历史视频](https://x.com/derivanov/status/2135069884849488134) | — | — | [@derivanov](https://x.com/derivanov) | — |
+| [阿波罗 17 号蓝色弹珠档案短片](https://x.com/alexboge/status/2134106444186198434) | — | — | [@alexboge](https://x.com/alexboge) | — |
 | [智能体视频剪辑展示](https://x.com/ashebytes/status/2132188345090646151) | — | — | [@ashebytes](https://x.com/ashebytes) | — |
 | [利亚姆·帕罗比赛战术分析](https://x.com/4_Ben_Media/status/2133746081657737220) | — | — | [@4_Ben_Media](https://x.com/4_Ben_Media) | — |
 | [Dario Amodei 视频混剪](https://x.com/imjustnewatai/status/2131689732363170281) | — | — | [@imjustnewatai](https://x.com/imjustnewatai) | — |
 | [奇点与加速主义主题视频剪辑](https://x.com/1337isnot1337/status/2131622011835154889) | — | — | [@1337isnot1337](https://x.com/1337isnot1337) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131622011835154889) |
+| [手部实拍视频的自定义特效合成](https://x.com/shedoesai/status/2133667895481888869) | — | — | [@shedoesai](https://x.com/shedoesai) | — |
 | [带地铁跑酷分屏的无厘头视频](https://x.com/NickADobos/status/2131582561059271162) | — | — | [@NickADobos](https://x.com/NickADobos) | — |
 | [AI 剪辑视频展示](https://x.com/Khendjer_/status/2131687188450730026) | — | — | [@Khendjer_](https://x.com/Khendjer_) | — |
+| [美军 UFO 视频视差解析概念视频](https://x.com/Yumzlef/status/2133939028621689321) | — | — | [@Yumzlef](https://x.com/Yumzlef) | — |
+| [用数学代码逐帧修复动画画面](https://x.com/SeanGrindal/status/2134283728222306412) | — | — | [@SeanGrindal](https://x.com/SeanGrindal) | — |
+| [《夜勤美食竞赛》音 MAD 二创](https://x.com/yuyomolatorium/status/2135053273912713579) | — | — | [@yuyomolatorium](https://x.com/yuyomolatorium) | — |
 | [山姆·奥尔特曼视频剪辑](https://x.com/JaydenDavisNC/status/2131605398977138900) | — | — | [@JaydenDavisNC](https://x.com/JaydenDavisNC) | — |
 | [带 3D 球路分析的网球视频剪辑](https://x.com/hackapreneur/status/2132188399213965466) | — | — | [@hackapreneur](https://x.com/hackapreneur) | — |
 | [初印象视频的搞笑花絮剪辑](https://x.com/petergostev/status/2131540796348231787) | — | — | [@petergostev](https://x.com/petergostev) | — |
@@ -160,8 +189,12 @@
 | [AI DJ 音频混音实验](https://x.com/GuliMoreno/status/2131861655885652026) | — | — | [@GuliMoreno](https://x.com/GuliMoreno) | — |
 | [剑风传奇风格视频剪辑](https://x.com/0xMrWzrd/status/2131530355081388387) | — | — | [@0xMrWzrd](https://x.com/0xMrWzrd) | — |
 | [在 Cape 内设计品牌](https://x.com/jrgarciadev/status/2132091788131479729) | — | — | [@jrgarciadev](https://x.com/jrgarciadev) | — |
+| [《Gangsta's Paradise》采样解析视频](https://x.com/byrdo_metalhead/status/2135458990850974008) | — | — | [@byrdo_metalhead](https://x.com/byrdo_metalhead) | — |
 | [AI 动画全曲 MV 剪辑](https://x.com/Project_RionaAI/status/2132458483752772077) | — | — | [@Project_RionaAI](https://x.com/Project_RionaAI) | — |
 | [对自制动画做局部修改的演示](https://x.com/hibi_ai__/status/2132762598089339211) | — | — | [@hibi_ai__](https://x.com/hibi_ai__) | — |
+| [科技领袖恶搞视频混剪](https://x.com/riiyaps/status/2133570993260298504) | — | — | [@riiyaps](https://x.com/riiyaps) | — |
+| [前卫快节奏风格视频剪辑](https://x.com/tkisrage/status/2135493760234520634) | — | Claude | [@tkisrage](https://x.com/tkisrage) | — |
+| [18 连击格斗招式视频剪辑](https://x.com/ONmdIlfqnQqfJDI/status/2134770568146940053) | — | — | [@ONmdIlfqnQqfJDI](https://x.com/ONmdIlfqnQqfJDI) | — |
 | [动漫风格宣传剪辑视频](https://x.com/schuttdev/status/2131898332520095842) | — | — | [@schuttdev](https://x.com/schuttdev) | — |
 | [1906 年旧金山有轨电车影像修复](https://x.com/gokayfem/status/2132499162054766923) | — | — | [@gokayfem](https://x.com/gokayfem) | — |
 | [耶稣光环特效剪辑](https://x.com/justalexoki/status/2132850316391457211) | — | — | [@justalexoki](https://x.com/justalexoki) | — |

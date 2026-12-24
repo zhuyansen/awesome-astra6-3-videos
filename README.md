@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **1757** works, each with 5,000+ views on the original post (277,240,167 in total); **186** are same-prompt comparisons against Claude, Gemini and others, and **305** include the prompt the creator shared (107 full prompts). Updated daily (last update: 2026-12-23).
+Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **2365** works, each with 5,000+ views on the original post (356,509,100 in total); **285** are same-prompt comparisons against Claude, Gemini and others, and **371** include the prompt the creator shared (127 full prompts). Updated daily (last update: 2026-12-24).
 
 Browse with covers that open the original video on X, one-click prompt copy and filters by category and rival model: **[jasonzhu.ai/en/prompts/gpt-6-3-astra](https://jasonzhu.ai/en/prompts/gpt-6-3-astra)**
 
@@ -15,20 +15,20 @@ Browse with covers that open the original video on X, one-click prompt copy and 
   </tr>
   <tr>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132172415530901881"><img src="https://pbs.twimg.com/amplify_video_thumb/2132169273409970176/img/Zu8f0ceP7JfhoVrP.jpg" width="200" alt="Running T. rex optical illusion from visual noise"></a><br><sub>Running T. rex optical illusion from visual noise</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134071807774802021"><img src="https://pbs.twimg.com/amplify_video_thumb/2134071663352291328/img/eeUID_YDUmRdv9Rx.jpg" width="200" alt="Blender 3D scenes from first to final prompt"></a><br><sub>Blender 3D scenes from first to final prompt</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131672469563965539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672014297456640/img/cDz7hfHnA3bWZcvv.jpg" width="200" alt="Video lie detector with slow-motion replay"></a><br><sub>Video lie detector with slow-motion replay</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132477523631948176"><img src="https://pbs.twimg.com/amplify_video_thumb/2132477452559544321/img/OmTYJ-vmdpxWuxUc.jpg" width="200" alt="3D character sculpt from reference image"></a><br><sub>3D character sculpt from reference image</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131743769091535250"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742125012496384/img/r2y_iB7g7YgQnua1.jpg" width="200" alt="Frame-by-frame emotion tracking video edit"></a><br><sub>Frame-by-frame emotion tracking video edit</sub></td>
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (568) · [Animation & motion](#animation--motion) (417) · [Video editing](#video-editing) (163) · [Games](#games) (368) · [Physics & materials](#physics--materials) (35) · [Machines & cutaways](#machines--cutaways) (24) · [Simulations](#simulations) (59) · [Websites & UI](#websites--ui) (103) · [Vector drawings](#vector-drawings) (20)
+[3D scenes](#3d-scenes) (778) · [Animation & motion](#animation--motion) (531) · [Video editing](#video-editing) (196) · [Games](#games) (517) · [Physics & materials](#physics--materials) (63) · [Machines & cutaways](#machines--cutaways) (31) · [Simulations](#simulations) (80) · [Websites & UI](#websites--ui) (146) · [Vector drawings](#vector-drawings) (23)
 
-- **Reasoning effort** (only when the creator wrote it next to the model name; a post naming several counts for each): Max 19 · xhigh 11 · high 8 · medium 2 · low 1
-- **Compared with**: Claude 137 · Gemini 36 · GPT-6.2 / GPT-6 29 · DeepSeek 7 · Qwen 4 · Grok 4 · MiniMax 3 · Kimi 1 · Meta Muse 1
+- **Reasoning effort** (only when the creator wrote it next to the model name; a post naming several counts for each): Max 21 · xhigh 15 · high 12 · medium 2 · low 1
+- **Compared with**: Claude 218 · Gemini 51 · GPT-6.2 / GPT-6 32 · DeepSeek 9 · MiniMax 5 · Grok 5 · Kimi 4 · Qwen 4 · Meta Muse 1
 
 ## 3D scenes
 
-568 works · [full list](cases/scene3d.md)
+778 works · [full list](cases/scene3d.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -36,17 +36,18 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 | [Personalized psychedelic Blender simulation](https://x.com/creatine_cycle/status/2131916056247849321) | — | — | [@creatine_cycle](https://x.com/creatine_cycle) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131916056247849321) |
 | [Sagrada Familia 144-year construction timelapse](https://x.com/krishnerkar/status/2131877531280347304) | — | — | [@krishnerkar](https://x.com/krishnerkar) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131877531280347304) |
 | [Hyderabad miniature 3D city intro](https://x.com/saiyeniganti/status/2132312326116385243) | — | — | [@saiyeniganti](https://x.com/saiyeniganti) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132312326116385243) |
+| [Blender 3D scenes from first to final prompt](https://x.com/semichenkko/status/2134071807774802021) | — | — | [@semichenkko](https://x.com/semichenkko) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134071807774802021) |
 | [Rigged polar expedition character 3D model](https://x.com/shmopixbzn/status/2132580779712557136) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132580779712557136) |
 | [3D character sculpt from reference image](https://x.com/meent0/status/2132477523631948176) | — | Claude | [@meent0](https://x.com/meent0) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132477523631948176) |
 | [16 KiB x86-64 particle renderer and synth demo](https://x.com/goodside/status/2132004419512549836) | — | — | [@goodside](https://x.com/goodside) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132004419512549836) |
-| [Interactive dancing man in C++ and GLSL](https://x.com/Kezzardrix/status/2131645116062515416) | — | — | [@Kezzardrix](https://x.com/Kezzardrix) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131645116062515416) |
 
 ## Animation & motion
 
-417 works · [full list](cases/motion.md)
+531 works · [full list](cases/motion.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Iron Man Infinity War suit-up recreation](https://x.com/itssotsot/status/2135511334234005583) | — | — | [@itssotsot](https://x.com/itssotsot) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135511334234005583) |
 | [Running T. rex optical illusion from visual noise](https://x.com/AnkanXplorer/status/2132172415530901881) | — | — | [@AnkanXplorer](https://x.com/AnkanXplorer) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132172415530901881) |
 | [High-stimulation dopamine-style motion video](https://x.com/shiromamono/status/2131978497459692003) | — | — | [@shiromamono](https://x.com/shiromamono) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131978497459692003) |
 | [Automated beat-synced music video for Rice Field](https://x.com/LanzhiAI/status/2131782281404506400) | — | — | [@LanzhiAI](https://x.com/LanzhiAI) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131782281404506400) |
@@ -54,11 +55,10 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 | [Blue Lagoon underwater short film](https://x.com/synabreu/status/2132386930625327174) | — | — | [@synabreu](https://x.com/synabreu) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132386930625327174) |
 | [Overwatch Hammond 3D animated edit](https://x.com/chazm_ball/status/2131747716917059893) | — | — | [@chazm_ball](https://x.com/chazm_ball) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131747716917059893) |
 | [One-minute Overwatch animated short](https://x.com/chazm_ball/status/2132195822259392687) | — | — | [@chazm_ball](https://x.com/chazm_ball) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132195822259392687) |
-| [Sam Altman portrait made of 10,000 avatars](https://x.com/roach998664/status/2131758099224789274) | — | — | [@roach998664](https://x.com/roach998664) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131758099224789274) |
 
 ## Video editing
 
-163 works · [full list](cases/video.md)
+196 works · [full list](cases/video.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Games
 
-368 works · [full list](cases/game.md)
+517 works · [full list](cases/game.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -82,43 +82,43 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 | [Single-file 3D browser game](https://x.com/TokenGremlin/status/2131553197080576035) | — | — | [@TokenGremlin](https://x.com/TokenGremlin) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131553197080576035) |
 | [Cyberpunk open-world browser racing game](https://x.com/TokenGremlin/status/2132062028676112460) | — | — | [@TokenGremlin](https://x.com/TokenGremlin) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132062028676112460) |
 | [Browser-based ocean gameplay inspired by GTA 6](https://x.com/Haruk9an/status/2132571670464356584) | — | — | [@Haruk9an](https://x.com/Haruk9an) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132571670464356584) |
+| [Jurassic Park style dinosaur hunter browser game](https://x.com/Leo_Elory/status/2134728673073004919) | — | — | [@Leo_Elory](https://x.com/Leo_Elory) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134728673073004919) |
 | [Pirate ship cannon battle game](https://x.com/akakuma0219/status/2131561938668945746) | — | — | [@akakuma0219](https://x.com/akakuma0219) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131561938668945746) |
 | [Dark fantasy RPG in a gothic cathedral](https://x.com/TokenGremlin/status/2131539183445446770) | — | — | [@TokenGremlin](https://x.com/TokenGremlin) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131539183445446770) |
-| [Linea GT, a Gran Turismo-style racing game](https://x.com/skirano/status/2131468244158726622) | — | — | [@skirano](https://x.com/skirano) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131468244158726622) |
 
 ## Physics & materials
 
-35 works · [full list](cases/physics.md)
+63 works · [full list](cases/physics.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Melting 200 gummy bears into a giant bear](https://x.com/0xRhinoX/status/2131500967778553909) | — | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131500967778553909) |
 | [Interactive watermelon, rough vs refined prompt](https://x.com/semichenkko/status/2133333223279362356) | — | — | [@semichenkko](https://x.com/semichenkko) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133333223279362356) |
+| [Coffee spill simulation across mug widths](https://x.com/RDX_arXS/status/2134383453239914805) | — | — | [@RDX_arXS](https://x.com/RDX_arXS) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134383453239914805) |
 | [Jelly mandarin physics simulation](https://x.com/semichenkko/status/2131874689819521099) | — | Claude | [@semichenkko](https://x.com/semichenkko) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131874689819521099) |
+| [Windshield defogging airflow simulation](https://x.com/kaji0x/status/2134687774150193491) | — | — | [@kaji0x](https://x.com/kaji0x) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134687774150193491) |
 | [Bach music physical resonance simulation](https://x.com/mgeorgi/status/2131865585998876725) | — | — | [@mgeorgi](https://x.com/mgeorgi) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131865585998876725) |
 | [Tokyo on a jelly island](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133164968040440050) |
-| [Real-time browser guitar solo physics simulation](https://x.com/_mnat_/status/2131961432640258138) | — | — | [@_mnat_](https://x.com/_mnat_) | — |
-| [Browser boat ride with real-time ocean wake](https://x.com/shmopixbzn/status/2132968379543920678) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | — |
-| [Custom game engine generating fluid VFX](https://x.com/yugen_matuni/status/2132015660586967538) | — | — | [@yugen_matuni](https://x.com/yugen_matuni) | — |
+| [Jelly supercar crash with gummy bear](https://x.com/0xRhinoX/status/2135465712537997500) | — | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135465712537997500) |
 
 ## Machines & cutaways
 
-24 works · [full list](cases/mechanics.md)
+31 works · [full list](cases/mechanics.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Ferrari 458 Italia V8 engine build](https://x.com/Melothemyth777/status/2131670599596650608) | — | — | [@Melothemyth777](https://x.com/Melothemyth777) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131670599596650608) |
 | [How a cordless drill works](https://x.com/ali_nojoumi/status/2131749091768189081) | — | — | [@ali_nojoumi](https://x.com/ali_nojoumi) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131749091768189081) |
 | [Interactive Cybertruck exploded view](https://x.com/DirtyTesLa/status/2131922729628799118) | — | Claude | [@DirtyTesLa](https://x.com/DirtyTesLa) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131922729628799118) |
+| [Richard Mille tourbillon watch mechanism](https://x.com/athensxbt/status/2134325367271829713) | — | Claude | [@athensxbt](https://x.com/athensxbt) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134325367271829713) |
 | [Ferrari 458 V8 engine](https://x.com/NaTanail_ohdm/status/2131771968193990992) | — | — | [@NaTanail_ohdm](https://x.com/NaTanail_ohdm) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131771968193990992) |
+| [Animated SpaceX Starship QD-arm](https://x.com/ThreeDeDaniel/status/2134262710900772937) | — | — | [@ThreeDeDaniel](https://x.com/ThreeDeDaniel) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134262710900772937) |
 | [iPhone assembly simulation in Blender](https://x.com/rahim_mirani/status/2132239966923313416) | — | — | [@rahim_mirani](https://x.com/rahim_mirani) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132239966923313416) |
 | [Interactive 3D PC internals explorer](https://x.com/Mmdrezafl/status/2132379695299571739) | — | — | [@Mmdrezafl](https://x.com/Mmdrezafl) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132379695299571739) |
-| [3D car CV joint diagnostic model from audio](https://x.com/atareh/status/2132229301802295714) | — | — | [@atareh](https://x.com/atareh) | — |
-| [Circuit board layout in KiCad](https://x.com/Michaelskywal/status/2131537854820188383) | — | Claude | [@Michaelskywal](https://x.com/Michaelskywal) | — |
 
 ## Simulations
 
-59 works · [full list](cases/sim.md)
+80 works · [full list](cases/sim.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -127,13 +127,13 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 | [Iowa vs. Tennessee game simulation animation](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133230186883609075) |
 | [Artificial life simulation in pure code](https://x.com/gokayfem/status/2131840435026821544) | — | — | [@gokayfem](https://x.com/gokayfem) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131840435026821544) |
 | [3D world explorer with real map data](https://x.com/talkaboutdesign/status/2131915898340421743) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131915898340421743) |
+| [San Francisco flight simulator with engine failure](https://x.com/diegocabezas01/status/2134635931940401166) | — | — | [@diegocabezas01](https://x.com/diegocabezas01) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134635931940401166) |
+| [Roulette pocket predictor using ball tracking](https://x.com/onca1nmaker/status/2133971316499710380) | — | — | [@onca1nmaker](https://x.com/onca1nmaker) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133971316499710380) |
 | [3v3 soccer AI training simulation](https://x.com/nickbaumann_/status/2131796222448894131) | — | — | [@nickbaumann_](https://x.com/nickbaumann_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131796222448894131) |
-| [Battle of Sekigahara 3D simulation](https://x.com/tomiyasu16/status/2131950039425745268) | — | — | [@tomiyasu16](https://x.com/tomiyasu16) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131950039425745268) |
-| [Hyper-realistic bee simulator in Three.js](https://x.com/vi4m/status/2131500383638012031) | — | — | [@vi4m](https://x.com/vi4m) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131500383638012031) |
 
 ## Websites & UI
 
-103 works · [full list](cases/ui.md)
+146 works · [full list](cases/ui.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Vector drawings
 
-20 works · [full list](cases/svg.md)
+23 works · [full list](cases/svg.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -163,7 +163,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## What gets included
 
-- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-23). Screenshot-only posts are left out.
+- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-24). Screenshot-only posts are left out.
 - The creator's own text says GPT-6.3 Astra made it; a mention only inside a quoted post doesn't count, nor does Astra 6.3 doing a small part of the work. Only things it built in code and videos it edited are listed; clips straight out of Sora, Veo or Seedance are left out. Same-prompt comparisons are included.
 - Effort levels follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.
