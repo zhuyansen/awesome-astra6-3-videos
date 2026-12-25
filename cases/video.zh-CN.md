@@ -1,6 +1,6 @@
 # 视频剪辑
 
-共 196 个作品，其中 15 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 198 个作品，其中 15 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -100,6 +100,7 @@
 | [KSW 12 格斗赛事集锦剪辑](https://x.com/promptowy/status/2131501797529244063) | — | — | [@promptowy](https://x.com/promptowy) | — |
 | [房地产宣传视频](https://x.com/mohmdsaqallah/status/2131541909906555385) | — | — | [@mohmdsaqallah](https://x.com/mohmdsaqallah) | — |
 | [AI 视频剪辑效果对比测试](https://x.com/dashiAIxz/status/2131761705030164640) | — | Gemini | [@dashiAIxz](https://x.com/dashiAIxz) | — |
+| [配乐剪辑的反恐精英游戏集锦](https://x.com/ChambelLourenco/status/2135819139432214801) | — | — | [@ChambelLourenco](https://x.com/ChambelLourenco) | — |
 | [奇幻 RPG Boss 战 CapCut 视频](https://x.com/Prince1253432/status/2131977696431558746) | — | — | [@Prince1253432](https://x.com/Prince1253432) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131977696431558746) |
 | [语音控制达芬奇剪辑视频](https://x.com/MattiHaapoja/status/2132611360156450989) | — | — | [@MattiHaapoja](https://x.com/MattiHaapoja) | — |
 | [拳击战术分析叠加字幕](https://x.com/4_Ben_Media/status/2132965596656504992) | — | — | [@4_Ben_Media](https://x.com/4_Ben_Media) | — |
@@ -175,6 +176,7 @@
 | [利亚姆·帕罗比赛战术分析](https://x.com/4_Ben_Media/status/2133746081657737220) | — | — | [@4_Ben_Media](https://x.com/4_Ben_Media) | — |
 | [Dario Amodei 视频混剪](https://x.com/imjustnewatai/status/2131689732363170281) | — | — | [@imjustnewatai](https://x.com/imjustnewatai) | — |
 | [奇点与加速主义主题视频剪辑](https://x.com/1337isnot1337/status/2131622011835154889) | — | — | [@1337isnot1337](https://x.com/1337isnot1337) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131622011835154889) |
+| [自拍视频剪辑效果对比](https://x.com/ogabezim/status/2135585532491042982) | — | Claude | [@ogabezim](https://x.com/ogabezim) | — |
 | [手部实拍视频的自定义特效合成](https://x.com/shedoesai/status/2133667895481888869) | — | — | [@shedoesai](https://x.com/shedoesai) | — |
 | [带地铁跑酷分屏的无厘头视频](https://x.com/NickADobos/status/2131582561059271162) | — | — | [@NickADobos](https://x.com/NickADobos) | — |
 | [AI 剪辑视频展示](https://x.com/Khendjer_/status/2131687188450730026) | — | — | [@Khendjer_](https://x.com/Khendjer_) | — |

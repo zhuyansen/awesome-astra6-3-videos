@@ -1,6 +1,6 @@
 # 物理与材质
 
-共 63 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 64 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -64,6 +64,7 @@
 | [交互式湿墨水动态绘画模拟](https://x.com/zavrenn/status/2132558668512264470) | — | — | [@zavrenn](https://x.com/zavrenn) | — |
 | [动力沙物理模拟](https://x.com/ivanfioravanti/status/2131512567596192180) | xhigh | Claude | [@ivanfioravanti](https://x.com/ivanfioravanti) | — |
 | [Three.js 声控裂纹与碎裂雕像](https://x.com/YildizDikme/status/2131815048704057476) | — | — | [@YildizDikme](https://x.com/YildizDikme) | — |
+| [物理建模吉他、贝斯与鼓组](https://x.com/fuoeba/status/2135744853694918958) | — | — | [@fuoeba](https://x.com/fuoeba) | — |
 | [海浪与浅水光影模拟](https://x.com/georgevibing/status/2134558741496242552) | — | — | [@georgevibing](https://x.com/georgevibing) | — |
 | [网球击球球拍弦受力物理模拟](https://x.com/axultan/status/2131517420846424520) | — | — | [@axultan](https://x.com/axultan) | — |
 | [折叠与揉皱卫生纸受力物理模拟](https://x.com/0xTimQ/status/2135402400685170737) | — | — | [@0xTimQ](https://x.com/0xTimQ) | — |

@@ -1,6 +1,6 @@
 # 模拟系统
 
-共 80 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 82 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [迦太基围城战](https://x.com/cbot_build/status/2131515350026260753) | — | — | [@cbot_build](https://x.com/cbot_build) | — |
 | [逼真海洋生态模拟器](https://x.com/pter/status/2131511624758669562) | — | — | [@pter](https://x.com/pter) | — |
 | [法律智能体基准测试几何可视化](https://x.com/nikogrupen/status/2132318090809709028) | — | — | [@nikogrupen](https://x.com/nikogrupen) | — |
+| [迪士尼世界单轨列车网络模拟器](https://x.com/Brianelvio/status/2135701793556332568) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [卫生间飞溅与马桶设计模拟](https://x.com/amin_postik/status/2134667855945752897) | — | — | [@amin_postik](https://x.com/amin_postik) | — |
 | [Tailfin 网页版飞行模拟器](https://x.com/gofelixpy/status/2132500262023799267) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
 | [机器人钢琴家强化学习仿真](https://x.com/wengmister/status/2132000448815190220) | — | — | [@wengmister](https://x.com/wengmister) | — |
@@ -27,6 +28,7 @@
 | [迪士尼单轨列车网络模拟](https://x.com/Brianelvio/status/2134057442258358292) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [爱荷华对阵田纳西比赛模拟动画](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133230186883609075) |
 | [纯代码编写的人工生命模拟](https://x.com/gokayfem/status/2131840435026821544) | — | — | [@gokayfem](https://x.com/gokayfem) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131840435026821544) |
+| [星球大战银河飞行模拟器](https://x.com/PBarbaste/status/2135787619485147520) | — | Claude | [@PBarbaste](https://x.com/PBarbaste) | — |
 | [车库里的 3D 模型火车模拟器](https://x.com/MatthewBerman/status/2131479836329963803) | — | — | [@MatthewBerman](https://x.com/MatthewBerman) | — |
 | [通宵制作的驾驶模拟器](https://x.com/wsn0672/status/2132361712733171934) | — | — | [@wsn0672](https://x.com/wsn0672) | — |
 | [赛马轨迹与速度分析](https://x.com/Widekozo/status/2132462858474840420) | — | — | [@Widekozo](https://x.com/Widekozo) | — |

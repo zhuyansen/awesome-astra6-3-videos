@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 146 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 150 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -89,6 +89,7 @@
 | [蔬菜主题互动儿童绘本](https://x.com/thebuggeddev/status/2132882665468784984) | — | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [一键生成演示文稿](https://x.com/uchita_success/status/2131624860703154478) | — | — | [@uchita_success](https://x.com/uchita_success) | — |
 | [两千片拼图交互式求解应用](https://x.com/piotrparzyszek_/status/2133244004821012509) | — | — | [@piotrparzyszek_](https://x.com/piotrparzyszek_) | — |
+| [同提示词代码生成效果对比](https://x.com/payalpixel/status/2135579638135136259) | — | Claude | [@payalpixel](https://x.com/payalpixel) | — |
 | [森林主题视差滚动网页](https://x.com/nayuengin/status/2131488846974210187) | — | — | [@nayuengin](https://x.com/nayuengin) | — |
 | [阅读软件界面与性能打磨](https://x.com/vista8/status/2134854428717203799) | — | — | [@vista8](https://x.com/vista8) | — |
 | [3D 视差网页效果](https://x.com/heyyashd/status/2132109515151868208) | — | — | [@heyyashd](https://x.com/heyyashd) | — |
@@ -97,6 +98,7 @@
 | [一次成型的联盟营销网页](https://x.com/fuckscales/status/2132183300810899641) | — | — | [@fuckscales](https://x.com/fuckscales) | — |
 | [奢华广告风格动态网站](https://x.com/viktoroddy/status/2133195266119594305) | — | — | [@viktoroddy](https://x.com/viktoroddy) | — |
 | [可 3D 打印的音乐陀螺与识谱播放器](https://x.com/_musecase/status/2131980448288952541) | — | Claude, Gemini, GPT-6.2 / GPT-6, Grok, Meta Muse | [@_musecase](https://x.com/_musecase) | — |
+| [将头像转为液态玻璃效果的网站](https://x.com/mhknft/status/2135724323386392596) | — | — | [@mhknft](https://x.com/mhknft) | — |
 | [代码生成的交响乐演奏网页](https://x.com/petergostev/status/2134710739394814026) | — | — | [@petergostev](https://x.com/petergostev) | — |
 | [评论时显示用户头像的 YouTube 直播互动](https://x.com/nkjzm/status/2132116115879067962) | — | — | [@nkjzm](https://x.com/nkjzm) | — |
 | [Perch Notch 网站首页](https://x.com/buildwithkar/status/2131767229339615527) | — | — | [@buildwithkar](https://x.com/buildwithkar) | — |
@@ -104,6 +106,8 @@
 | [网站界面设计](https://x.com/blueemi99/status/2135467568651809060) | — | Claude | [@blueemi99](https://x.com/blueemi99) | — |
 | [41 分钟完成的项目展示](https://x.com/dvkexbt/status/2134950720533410088) | — | — | [@dvkexbt](https://x.com/dvkexbt) | — |
 | [视频 3D 深度扫描与数据追踪工具](https://x.com/AmirMushich/status/2131752179845546132) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
+| [交互式锥形吊灯产品详情页](https://x.com/darianevezhyna/status/2135732154625847326) | — | Claude, Gemini | [@darianevezhyna](https://x.com/darianevezhyna) | — |
+| [由重量控制的动态字体工具](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [3D 交互式高端美甲与腕表展示网页](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [无需麦克风的实时唇语识别字幕应用](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
 | [虚拟吉他学习应用](https://x.com/dvnrsn/status/2133603700577083640) | — | — | [@dvnrsn](https://x.com/dvnrsn) | — |

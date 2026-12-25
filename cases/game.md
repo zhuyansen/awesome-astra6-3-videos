@@ -1,6 +1,6 @@
 # Games
 
-517 works, 69 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+538 works, 74 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@
 | [Bloodmoon: Crescent of the Unseen game](https://x.com/ProjectTajdid/status/2132905725533773829) | — | — | [@ProjectTajdid](https://x.com/ProjectTajdid) | — |
 | [Cyberpunk football game Striker 2039](https://x.com/javpixel_art/status/2134783375567180042) | — | — | [@javpixel_art](https://x.com/javpixel_art) | — |
 | [Diablo-like action RPG prototype](https://x.com/jaredpalmer/status/2131972126441959773) | — | — | [@jaredpalmer](https://x.com/jaredpalmer) | — |
+| [StarCraft remake with first-person unit control](https://x.com/maxart/status/2135592742860538035) | — | — | [@maxart](https://x.com/maxart) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135592742860538035) |
 | [Robot action game built in one day](https://x.com/AieAiillust/status/2131983240953229429) | — | — | [@AieAiillust](https://x.com/AieAiillust) | — |
 | [Wuyin Shanmen 3D action game](https://x.com/op7418/status/2134840940666003521) | — | — | [@op7418](https://x.com/op7418) | — |
 | [Anime-style open-world 3D game](https://x.com/EternalLink3D/status/2131878045426548948) | — | — | [@EternalLink3D](https://x.com/EternalLink3D) | — |
@@ -75,6 +76,7 @@
 | [Web-based single-player MOBA game](https://x.com/FuSheng_0306/status/2131583084319375585) | — | — | [@FuSheng_0306](https://x.com/FuSheng_0306) | — |
 | [Samurai duel in a grass field](https://x.com/JamesMalsawm/status/2132317153068032435) | — | Claude | [@JamesMalsawm](https://x.com/JamesMalsawm) | — |
 | [Rick and Morty open-world fan game](https://x.com/konstipaulus/status/2133218342785720624) | — | — | [@konstipaulus](https://x.com/konstipaulus) | — |
+| [Clown on unicycle 3D game prototype](https://x.com/MadeByMax1m/status/2135883794980745265) | — | — | [@MadeByMax1m](https://x.com/MadeByMax1m) | — |
 | [Tree Toppers game](https://x.com/JoshDaws/status/2131888120065069135) | — | — | [@JoshDaws](https://x.com/JoshDaws) | — |
 | [Minecraft clone](https://x.com/Angaisb_/status/2131488533055463558) | — | — | [@Angaisb_](https://x.com/Angaisb_) | — |
 | [Roblox Studio showcase games](https://x.com/rplzrplz/status/2131561585781174766) | — | — | [@rplzrplz](https://x.com/rplzrplz) | — |
@@ -120,10 +122,12 @@
 | [Candy-style 3D racing game](https://x.com/akokoi1/status/2131606697664000172) | — | Gemini | [@akokoi1](https://x.com/akokoi1) | — |
 | [Fantasy garden world 3D game](https://x.com/EMPTYgamefoo/status/2131601376056934424) | — | — | [@EMPTYgamefoo](https://x.com/EMPTYgamefoo) | — |
 | [GTA 6 DirectX 9.0c renderer on Windows XP](https://x.com/morbianai/status/2131815692152316118) | — | — | [@morbianai](https://x.com/morbianai) | — |
+| [VR scrapyard mech simulator in Rust](https://x.com/pushmatrix/status/2135738917823668269) | — | — | [@pushmatrix](https://x.com/pushmatrix) | — |
 | [Warrior duel with combo meter and minimap](https://x.com/Kuzoxbt/status/2133327994546434339) | — | — | [@Kuzoxbt](https://x.com/Kuzoxbt) | — |
 | [Browser game with 16 worlds and elimination mode](https://x.com/MeticulAi/status/2132852738375688354) | — | — | [@MeticulAi](https://x.com/MeticulAi) | — |
 | [San Francisco city map with NPC traffic](https://x.com/TahsinAmio/status/2134424651728359626) | — | — | [@TahsinAmio](https://x.com/TahsinAmio) | — |
 | [Montreal snowboarding video game](https://x.com/KrisLachance/status/2131879754135408709) | — | — | [@KrisLachance](https://x.com/KrisLachance) | — |
+| [Wingsuit flying game with generated audio](https://x.com/jankrom123/status/2135896120991654164) | — | — | [@jankrom123](https://x.com/jankrom123) | — |
 | [Howl's Moving Castle inspired playable game](https://x.com/BlendiByl/status/2131625330167402954) | — | Claude | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [Polish old-town wild boar escape game](https://x.com/UsefulFactory/status/2132863648255070409) | — | — | [@UsefulFactory](https://x.com/UsefulFactory) | — |
 | [Super Robot Wars-style strategy game](https://x.com/ko_to_ba_no_aya/status/2133189510657908961) | — | — | [@ko_to_ba_no_aya](https://x.com/ko_to_ba_no_aya) | — |
@@ -158,6 +162,7 @@
 | [Browser dragon destruction city game](https://x.com/scottstts/status/2135392593118970065) | — | — | [@scottstts](https://x.com/scottstts) | — |
 | [Van Gogh scenes flight game](https://x.com/simonxxoo/status/2131821471932751977) | — | — | [@simonxxoo](https://x.com/simonxxoo) | — |
 | [Basketball game character model improvements](https://x.com/Burgess_33/status/2132144784114630675) | — | — | [@Burgess_33](https://x.com/Burgess_33) | — |
+| [Ants real-time strategy game](https://x.com/marclou/status/2135749266563830231) | — | — | [@marclou](https://x.com/marclou) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135749266563830231) |
 | [Multiplayer wingsuit racing browser game](https://x.com/MohammedAshraf/status/2135321933411766522) | — | Claude | [@MohammedAshraf](https://x.com/MohammedAshraf) | — |
 | [Stormbreak Cove coastal par-3 golf hole](https://x.com/johnfurr538500/status/2131501203842371800) | — | — | [@johnfurr538500](https://x.com/johnfurr538500) | — |
 | [Three.js FPS parkour game demo](https://x.com/DannyLimanseta/status/2132134233363873956) | — | — | [@DannyLimanseta](https://x.com/DannyLimanseta) | — |
@@ -177,6 +182,7 @@
 | [3D aerial shooter against flying whale fortress](https://x.com/akakuma0219/status/2134455508002316554) | — | — | [@akakuma0219](https://x.com/akakuma0219) | — |
 | [Panekit-style building game and edited gameplay video](https://x.com/reotan2002/status/2134913630382719219) | — | — | [@reotan2002](https://x.com/reotan2002) | — |
 | [Browser-based driving game](https://x.com/LexnLin/status/2132279413462974506) | — | — | [@LexnLin](https://x.com/LexnLin) | — |
+| [Retro arcade shooting game](https://x.com/kolife01/status/2135684342278221892) | — | — | [@kolife01](https://x.com/kolife01) | — |
 | [Paper map folding city puzzle game](https://x.com/superalesha/status/2132696899031543844) | — | — | [@superalesha](https://x.com/superalesha) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132696899031543844) |
 | [Visual-focused C++ game with Suno music](https://x.com/guruten2012/status/2132059586408673415) | — | — | [@guruten2012](https://x.com/guruten2012) | — |
 | [First-person shooter game recreation](https://x.com/0xpeezy/status/2131692292838715900) | — | — | [@0xpeezy](https://x.com/0xpeezy) | — |
@@ -195,6 +201,7 @@
 | [Knights on Bikes browser game](https://x.com/TheDudee/status/2132581322409538003) | — | — | [@TheDudee](https://x.com/TheDudee) | — |
 | [Open-world Dubai racing game](https://x.com/abhagsain/status/2131659049246581024) | — | — | [@abhagsain](https://x.com/abhagsain) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131659049246581024) |
 | [Playable 3D cat in winter world](https://x.com/FredrikGateh/status/2134399890532766014) | — | — | [@FredrikGateh](https://x.com/FredrikGateh) | — |
+| [Browser-based earthquake survival game](https://x.com/Haruk9an/status/2135707495876214939) | — | — | [@Haruk9an](https://x.com/Haruk9an) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135707495876214939) |
 | [Rainy Japanese countryside game](https://x.com/Alokkolala/status/2132355877118349410) | Max | — | [@Alokkolala](https://x.com/Alokkolala) | — |
 | [Van Gogh inspired driving game](https://x.com/looper_in_time/status/2131687745214914763) | — | — | [@looper_in_time](https://x.com/looper_in_time) | — |
 | [Elden Ring inspired 3D game prototype](https://x.com/xujennyc/status/2132190197609894195) | — | — | [@xujennyc](https://x.com/xujennyc) | — |
@@ -211,6 +218,7 @@
 | [Shenmue-inspired Dreamcast-style 3D game](https://x.com/alexfredo87/status/2131530143692636231) | — | — | [@alexfredo87](https://x.com/alexfredo87) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131530143692636231) |
 | [Game built in one hour](https://x.com/Gee_7556/status/2133236174559027705) | — | — | [@Gee_7556](https://x.com/Gee_7556) | — |
 | [WebGPU biking game visual overhaul](https://x.com/daradoescode/status/2131632836381962518) | — | — | [@daradoescode](https://x.com/daradoescode) | — |
+| [Tokyo Drift inspired open-world browser game](https://x.com/konstipaulus/status/2135679353430426027) | — | — | [@konstipaulus](https://x.com/konstipaulus) | — |
 | [Downhill skateboard racing web game](https://x.com/gognaa/status/2134699413385961552) | — | — | [@gognaa](https://x.com/gognaa) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134699413385961552) |
 | [3D first-person shooter game](https://x.com/bijanbowen/status/2131933827689763219) | — | — | [@bijanbowen](https://x.com/bijanbowen) | — |
 | [San Francisco Financial District game map](https://x.com/TahsinAmio/status/2134809656220668353) | — | — | [@TahsinAmio](https://x.com/TahsinAmio) | — |
@@ -223,6 +231,7 @@
 | [Playable game Battlestone built from a single name](https://x.com/morganlinton/status/2131776439552983229) | — | — | [@morganlinton](https://x.com/morganlinton) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131776439552983229) |
 | [Mobile-built playable game](https://x.com/sanvo_the_night/status/2131658790433173608) | — | — | [@sanvo_the_night](https://x.com/sanvo_the_night) | — |
 | [Fighter jet carrier landing game](https://x.com/AndreiProvkin/status/2134721827763335511) | — | — | [@AndreiProvkin](https://x.com/AndreiProvkin) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134721827763335511) |
+| [Six mini-games about San Francisco jobs](https://x.com/snowmaker/status/2135866761631392004) | — | — | [@snowmaker](https://x.com/snowmaker) | — |
 | [3D pro wrestling game](https://x.com/KabookiAI/status/2132179328746274979) | — | Gemini, MiniMax | [@KabookiAI](https://x.com/KabookiAI) | — |
 | [Unreal Engine game built with AI assets](https://x.com/agrande/status/2133245786293178399) | — | — | [@agrande](https://x.com/agrande) | — |
 | [Shark gun in a zombie FPS game](https://x.com/micah64yt/status/2133218912846365000) | — | — | [@micah64yt](https://x.com/micah64yt) | — |
@@ -239,6 +248,7 @@
 | [90s heavy metal browser racing game](https://x.com/javpixel_art/status/2132507591414554981) | — | — | [@javpixel_art](https://x.com/javpixel_art) | — |
 | [Comic-book zombie survival game](https://x.com/chukinice/status/2133587303595401338) | — | — | [@chukinice](https://x.com/chukinice) | — |
 | [2D pixel art action RPG](https://x.com/Dimillian/status/2131495034520297508) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
+| [Upgraded classic JRPG features](https://x.com/Kasiwa_p/status/2135788889264750694) | — | — | [@Kasiwa_p](https://x.com/Kasiwa_p) | — |
 | [Three playable 3D game worlds and trailer](https://x.com/TokenGremlin/status/2131561586829476096) | — | — | [@TokenGremlin](https://x.com/TokenGremlin) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131561586829476096) |
 | [Rhythm game with charts transcribed from songs](https://x.com/Biz_zatukora/status/2131573560108106120) | — | — | [@Biz_zatukora](https://x.com/Biz_zatukora) | — |
 | [Playable eerie game room L'apesanteur](https://x.com/Dimillian/status/2133213066720600149) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
@@ -278,6 +288,7 @@
 | [First-person Iron Man city combat game](https://x.com/MrTacticalX/status/2132216757444047242) | — | — | [@MrTacticalX](https://x.com/MrTacticalX) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132216757444047242) |
 | [3D browser go-kart racing game](https://x.com/Roman88XXX/status/2133500358836019324) | — | — | [@Roman88XXX](https://x.com/Roman88XXX) | — |
 | [Interactive gacha pull animation](https://x.com/gigabit_million/status/2131601732006486331) | — | — | [@gigabit_million](https://x.com/gigabit_million) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131601732006486331) |
+| [Web-swinging through 3D Manhattan](https://x.com/SumusGame/status/2135686311734567041) | — | — | [@SumusGame](https://x.com/SumusGame) | — |
 | [Hand-drawn sketch-style game](https://x.com/CreatedByJannn/status/2133960289070539023) | — | — | [@CreatedByJannn](https://x.com/CreatedByJannn) | — |
 | [GTA-style game set in Hongdae, Seoul](https://x.com/stellargent_lab/status/2132157058086850752) | — | — | [@stellargent_lab](https://x.com/stellargent_lab) | — |
 | [Mecha call-in FPS game](https://x.com/FiniYang/status/2134981386247532867) | — | — | [@FiniYang](https://x.com/FiniYang) | — |
@@ -298,6 +309,7 @@
 | [Pure-code one-shot pixel game](https://x.com/chunxiangai/status/2131966943485919579) | — | — | [@chunxiangai](https://x.com/chunxiangai) | — |
 | [Game built in 36 hours](https://x.com/ZeroGamegg/status/2132536939194749281) | — | — | [@ZeroGamegg](https://x.com/ZeroGamegg) | — |
 | [Playable movement shooter Roblox game](https://x.com/ywwwvk/status/2134776125146722596) | — | Claude | [@ywwwvk](https://x.com/ywwwvk) | — |
+| [Syromyatnichesky Tunnel 3D game](https://x.com/derivanov/status/2135811773781729494) | — | — | [@derivanov](https://x.com/derivanov) | — |
 | [Explorable underwater ancient Shu civilization](https://x.com/ring_hyacinth/status/2133825599965909496) | — | — | [@ring_hyacinth](https://x.com/ring_hyacinth) | — |
 | [Splatoon 3 recreation in Roblox](https://x.com/ChresKV/status/2133996442423632274) | — | Claude | [@ChresKV](https://x.com/ChresKV) | — |
 | [Relaxing cloud-flying Goku browser game](https://x.com/GamefxAI/status/2134476173799567748) | — | — | [@GamefxAI](https://x.com/GamefxAI) | — |
@@ -316,6 +328,7 @@
 | [Pixel art game effect comparison](https://x.com/R3X_K/status/2135109655013814650) | — | Claude | [@R3X_K](https://x.com/R3X_K) | — |
 | [Japanese RPG game prototype](https://x.com/jl19831113/status/2131708515974631521) | — | — | [@jl19831113](https://x.com/jl19831113) | — |
 | [VRChat bird-feeding mountain cabin world](https://x.com/pichikyo/status/2133142189047976205) | — | — | [@pichikyo](https://x.com/pichikyo) | — |
+| [Monaco Grand Prix F1 racing game](https://x.com/diegocabezas01/status/2135722843497521456) | — | — | [@diegocabezas01](https://x.com/diegocabezas01) | — |
 | [Playable game world from Kyoto snow video](https://x.com/uncledoomer/status/2131909712530534890) | — | — | [@uncledoomer](https://x.com/uncledoomer) | — |
 | [F1 racing game](https://x.com/ameeetgaikwad/status/2132552883430146392) | — | — | [@ameeetgaikwad](https://x.com/ameeetgaikwad) | — |
 | [Unreal Engine game built with MCP](https://x.com/_MaxBlade/status/2132199481839956478) | — | — | [@_MaxBlade](https://x.com/_MaxBlade) | — |
@@ -367,6 +380,7 @@
 | [GTA-style game set in Guadalajara](https://x.com/elcerebrohabla/status/2132638573346374078) | — | Claude | [@elcerebrohabla](https://x.com/elcerebrohabla) | — |
 | [Anime running browser game](https://x.com/AmirMushich/status/2135098699131068844) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [High-speed mech combat game](https://x.com/kiyoshi_shin/status/2134072256787857428) | — | — | [@kiyoshi_shin](https://x.com/kiyoshi_shin) | — |
+| [Playable Back to the Future DeLorean scene](https://x.com/parazar/status/2135781807849091310) | — | — | [@parazar](https://x.com/parazar) | — |
 | [GTA-style playable browser game](https://x.com/DeryaTR_/status/2133738658809229687) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Dragon Ball Z inspired 3D fighting game](https://x.com/ZryMiller/status/2131918853018144772) | — | — | [@ZryMiller](https://x.com/ZryMiller) | — |
 | [Japanese night street drift game](https://x.com/Gooslyy/status/2135360005301752268) | — | — | [@Gooslyy](https://x.com/Gooslyy) | — |
@@ -379,6 +393,7 @@
 | [OVERSLOP roguelike FPS browser game](https://x.com/nater02/status/2132513214852456497) | — | — | [@nater02](https://x.com/nater02) | — |
 | [Open-world cat simulator game](https://x.com/BLCNYY/status/2131511491702518091) | — | — | [@BLCNYY](https://x.com/BLCNYY) | — |
 | [6v6 robot shooter game Foundry Shift](https://x.com/VraserX/status/2131466276329455851) | — | GPT-6.2 / GPT-6 | [@VraserX](https://x.com/VraserX) | — |
+| [Single-file HTML 3D horror game](https://x.com/TokenGremlin/status/2135579015964434896) | — | — | [@TokenGremlin](https://x.com/TokenGremlin) | — |
 | [Total Codex strategy and action game demo](https://x.com/xingbugengming/status/2131595275332690014) | — | — | [@xingbugengming](https://x.com/xingbugengming) | — |
 | [AAA game mechanics prototype](https://x.com/RyanSael/status/2133404000167104769) | — | — | [@RyanSael](https://x.com/RyanSael) | — |
 | [Sword-collecting boss battle web game](https://x.com/EmuOne1/status/2133235123357368693) | — | — | [@EmuOne1](https://x.com/EmuOne1) | — |
@@ -394,6 +409,7 @@
 | [Mecha shooting game mode with FPS/3rd toggle](https://x.com/kiyoshi_shin/status/2133584862632456519) | — | — | [@kiyoshi_shin](https://x.com/kiyoshi_shin) | — |
 | [Online exploration and social MMO with sky islands](https://x.com/Izkimar/status/2133266698325147948) | — | — | [@Izkimar](https://x.com/Izkimar) | — |
 | [South African EV racing game Volt Rush: Pulse](https://x.com/DistinctLee/status/2131724303699730654) | — | — | [@DistinctLee](https://x.com/DistinctLee) | — |
+| [Multiplayer Minecraft-style game in Unreal Engine 5](https://x.com/vinicortezart/status/2135753467842998612) | — | Claude | [@vinicortezart](https://x.com/vinicortezart) | — |
 | [Soulslike game inspired by tweet](https://x.com/TylerNishida/status/2131522865308860463) | — | — | [@TylerNishida](https://x.com/TylerNishida) | — |
 | [Video game built in two days](https://x.com/rektober/status/2132385231814467755) | — | — | [@rektober](https://x.com/rektober) | — |
 | [Offline 64-bot combat game](https://x.com/Lilium_Earhart/status/2132163310116294827) | — | — | [@Lilium_Earhart](https://x.com/Lilium_Earhart) | — |
@@ -407,6 +423,7 @@
 | [Platformer with moving-only visible platforms](https://x.com/Akeit0_/status/2131710377281085946) | — | — | [@Akeit0_](https://x.com/Akeit0_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131710377281085946) |
 | [RPG car racing game](https://x.com/DeryaTR_/status/2131878174145528269) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Soulslike pirate boss custom attack](https://x.com/Arm4x/status/2133991271727243366) | — | — | [@Arm4x](https://x.com/Arm4x) | — |
+| [Snow map for wingsuit game](https://x.com/jankrom123/status/2135901082672934990) | — | — | [@jankrom123](https://x.com/jankrom123) | — |
 | [Speedboat vertical water wall game](https://x.com/superalesha/status/2132651330653372839) | — | — | [@superalesha](https://x.com/superalesha) | — |
 | [GTA Korea open-world game](https://x.com/arrakis_ai/status/2132414341999894940) | — | — | [@arrakis_ai](https://x.com/arrakis_ai) | — |
 | [Mountain road sports car driving game](https://x.com/Thiagorguez/status/2135327202501599579) | — | — | [@Thiagorguez](https://x.com/Thiagorguez) | — |
@@ -417,7 +434,9 @@
 | [Golden Gate Bridge earthquake escape game](https://x.com/diegocabezas01/status/2134998822648459507) | — | — | [@diegocabezas01](https://x.com/diegocabezas01) | — |
 | [Browser game with Tripo-made vehicles](https://x.com/N1njaCodex/status/2132913851645784268) | — | — | [@N1njaCodex](https://x.com/N1njaCodex) | — |
 | [Steampunk sky whale browser game](https://x.com/korodesign/status/2134173701348499938) | — | — | [@korodesign](https://x.com/korodesign) | — |
+| [3D wingsuit game](https://x.com/Octoberry/status/2135735102432809039) | — | Claude | [@Octoberry](https://x.com/Octoberry) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135735102432809039) |
 | [Low-dopamine farming simulator game](https://x.com/DanielZambrini/status/2132628939176620431) | — | — | [@DanielZambrini](https://x.com/DanielZambrini) | — |
+| [Command & Conquer style RTS game](https://x.com/iamlukethedev/status/2135594481810649430) | — | — | [@iamlukethedev](https://x.com/iamlukethedev) | — |
 | [Playable alien ecosystem game demo](https://x.com/Alex_Vainshtein/status/2133254424969764956) | — | — | [@Alex_Vainshtein](https://x.com/Alex_Vainshtein) | — |
 | [Multiplayer browser exploration world over hills and pond](https://x.com/aunnieonchain/status/2133845092217540702) | — | — | [@aunnieonchain](https://x.com/aunnieonchain) | — |
 | [Anime girl style aerial combat game](https://x.com/CUZ_GGO/status/2133505783396700632) | — | — | [@CUZ_GGO](https://x.com/CUZ_GGO) | — |
@@ -481,6 +500,7 @@
 | [3D motorcycle combat racing game](https://x.com/vib3coded/status/2134344330038968534) | — | — | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134344330038968534) |
 | [Earth-scale open-world browser game](https://x.com/talkaboutdesign/status/2133362132188385775) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | — |
 | [GardenAI game](https://x.com/tjaichamp/status/2131977241634771217) | — | — | [@tjaichamp](https://x.com/tjaichamp) | — |
+| [Civil War field hospital surgery game](https://x.com/boneGPT/status/2135562238664831365) | — | — | [@boneGPT](https://x.com/boneGPT) | — |
 | [3v3 street basketball game](https://x.com/yunuskakkuk/status/2134314213212643329) | — | — | [@yunuskakkuk](https://x.com/yunuskakkuk) | — |
 | [San Francisco skate simulator](https://x.com/dimapyanov/status/2131903891814207958) | — | — | [@dimapyanov](https://x.com/dimapyanov) | — |
 | [Naruto-inspired destructible jutsu game](https://x.com/andyautomates/status/2134520338373300403) | — | — | [@andyautomates](https://x.com/andyautomates) | — |
@@ -489,6 +509,7 @@
 | [3D endless runner with fox on dragon](https://x.com/ivanainai/status/2133662422581772337) | — | — | [@ivanainai](https://x.com/ivanainai) | — |
 | [Custom rhythm game generated from user song](https://x.com/super_bonochin/status/2132293557210009828) | — | — | [@super_bonochin](https://x.com/super_bonochin) | — |
 | [Uncharted Waters remake game demo](https://x.com/lylovefree/status/2134740037682258426) | — | — | [@lylovefree](https://x.com/lylovefree) | — |
+| [Snowboarding game with custom C++ and Metal engine](https://x.com/ethanplusai/status/2135755670200762853) | — | Claude | [@ethanplusai](https://x.com/ethanplusai) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135755670200762853) |
 | [Motion simulation game](https://x.com/bijanbowen/status/2132069626901389783) | — | — | [@bijanbowen](https://x.com/bijanbowen) | — |
 | [Game character with jumping and swimming](https://x.com/Dimillian/status/2132844886642626676) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [Indie game protagonist and plaza UI update](https://x.com/cutercircle1/status/2133327801466204339) | — | — | [@cutercircle1](https://x.com/cutercircle1) | — |

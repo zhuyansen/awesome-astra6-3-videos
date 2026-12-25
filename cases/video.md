@@ -1,6 +1,6 @@
 # Video editing
 
-196 works, 15 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+198 works, 15 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -100,6 +100,7 @@
 | [KSW 12 fight highlights edit](https://x.com/promptowy/status/2131501797529244063) | — | — | [@promptowy](https://x.com/promptowy) | — |
 | [Real estate promotional video](https://x.com/mohmdsaqallah/status/2131541909906555385) | — | — | [@mohmdsaqallah](https://x.com/mohmdsaqallah) | — |
 | [AI video editing benchmark test](https://x.com/dashiAIxz/status/2131761705030164640) | — | Gemini | [@dashiAIxz](https://x.com/dashiAIxz) | — |
+| [Counter-Strike montage edited with music](https://x.com/ChambelLourenco/status/2135819139432214801) | — | — | [@ChambelLourenco](https://x.com/ChambelLourenco) | — |
 | [Fantasy RPG boss battle CapCut video](https://x.com/Prince1253432/status/2131977696431558746) | — | — | [@Prince1253432](https://x.com/Prince1253432) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131977696431558746) |
 | [Voice-controlled DaVinci Resolve video edit](https://x.com/MattiHaapoja/status/2132611360156450989) | — | — | [@MattiHaapoja](https://x.com/MattiHaapoja) | — |
 | [Boxing match tactical analysis overlays](https://x.com/4_Ben_Media/status/2132965596656504992) | — | — | [@4_Ben_Media](https://x.com/4_Ben_Media) | — |
@@ -175,6 +176,7 @@
 | [Tactical analysis of Liam Paro fights](https://x.com/4_Ben_Media/status/2133746081657737220) | — | — | [@4_Ben_Media](https://x.com/4_Ben_Media) | — |
 | [Dario Amodei video edit](https://x.com/imjustnewatai/status/2131689732363170281) | — | — | [@imjustnewatai](https://x.com/imjustnewatai) | — |
 | [Singularity and e/acc video edit](https://x.com/1337isnot1337/status/2131622011835154889) | — | — | [@1337isnot1337](https://x.com/1337isnot1337) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131622011835154889) |
+| [Selfie video edit comparison](https://x.com/ogabezim/status/2135585532491042982) | — | Claude | [@ogabezim](https://x.com/ogabezim) | — |
 | [Custom VFX added to hand video clip](https://x.com/shedoesai/status/2133667895481888869) | — | — | [@shedoesai](https://x.com/shedoesai) | — |
 | [Absurdist video with Subway Surfers split-screen](https://x.com/NickADobos/status/2131582561059271162) | — | — | [@NickADobos](https://x.com/NickADobos) | — |
 | [AI-edited video showcase](https://x.com/Khendjer_/status/2131687188450730026) | — | — | [@Khendjer_](https://x.com/Khendjer_) | — |

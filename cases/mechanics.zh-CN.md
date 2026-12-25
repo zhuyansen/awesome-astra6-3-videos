@@ -1,6 +1,6 @@
 # 机械原理
 
-共 31 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 32 个作品，其中 9 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | [法拉利 458 Italia V8 发动机建造](https://x.com/Melothemyth777/status/2131670599596650608) | — | — | [@Melothemyth777](https://x.com/Melothemyth777) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131670599596650608) |
 | [高密度多层 PCB 电路板设计](https://x.com/Kellyv_ai/status/2131740127005483303) | — | GPT-6.2 / GPT-6 | [@Kellyv_ai](https://x.com/Kellyv_ai) | — |
 | [刘谦魔术原理解析](https://x.com/lixf888/status/2132465601356709994) | — | — | [@lixf888](https://x.com/lixf888) | — |
+| [纯代码生成的 3D 仿生机械手](https://x.com/carverfomo/status/2135772196307960020) | — | — | [@carverfomo](https://x.com/carverfomo) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135772196307960020) |
 | [机械机关原理解说视频](https://x.com/halu18/status/2131657072538521805) | — | — | [@halu18](https://x.com/halu18) | — |
 | [V8 发动机内部构造动画](https://x.com/whothefukboris/status/2134405204267176212) | — | — | [@whothefukboris](https://x.com/whothefukboris) | — |
 | [充电钻工作原理交互演示](https://x.com/ali_nojoumi/status/2131749091768189081) | — | — | [@ali_nojoumi](https://x.com/ali_nojoumi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131749091768189081) |

@@ -1,6 +1,6 @@
 # Websites & UI
 
-146 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+150 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -89,6 +89,7 @@
 | [Interactive children's book about vegetables](https://x.com/thebuggeddev/status/2132882665468784984) | — | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [One-shot presentation slide deck](https://x.com/uchita_success/status/2131624860703154478) | — | — | [@uchita_success](https://x.com/uchita_success) | — |
 | [Interactive 2000-piece jigsaw puzzle solver app](https://x.com/piotrparzyszek_/status/2133244004821012509) | — | — | [@piotrparzyszek_](https://x.com/piotrparzyszek_) | — |
+| [Side-by-side coding output comparison](https://x.com/payalpixel/status/2135579638135136259) | — | Claude | [@payalpixel](https://x.com/payalpixel) | — |
 | [Forest parallax HTML website](https://x.com/nayuengin/status/2131488846974210187) | — | — | [@nayuengin](https://x.com/nayuengin) | — |
 | [Reader app interface and performance polish](https://x.com/vista8/status/2134854428717203799) | — | — | [@vista8](https://x.com/vista8) | — |
 | [3D parallax web effect](https://x.com/heyyashd/status/2132109515151868208) | — | — | [@heyyashd](https://x.com/heyyashd) | — |
@@ -97,6 +98,7 @@
 | [One-shot affiliate marketing webpage](https://x.com/fuckscales/status/2132183300810899641) | — | — | [@fuckscales](https://x.com/fuckscales) | — |
 | [Luxury ad style animated websites](https://x.com/viktoroddy/status/2133195266119594305) | — | — | [@viktoroddy](https://x.com/viktoroddy) | — |
 | [3D-printable musical spinner and photo reader](https://x.com/_musecase/status/2131980448288952541) | — | Claude, Gemini, GPT-6.2 / GPT-6, Grok, Meta Muse | [@_musecase](https://x.com/_musecase) | — |
+| [Website turning profile pictures into liquid glass](https://x.com/mhknft/status/2135724323386392596) | — | — | [@mhknft](https://x.com/mhknft) | — |
 | [Code-generated orchestra music engine](https://x.com/petergostev/status/2134710739394814026) | — | — | [@petergostev](https://x.com/petergostev) | — |
 | [YouTube Live overlay showing commenter icons](https://x.com/nkjzm/status/2132116115879067962) | — | — | [@nkjzm](https://x.com/nkjzm) | — |
 | [Perch Notch landing page](https://x.com/buildwithkar/status/2131767229339615527) | — | — | [@buildwithkar](https://x.com/buildwithkar) | — |
@@ -104,6 +106,8 @@
 | [Website design task](https://x.com/blueemi99/status/2135467568651809060) | — | Claude | [@blueemi99](https://x.com/blueemi99) | — |
 | [Project built in 41 minutes](https://x.com/dvkexbt/status/2134950720533410088) | — | — | [@dvkexbt](https://x.com/dvkexbt) | — |
 | [Video 3D depth scan and tracking tool](https://x.com/AmirMushich/status/2131752179845546132) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
+| [Interactive cone pendant light product page](https://x.com/darianevezhyna/status/2135732154625847326) | — | Claude, Gemini | [@darianevezhyna](https://x.com/darianevezhyna) | — |
+| [Weight-controlled animated typography tool](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Interactive 3D luxury nails and watches showcase](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Real-time lip-reading captioning app](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
 | [Virtual guitar learning app](https://x.com/dvnrsn/status/2133603700577083640) | — | — | [@dvnrsn](https://x.com/dvnrsn) | — |

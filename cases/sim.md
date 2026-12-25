@@ -1,6 +1,6 @@
 # Simulations
 
-80 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+82 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [The Siege of Carthage](https://x.com/cbot_build/status/2131515350026260753) | — | — | [@cbot_build](https://x.com/cbot_build) | — |
 | [Realistic ocean ecosystem simulator](https://x.com/pter/status/2131511624758669562) | — | — | [@pter](https://x.com/pter) | — |
 | [Legal agent bench geometric visualization](https://x.com/nikogrupen/status/2132318090809709028) | — | — | [@nikogrupen](https://x.com/nikogrupen) | — |
+| [Walt Disney World monorail network simulator](https://x.com/Brianelvio/status/2135701793556332568) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [Bathroom splash and toilet design simulation](https://x.com/amin_postik/status/2134667855945752897) | — | — | [@amin_postik](https://x.com/amin_postik) | — |
 | [Tailfin browser flight simulator](https://x.com/gofelixpy/status/2132500262023799267) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
 | [Robot pianist RL simulation](https://x.com/wengmister/status/2132000448815190220) | — | — | [@wengmister](https://x.com/wengmister) | — |
@@ -27,6 +28,7 @@
 | [Walt Disney World monorail network simulation](https://x.com/Brianelvio/status/2134057442258358292) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [Iowa vs. Tennessee game simulation animation](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133230186883609075) |
 | [Artificial life simulation in pure code](https://x.com/gokayfem/status/2131840435026821544) | — | — | [@gokayfem](https://x.com/gokayfem) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131840435026821544) |
+| [Star Wars galaxy flight simulator](https://x.com/PBarbaste/status/2135787619485147520) | — | Claude | [@PBarbaste](https://x.com/PBarbaste) | — |
 | [3D model train simulator in garage](https://x.com/MatthewBerman/status/2131479836329963803) | — | — | [@MatthewBerman](https://x.com/MatthewBerman) | — |
 | [Overnight driving simulator](https://x.com/wsn0672/status/2132361712733171934) | — | — | [@wsn0672](https://x.com/wsn0672) | — |
 | [Horse racing trajectory and speed analysis](https://x.com/Widekozo/status/2132462858474840420) | — | — | [@Widekozo](https://x.com/Widekozo) | — |

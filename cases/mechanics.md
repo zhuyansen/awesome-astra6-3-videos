@@ -1,6 +1,6 @@
 # Machines & cutaways
 
-31 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+32 works, 9 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | [Ferrari 458 Italia V8 engine build](https://x.com/Melothemyth777/status/2131670599596650608) | — | — | [@Melothemyth777](https://x.com/Melothemyth777) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131670599596650608) |
 | [High-density multi-layer PCB layout](https://x.com/Kellyv_ai/status/2131740127005483303) | — | GPT-6.2 / GPT-6 | [@Kellyv_ai](https://x.com/Kellyv_ai) | — |
 | [Liu Qian magic trick breakdown](https://x.com/lixf888/status/2132465601356709994) | — | — | [@lixf888](https://x.com/lixf888) | — |
+| [Code-generated 3D humanoid robotic hand](https://x.com/carverfomo/status/2135772196307960020) | — | — | [@carverfomo](https://x.com/carverfomo) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135772196307960020) |
 | [Mechanical gimmick explanation video](https://x.com/halu18/status/2131657072538521805) | — | — | [@halu18](https://x.com/halu18) | — |
 | [Animated V8 engine cutaway](https://x.com/whothefukboris/status/2134405204267176212) | — | — | [@whothefukboris](https://x.com/whothefukboris) | — |
 | [How a cordless drill works](https://x.com/ali_nojoumi/status/2131749091768189081) | — | — | [@ali_nojoumi](https://x.com/ali_nojoumi) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131749091768189081) |

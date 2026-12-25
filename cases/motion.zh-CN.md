@@ -1,6 +1,6 @@
 # 动画与动效
 
-共 531 个作品，其中 109 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 543 个作品，其中 112 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -61,6 +61,7 @@
 | [纯代码生成的 45 秒频道开场动画](https://x.com/UniverseIce/status/2131608810326483133) | — | — | [@UniverseIce](https://x.com/UniverseIce) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131608810326483133) |
 | [配乐动画作品《Refraction》](https://x.com/super_bonochin/status/2132058894684065960) | — | — | [@super_bonochin](https://x.com/super_bonochin) | — |
 | [三体水滴摧毁人类太空舰队短片](https://x.com/bai_kang14431/status/2131725052747931925) | — | — | [@bai_kang14431](https://x.com/bai_kang14431) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131725052747931925) |
+| [纯代码渲染的利威尔战吉克动画](https://x.com/filicroval/status/2135846393105285501) | — | — | [@filicroval](https://x.com/filicroval) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135846393105285501) |
 | [居中标志快切宣传短片](https://x.com/aiwithaj_/status/2134638735837065489) | — | — | [@aiwithaj_](https://x.com/aiwithaj_) | — |
 | [两版模型单轮提示词输出对比](https://x.com/j4kcdq/status/2132081812608626897) | — | Claude | [@j4kcdq](https://x.com/j4kcdq) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132081812608626897) |
 | [单个 GLSL 着色器绘制的莱昂纳多肖像](https://x.com/gokayfem/status/2132541014644576368) | — | — | [@gokayfem](https://x.com/gokayfem) | — |
@@ -169,6 +170,7 @@
 | [游戏科普动画视频](https://x.com/7777chu/status/2131985732130709581) | — | — | [@7777chu](https://x.com/7777chu) | — |
 | [2012 奥运羽毛球男单决赛第一视角](https://x.com/iamai_omni/status/2135306796411822277) | — | — | [@iamai_omni](https://x.com/iamai_omni) | — |
 | [埃隆·马斯克 49 年人生 90 秒浓缩动画](https://x.com/Edison1HQ/status/2132244380706640220) | — | — | [@Edison1HQ](https://x.com/Edison1HQ) | — |
+| [无畏契约击杀片段的 Blender 3D 追踪](https://x.com/BrainezVisuals/status/2135630059574550810) | — | — | [@BrainezVisuals](https://x.com/BrainezVisuals) | — |
 | [代码生成音效的迷你食物角色动画](https://x.com/itsmarinasid/status/2134588847249899954) | — | — | [@itsmarinasid](https://x.com/itsmarinasid) | — |
 | [纯代码制作的科幻短片《隔壁有海》](https://x.com/gengdaJ/status/2131622534596718738) | — | — | [@gengdaJ](https://x.com/gengdaJ) | — |
 | [暂停即消失的动态视觉错觉马](https://x.com/imjustnewatai/status/2131731541588070517) | — | — | [@imjustnewatai](https://x.com/imjustnewatai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131731541588070517) |
@@ -201,6 +203,7 @@
 | [纯代码剪辑的音乐视频](https://x.com/midori_tatsuta/status/2132086464129446262) | — | Claude | [@midori_tatsuta](https://x.com/midori_tatsuta) | — |
 | [制冷设备厂工业机械宣传片](https://x.com/Elleelledu/status/2134988850334413020) | — | — | [@Elleelledu](https://x.com/Elleelledu) | — |
 | [电视节目风格字幕与动画演出库](https://x.com/kazumarudrive/status/2133839936277155899) | — | — | [@kazumarudrive](https://x.com/kazumarudrive) | — |
+| [带有电影剪辑感的剑气特效](https://x.com/dken_w/status/2135675624895525310) | — | — | [@dken_w](https://x.com/dken_w) | — |
 | [纯粒子动画短片](https://x.com/krypto_wurfel/status/2132154712849842522) | — | — | [@krypto_wurfel](https://x.com/krypto_wurfel) | — |
 | [Getir 配送服务动态广告](https://x.com/ErenAILab/status/2134702965206196560) | — | — | [@ErenAILab](https://x.com/ErenAILab) | — |
 | [哥布林与闪电战士 Blender 动画](https://x.com/defimeron/status/2132590341232509145) | — | — | [@defimeron](https://x.com/defimeron) | — |
@@ -280,6 +283,7 @@
 | [撕裂拼图复原动画](https://x.com/UniverseIce/status/2133026629505184036) | — | — | [@UniverseIce](https://x.com/UniverseIce) | — |
 | [江西赣州城市宣传片](https://x.com/RohoQinAI/status/2131951744305545410) | — | — | [@RohoQinAI](https://x.com/RohoQinAI) | — |
 | [基于 Blender 与 FFmpeg 的纯代码导演级短片](https://x.com/Astronaut_1216/status/2132313654175645906) | — | — | [@Astronaut_1216](https://x.com/Astronaut_1216) | — |
+| [松鼠视角下的森林世界短片](https://x.com/DanielZambrini/status/2135553235389727179) | — | Claude | [@DanielZambrini](https://x.com/DanielZambrini) | — |
 | [高层建筑内装设计逐线绘制动画](https://x.com/fp_yosuke/status/2133837709160722576) | — | — | [@fp_yosuke](https://x.com/fp_yosuke) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133837709160722576) |
 | [结合 Blender 与编程制作的完整 MV](https://x.com/ai_imayui/status/2132309350534242569) | Max | — | [@ai_imayui](https://x.com/ai_imayui) | — |
 | [恶搞 Levent Alpoge 的数学视频](https://x.com/lfgist/status/2132443345679155358) | — | — | [@lfgist](https://x.com/lfgist) | — |
@@ -316,6 +320,7 @@
 | [动态图形视频](https://x.com/LexnLin/status/2132597714261098644) | — | — | [@LexnLin](https://x.com/LexnLin) | — |
 | [内蒙古宣传片](https://x.com/binghe/status/2132097700296610300) | — | Claude | [@binghe](https://x.com/binghe) | — |
 | [代码驱动动画](https://x.com/ChrisGPT/status/2133861027964174520) | — | — | [@ChrisGPT](https://x.com/ChrisGPT) | — |
+| [纯代码动态图形自我介绍动画](https://x.com/chetaslua/status/2135695988090355800) | — | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [虚构品牌发布动态图形视频](https://x.com/JamesC_Alpha/status/2133957911059509753) | — | — | [@JamesC_Alpha](https://x.com/JamesC_Alpha) | — |
 | [水主题魔性短视频](https://x.com/pleometric/status/2131516183631495586) | — | — | [@pleometric](https://x.com/pleometric) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131516183631495586) |
 | [Three.js 程序化生成科幻短片](https://x.com/RezAIT00/status/2131537596882825381) | — | — | [@RezAIT00](https://x.com/RezAIT00) | — |
@@ -413,6 +418,7 @@
 | [大宋人间放榜主题纯代码动画](https://x.com/routeking_/status/2134137841466868156) | — | — | [@routeking_](https://x.com/routeking_) | — |
 | [关于外包思考的动画短片](https://x.com/SyntheticBeef/status/2131742955312730260) | — | — | [@SyntheticBeef](https://x.com/SyntheticBeef) | — |
 | [实时 3D 科幻座舱与导弹闪避交互动画](https://x.com/aidoga_lab/status/2134475285362016728) | — | — | [@aidoga_lab](https://x.com/aidoga_lab) | — |
+| [基于着色器与 3D 面部几何的视频重打光](https://x.com/_vztu/status/2135835354079129958) | — | — | [@_vztu](https://x.com/_vztu) | — |
 | [开屏孔雀动画](https://x.com/SahilPanhotra/status/2132788501112619502) | Max | DeepSeek | [@SahilPanhotra](https://x.com/SahilPanhotra) | — |
 | [船只陆运下水金角湾历史动画](https://x.com/ceyhuntokgezer/status/2131804782759383116) | — | — | [@ceyhuntokgezer](https://x.com/ceyhuntokgezer) | — |
 | [可重定向的 3D 游戏角色动作](https://x.com/kevin_t_ngo/status/2134521729766887537) | — | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134521729766887537) |
@@ -433,12 +439,14 @@
 | [树木生长动画](https://x.com/icreatelife/status/2131786153502138770) | — | — | [@icreatelife](https://x.com/icreatelife) | — |
 | [Windows XP 与拨号上网怀旧短片](https://x.com/amirhossein693/status/2131745367762842043) | — | — | [@amirhossein693](https://x.com/amirhossein693) | — |
 | [动态轮廓感知奔马代码动画](https://x.com/kloss_xyz/status/2131917480549634217) | — | — | [@kloss_xyz](https://x.com/kloss_xyz) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131917480549634217) |
+| [雪中高架桥蒸汽火车动画短片](https://x.com/charliejhills/status/2135755252200825019) | — | Claude | [@charliejhills](https://x.com/charliejhills) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135755252200825019) |
 | [搞怪风格动画实验](https://x.com/noahsolomon/status/2131624390706225449) | — | — | [@noahsolomon](https://x.com/noahsolomon) | — |
 | [FORMA·声音的形状](https://x.com/guanmo_ai/status/2131925823531950403) | — | — | [@guanmo_ai](https://x.com/guanmo_ai) | — |
 | [19 组角色移动动画](https://x.com/r4nM4_64/status/2132358272950870320) | — | — | [@r4nM4_64](https://x.com/r4nM4_64) | — |
 | [未使用视频生成 AI 的编程动画](https://x.com/kawasho_web/status/2132041674436350110) | — | — | [@kawasho_web](https://x.com/kawasho_web) | — |
 | [健身应用动作演示动画数据集](https://x.com/husamql3/status/2132521231396262338) | — | — | [@husamql3](https://x.com/husamql3) | — |
 | [免疫学故事动画短片](https://x.com/DeryaTR_/status/2132157662540304864) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
+| [用代码把四张静态图片变成动画短片](https://x.com/RoundtableSpace/status/2135650365890572549) | — | Claude | [@RoundtableSpace](https://x.com/RoundtableSpace) | — |
 | [短篇卡通动画电影](https://x.com/Abdullah_Ops1/status/2132738429402116256) | — | — | [@Abdullah_Ops1](https://x.com/Abdullah_Ops1) | — |
 | [Apple Watch 圆点表盘发布动画](https://x.com/victornunez/status/2133978245078896941) | — | — | [@victornunez](https://x.com/victornunez) | — |
 | [动态背景片头动画](https://x.com/yamzeight/status/2132118628820513043) | — | — | [@yamzeight](https://x.com/yamzeight) | — |
@@ -452,8 +460,10 @@
 | [梦幻音乐同步视觉动画](https://x.com/julianallchin/status/2133631618464325744) | — | — | [@julianallchin](https://x.com/julianallchin) | — |
 | [根据握笔动作与声音还原画外涂鸦轨迹](https://x.com/Masimo_Blue/status/2134097634289766760) | — | — | [@Masimo_Blue](https://x.com/Masimo_Blue) | — |
 | [原创 AI 歌曲 MV 动画](https://x.com/tokimeki3mg2/status/2132443036106027412) | — | — | [@tokimeki3mg2](https://x.com/tokimeki3mg2) | — |
+| [六个角色中只让吃草莓的反省的动画](https://x.com/marichaadaisuki/status/2135691614668648608) | — | MiniMax | [@marichaadaisuki](https://x.com/marichaadaisuki) | — |
 | [3D 火柴人动感短片](https://x.com/CrazyKaomei/status/2135201323985588418) | — | — | [@CrazyKaomei](https://x.com/CrazyKaomei) | — |
 | [Wird 古兰经应用宣传视频](https://x.com/HDR74/status/2132218854436643048) | — | — | [@HDR74](https://x.com/HDR74) | — |
+| [恶搞风格的ニコ动式音乐视频](https://x.com/vexsrol/status/2135677508569969103) | — | Claude | [@vexsrol](https://x.com/vexsrol) | — |
 | [Blender 制作的后室短片](https://x.com/HauntedAI/status/2132259573218123982) | — | — | [@HauntedAI](https://x.com/HauntedAI) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132259573218123982) |
 | [保护开源 AI 主题演示](https://x.com/BasedTorba/status/2131495222588706823) | — | — | [@BasedTorba](https://x.com/BasedTorba) | — |
 | [代码驱动的动态图形短片](https://x.com/LexnLin/status/2134044552264822937) | — | — | [@LexnLin](https://x.com/LexnLin) | — |
@@ -465,6 +475,7 @@
 | [极度夸张混乱的 AI 风格短片](https://x.com/justalexoki/status/2131879405341524323) | — | — | [@justalexoki](https://x.com/justalexoki) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131879405341524323) |
 | [角色歌词 MV 动画](https://x.com/rascal8023/status/2131959400462180772) | — | — | [@rascal8023](https://x.com/rascal8023) | — |
 | [开源机器人电路板工具链 3D 动画演示](https://x.com/0xKapri/status/2132248309305852127) | — | — | [@0xKapri](https://x.com/0xKapri) | — |
+| [沙丘风格短片《Cinder》](https://x.com/dustinhollywood/status/2135639587670147251) | — | — | [@dustinhollywood](https://x.com/dustinhollywood) | — |
 | [代码生成的歌词动态 MV](https://x.com/akakuma0219/status/2132079815230619677) | — | — | [@akakuma0219](https://x.com/akakuma0219) | — |
 | [音 MAD 混剪短片](https://x.com/amiicir/status/2132806409087828361) | — | — | [@amiicir](https://x.com/amiicir) | — |
 | [德黑兰猫之城 C++动画](https://x.com/MatinSenPai/status/2134363823691981145) | — | — | [@MatinSenPai](https://x.com/MatinSenPai) | — |
@@ -511,6 +522,7 @@
 | [滑铁卢 1815 动画演示](https://x.com/shimadauro/status/2131630127075512749) | high | — | [@shimadauro](https://x.com/shimadauro) | — |
 | [Frutiger Aero 风格视频](https://x.com/ratwell/status/2131519813650419865) | — | — | [@ratwell](https://x.com/ratwell) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131519813650419865) |
 | [游戏角色的舞蹈动作与镜头动画](https://x.com/Ethan_qwl/status/2132770919278059773) | — | — | [@Ethan_qwl](https://x.com/Ethan_qwl) | — |
+| [纯代码生成的复古风 F1 电影短片](https://x.com/dvkexbt/status/2135609893508022666) | — | Claude | [@dvkexbt](https://x.com/dvkexbt) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135609893508022666) |
 | [为品牌比赛制作的动态图形短片](https://x.com/dvkexbt/status/2132871301098516926) | — | — | [@dvkexbt](https://x.com/dvkexbt) | — |
 | [雨夜未来都市到云上日出的镜头短片](https://x.com/nayuengin/status/2131481616233193778) | — | — | [@nayuengin](https://x.com/nayuengin) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131481616233193778) |
 | [宣传动态图形视频](https://x.com/ryanzhuuuu/status/2134806659637862882) | — | — | [@ryanzhuuuu](https://x.com/ryanzhuuuu) | — |
