@@ -1,6 +1,6 @@
 # 物理与材质
 
-共 64 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 65 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [不同口径咖啡杯行走洒漏模拟](https://x.com/RDX_arXS/status/2134383453239914805) | — | — | [@RDX_arXS](https://x.com/RDX_arXS) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134383453239914805) |
 | [自建游戏引擎并行生成流体特效](https://x.com/yugen_matuni/status/2132015660586967538) | — | — | [@yugen_matuni](https://x.com/yugen_matuni) | — |
 | [叠衣服物理过程复现](https://x.com/RanCheng10/status/2132391464336527573) | — | Claude | [@RanCheng10](https://x.com/RanCheng10) | — |
+| [可点击交互的 360 度物理响应角色](https://x.com/0x_Taylor/status/2136169233436627378) | — | — | [@0x_Taylor](https://x.com/0x_Taylor) | — |
 | [浏览器 WebGPU 写实水体模拟](https://x.com/chetanankola/status/2132068458120847505) | — | — | [@chetanankola](https://x.com/chetanankola) | — |
 | [浏览器实时河流与水流模拟](https://x.com/rehan_shei/status/2132964165874782597) | — | — | [@rehan_shei](https://x.com/rehan_shei) | — |
 | [Blender 重现新格伦火箭爆炸](https://x.com/jacksonhvisuals/status/2132583559240294737) | — | — | [@jacksonhvisuals](https://x.com/jacksonhvisuals) | — |

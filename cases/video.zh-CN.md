@@ -1,6 +1,6 @@
 # 视频剪辑
 
-共 198 个作品，其中 15 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 201 个作品，其中 15 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -154,6 +154,7 @@
 | [用 F1 引擎和进站声音重制的摇滚旋律](https://x.com/byrdo_metalhead/status/2133653457265434762) | — | — | [@byrdo_metalhead](https://x.com/byrdo_metalhead) | — |
 | [通过 MCP 在 Premiere Pro 中剪辑视频延时](https://x.com/eback_4u/status/2132007725420924960) | — | Claude | [@eback_4u](https://x.com/eback_4u) | — |
 | [一键剪辑的宣传视频](https://x.com/packyM/status/2131756994801414183) | — | — | [@packyM](https://x.com/packyM) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131756994801414183) |
+| [智能体音频工作站编曲与剪辑演示](https://x.com/the_startup_eng/status/2136234484945334504) | — | — | [@the_startup_eng](https://x.com/the_startup_eng) | — |
 | [品牌故事视频剪辑与动效](https://x.com/orenmeetsworld/status/2131862554532319626) | — | — | [@orenmeetsworld](https://x.com/orenmeetsworld) | — |
 | [加了薪资标签和俯视视角的 NBA 回合](https://x.com/setupspawn/status/2132964573624107152) | — | — | [@setupspawn](https://x.com/setupspawn) | — |
 | [基于参考构图的 CapCut 视频剪辑](https://x.com/ivnways/status/2131813872420233505) | — | — | [@ivnways](https://x.com/ivnways) | — |
@@ -167,6 +168,7 @@
 | [带口型同步的偶像风歌曲 MV](https://x.com/nayuengin/status/2131609650802176153) | — | — | [@nayuengin](https://x.com/nayuengin) | — |
 | [为吉他视频配制同步数学摇滚鼓点](https://x.com/iCLJU7znpJ/status/2132006240373064065) | — | — | [@iCLJU7znpJ](https://x.com/iCLJU7znpJ) | — |
 | [剪辑祖母的肉馅饼视频](https://x.com/ben_corde/status/2131519199625568544) | — | Claude | [@ben_corde](https://x.com/ben_corde) | — |
+| [高管天然气培训介绍视频](https://x.com/ndaofary/status/2136246406432030989) | — | — | [@ndaofary](https://x.com/ndaofary) | — |
 | [比特币协议要点总结视频](https://x.com/lylepratt/status/2131874343705538688) | — | — | [@lylepratt](https://x.com/lylepratt) | — |
 | [Hyperborea xQc 风格视频剪辑](https://x.com/samisa_btc/status/2132523037593641215) | — | — | [@samisa_btc](https://x.com/samisa_btc) | — |
 | [三维模型生成与打印过程视频剪辑](https://x.com/Natzke/status/2134452573302354397) | — | — | [@Natzke](https://x.com/Natzke) | — |
@@ -193,6 +195,7 @@
 | [在 Cape 内设计品牌](https://x.com/jrgarciadev/status/2132091788131479729) | — | — | [@jrgarciadev](https://x.com/jrgarciadev) | — |
 | [《Gangsta's Paradise》采样解析视频](https://x.com/byrdo_metalhead/status/2135458990850974008) | — | — | [@byrdo_metalhead](https://x.com/byrdo_metalhead) | — |
 | [AI 动画全曲 MV 剪辑](https://x.com/Project_RionaAI/status/2132458483752772077) | — | — | [@Project_RionaAI](https://x.com/Project_RionaAI) | — |
+| [视频剪辑效果演示](https://x.com/swarajb/status/2135958148137800021) | — | — | [@swarajb](https://x.com/swarajb) | — |
 | [对自制动画做局部修改的演示](https://x.com/hibi_ai__/status/2132762598089339211) | — | — | [@hibi_ai__](https://x.com/hibi_ai__) | — |
 | [科技领袖恶搞视频混剪](https://x.com/riiyaps/status/2133570993260298504) | — | — | [@riiyaps](https://x.com/riiyaps) | — |
 | [前卫快节奏风格视频剪辑](https://x.com/tkisrage/status/2135493760234520634) | — | Claude | [@tkisrage](https://x.com/tkisrage) | — |

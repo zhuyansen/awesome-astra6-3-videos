@@ -1,6 +1,6 @@
 # Websites & UI
 
-150 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+155 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [Chat log viewer in pure JavaScript](https://x.com/dummerspast39/status/2132499026998129105) | — | — | [@dummerspast39](https://x.com/dummerspast39) | — |
 | [Side-by-side model output](https://x.com/Da7_Tech/status/2131495991136178293) | — | Claude | [@Da7_Tech](https://x.com/Da7_Tech) | — |
 | [NBA play analysis interface for Ray Allen shot](https://x.com/0xJeyx/status/2132887792556359762) | — | — | [@0xJeyx](https://x.com/0xJeyx) | — |
+| [Interactive shooting website](https://x.com/allyoutpost/status/2135987654676365455) | — | Claude | [@allyoutpost](https://x.com/allyoutpost) | — |
 | [One-shot creation from three-line prompt](https://x.com/he__ta/status/2131735951580033167) | — | — | [@he__ta](https://x.com/he__ta) | — |
 | [Live2D-style illustration animation studio](https://x.com/de_nier_ai/status/2131746912391041045) | — | — | [@de_nier_ai](https://x.com/de_nier_ai) | — |
 | [Rimowa 3D sticker customizer for Shopify](https://x.com/orenmeetsworld/status/2135149043584295318) | — | — | [@orenmeetsworld](https://x.com/orenmeetsworld) | — |
@@ -23,6 +24,7 @@
 | [FretSight AR guitar jamming app](https://x.com/bilawalsidhu/status/2132140356338593848) | — | — | [@bilawalsidhu](https://x.com/bilawalsidhu) | — |
 | [Airbnb iOS app recreation](https://x.com/Jaytel/status/2131793906920738907) | — | — | [@Jaytel](https://x.com/Jaytel) | — |
 | [Animated company website with changing landscapes](https://x.com/SuguruKun_ai/status/2132303018859397300) | — | — | [@SuguruKun_ai](https://x.com/SuguruKun_ai) | — |
+| [Virtual desktop app for AR glasses](https://x.com/mysterymoid/status/2136019594099777977) | — | — | [@mysterymoid](https://x.com/mysterymoid) | — |
 | [Voice-controlled iPad home automation app](https://x.com/jarradgrigg/status/2132039077658853573) | — | — | [@jarradgrigg](https://x.com/jarradgrigg) | — |
 | [Website built from the SHRINCs spec](https://x.com/Rob1Ham/status/2132937950270800255) | — | — | [@Rob1Ham](https://x.com/Rob1Ham) | — |
 | [3D mode for DrawFlat app](https://x.com/SwedPaul/status/2132078496767992076) | — | — | [@SwedPaul](https://x.com/SwedPaul) | — |
@@ -46,6 +48,7 @@
 | [Two-hour autonomous coding session output](https://x.com/SeungheonO/status/2132182868814160202) | — | — | [@SeungheonO](https://x.com/SeungheonO) | — |
 | [Single image with interactive lighting and physics](https://x.com/guruten2012/status/2131495624386506797) | — | — | [@guruten2012](https://x.com/guruten2012) | — |
 | [Earth horizon seen from space](https://x.com/jaredpalmer/status/2131558535834345569) | — | — | [@jaredpalmer](https://x.com/jaredpalmer) | — |
+| [Studio lighting website](https://x.com/williamzxng/status/2136133430761214103) | — | — | [@williamzxng](https://x.com/williamzxng) | — |
 | [Interactive math tutoring app with geometry animations](https://x.com/Xiemaimai610/status/2134637443471270279) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
 | [Product onboarding UI redesigns](https://x.com/turingou/status/2131681384272142726) | — | — | [@turingou](https://x.com/turingou) | — |
 | [Dynamic storefronts with live product data](https://x.com/gilgNYC/status/2132684149387346016) | — | — | [@gilgNYC](https://x.com/gilgNYC) | — |
@@ -78,6 +81,7 @@
 | [Music ear-training and practice app](https://x.com/naooon68/status/2132518890920087613) | — | — | [@naooon68](https://x.com/naooon68) | — |
 | [Interactive face gaze animation from a single image](https://x.com/ibushi_maru/status/2134140573712003493) | — | — | [@ibushi_maru](https://x.com/ibushi_maru) | — |
 | [Binary-only scientific calculator app](https://x.com/nicbstme/status/2134041262596751472) | — | — | [@nicbstme](https://x.com/nicbstme) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134041262596751472) |
+| [Financial terminal dashboard](https://x.com/DeFiTracer/status/2136192986014695536) | — | — | [@DeFiTracer](https://x.com/DeFiTracer) | — |
 | [NBA prop scanner with live pace re-ranking](https://x.com/Tymaschoff/status/2132947777952874577) | — | — | [@Tymaschoff](https://x.com/Tymaschoff) | — |
 | [Sports data dashboard built with Underdog data](https://x.com/Nostroah/status/2131824625067733149) | — | — | [@Nostroah](https://x.com/Nostroah) | — |
 | [Browser DJ mixer with reactive crowd](https://x.com/shw1nm/status/2134355955471319251) | — | — | [@shw1nm](https://x.com/shw1nm) | — |
@@ -150,6 +154,7 @@
 | [Infinite micrographics generator app](https://x.com/jshguo/status/2131664817752559923) | — | — | [@jshguo](https://x.com/jshguo) | — |
 | [Octopath-style custom character creator](https://x.com/That1AiGuy/status/2134321410965131464) | — | Claude | [@That1AiGuy](https://x.com/That1AiGuy) | — |
 | [Desktop hero design across eight design tools](https://x.com/jrgarciadev/status/2135098075790373042) | high | — | [@jrgarciadev](https://x.com/jrgarciadev) | — |
+| [Bezier landing page](https://x.com/akivisualz/status/2136239506609066314) | — | — | [@akivisualz](https://x.com/akivisualz) | — |
 | [Monocode v2 UI charms](https://x.com/nikolay_dp/status/2131668615720308921) | — | — | [@nikolay_dp](https://x.com/nikolay_dp) | — |
 | [Aesthetic widgets app Nostala](https://x.com/rahulbhadoriiya/status/2131833957394305249) | — | Claude | [@rahulbhadoriiya](https://x.com/rahulbhadoriiya) | — |
 | [Pure-code UI design comparison](https://x.com/vikktorrrre/status/2135358567465013699) | — | Claude | [@vikktorrrre](https://x.com/vikktorrrre) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135358567465013699) |

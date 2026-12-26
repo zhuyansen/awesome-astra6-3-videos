@@ -1,6 +1,6 @@
 # Video editing
 
-198 works, 15 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+201 works, 15 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -154,6 +154,7 @@
 | [F1 engine and pit stop sounds music remake](https://x.com/byrdo_metalhead/status/2133653457265434762) | — | — | [@byrdo_metalhead](https://x.com/byrdo_metalhead) | — |
 | [Premiere Pro video editing via MCP time-lapse](https://x.com/eback_4u/status/2132007725420924960) | — | Claude | [@eback_4u](https://x.com/eback_4u) | — |
 | [One-shot hype video edit](https://x.com/packyM/status/2131756994801414183) | — | — | [@packyM](https://x.com/packyM) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131756994801414183) |
+| [Agent-first DAW beat and edited demo video](https://x.com/the_startup_eng/status/2136234484945334504) | — | — | [@the_startup_eng](https://x.com/the_startup_eng) | — |
 | [Brand lore video edit and graphics](https://x.com/orenmeetsworld/status/2131862554532319626) | — | — | [@orenmeetsworld](https://x.com/orenmeetsworld) | — |
 | [NBA play with salary overlays and overhead view](https://x.com/setupspawn/status/2132964573624107152) | — | — | [@setupspawn](https://x.com/setupspawn) | — |
 | [CapCut video edit guided by reference framing](https://x.com/ivnways/status/2131813872420233505) | — | — | [@ivnways](https://x.com/ivnways) | — |
@@ -167,6 +168,7 @@
 | [Idol song music video with lip sync](https://x.com/nayuengin/status/2131609650802176153) | — | — | [@nayuengin](https://x.com/nayuengin) | — |
 | [Math rock drum track synced to guitar video](https://x.com/iCLJU7znpJ/status/2132006240373064065) | — | — | [@iCLJU7znpJ](https://x.com/iCLJU7znpJ) | — |
 | [Edited video of grandmother's empanadas](https://x.com/ben_corde/status/2131519199625568544) | — | Claude | [@ben_corde](https://x.com/ben_corde) | — |
+| [Natural gas executive training presentation video](https://x.com/ndaofary/status/2136246406432030989) | — | — | [@ndaofary](https://x.com/ndaofary) | — |
 | [Bitcoin protocol TLDR explainer video](https://x.com/lylepratt/status/2131874343705538688) | — | — | [@lylepratt](https://x.com/lylepratt) | — |
 | [Hyperborea xQc video edit](https://x.com/samisa_btc/status/2132523037593641215) | — | — | [@samisa_btc](https://x.com/samisa_btc) | — |
 | [3D printing workflow and STL reveal video edit](https://x.com/Natzke/status/2134452573302354397) | — | — | [@Natzke](https://x.com/Natzke) | — |
@@ -193,6 +195,7 @@
 | [Brand design inside Cape](https://x.com/jrgarciadev/status/2132091788131479729) | — | — | [@jrgarciadev](https://x.com/jrgarciadev) | — |
 | [Gangsta's Paradise sample breakdown](https://x.com/byrdo_metalhead/status/2135458990850974008) | — | — | [@byrdo_metalhead](https://x.com/byrdo_metalhead) | — |
 | [Full anime music video edit](https://x.com/Project_RionaAI/status/2132458483752772077) | — | — | [@Project_RionaAI](https://x.com/Project_RionaAI) | — |
+| [Video editing demonstration](https://x.com/swarajb/status/2135958148137800021) | — | — | [@swarajb](https://x.com/swarajb) | — |
 | [Partial video edits on own anime clip](https://x.com/hibi_ai__/status/2132762598089339211) | — | — | [@hibi_ai__](https://x.com/hibi_ai__) | — |
 | [Tech leaders parody video edit](https://x.com/riiyaps/status/2133570993260298504) | — | — | [@riiyaps](https://x.com/riiyaps) | — |
 | [Avant-garde fast-paced video edit](https://x.com/tkisrage/status/2135493760234520634) | — | Claude | [@tkisrage](https://x.com/tkisrage) | — |

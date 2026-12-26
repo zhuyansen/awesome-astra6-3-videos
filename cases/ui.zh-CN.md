@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 150 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 155 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [纯 JavaScript 聊天记录查看器](https://x.com/dummerspast39/status/2132499026998129105) | — | — | [@dummerspast39](https://x.com/dummerspast39) | — |
 | [双模型生成效果对比](https://x.com/Da7_Tech/status/2131495991136178293) | — | Claude | [@Da7_Tech](https://x.com/Da7_Tech) | — |
 | [雷阿伦三分球 NBA 战术分析界面](https://x.com/0xJeyx/status/2132887792556359762) | — | — | [@0xJeyx](https://x.com/0xJeyx) | — |
+| [互动射击网页](https://x.com/allyoutpost/status/2135987654676365455) | — | Claude | [@allyoutpost](https://x.com/allyoutpost) | — |
 | [三行提示词一次生成的作品](https://x.com/he__ta/status/2131735951580033167) | — | — | [@he__ta](https://x.com/he__ta) | — |
 | [类 Live2D 插画动画制作工作室](https://x.com/de_nier_ai/status/2131746912391041045) | — | — | [@de_nier_ai](https://x.com/de_nier_ai) | — |
 | [Rimowa 行李箱 3D 贴纸定制网页应用](https://x.com/orenmeetsworld/status/2135149043584295318) | — | — | [@orenmeetsworld](https://x.com/orenmeetsworld) | — |
@@ -23,6 +24,7 @@
 | [FretSight 增强现实吉他即兴伴奏应用](https://x.com/bilawalsidhu/status/2132140356338593848) | — | — | [@bilawalsidhu](https://x.com/bilawalsidhu) | — |
 | [Airbnb iOS 应用界面复刻](https://x.com/Jaytel/status/2131793906920738907) | — | — | [@Jaytel](https://x.com/Jaytel) | — |
 | [带有变换风景动画的公司官网](https://x.com/SuguruKun_ai/status/2132303018859397300) | — | — | [@SuguruKun_ai](https://x.com/SuguruKun_ai) | — |
+| [AR 眼镜虚拟桌面应用](https://x.com/mysterymoid/status/2136019594099777977) | — | — | [@mysterymoid](https://x.com/mysterymoid) | — |
 | [支持语音控制的 iPad 智能家居控制应用](https://x.com/jarradgrigg/status/2132039077658853573) | — | — | [@jarradgrigg](https://x.com/jarradgrigg) | — |
 | [按 SHRINCs 规范生成的网站](https://x.com/Rob1Ham/status/2132937950270800255) | — | — | [@Rob1Ham](https://x.com/Rob1Ham) | — |
 | [DrawFlat 应用的 3D 模式](https://x.com/SwedPaul/status/2132078496767992076) | — | — | [@SwedPaul](https://x.com/SwedPaul) | — |
@@ -46,6 +48,7 @@
 | [两小时自主运行生成作品](https://x.com/SeungheonO/status/2132182868814160202) | — | — | [@SeungheonO](https://x.com/SeungheonO) | — |
 | [单张图片的光照与物理交互应用](https://x.com/guruten2012/status/2131495624386506797) | — | — | [@guruten2012](https://x.com/guruten2012) | — |
 | [地球地平线太空画面](https://x.com/jaredpalmer/status/2131558535834345569) | — | — | [@jaredpalmer](https://x.com/jaredpalmer) | — |
+| [工作室照明网站](https://x.com/williamzxng/status/2136133430761214103) | — | — | [@williamzxng](https://x.com/williamzxng) | — |
 | [中考数学几何动画互动辅导课堂](https://x.com/Xiemaimai610/status/2134637443471270279) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
 | [产品引导界面重制](https://x.com/turingou/status/2131681384272142726) | — | — | [@turingou](https://x.com/turingou) | — |
 | [接入实时商品数据的动态商店页面](https://x.com/gilgNYC/status/2132684149387346016) | — | — | [@gilgNYC](https://x.com/gilgNYC) | — |
@@ -78,6 +81,7 @@
 | [音乐扒带与练习应用](https://x.com/naooon68/status/2132518890920087613) | — | — | [@naooon68](https://x.com/naooon68) | — |
 | [单图拆解驱动的视线追踪动画网页](https://x.com/ibushi_maru/status/2134140573712003493) | — | — | [@ibushi_maru](https://x.com/ibushi_maru) | — |
 | [纯二进制科学计算器应用](https://x.com/nicbstme/status/2134041262596751472) | — | — | [@nicbstme](https://x.com/nicbstme) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134041262596751472) |
+| [金融终端仪表盘](https://x.com/DeFiTracer/status/2136192986014695536) | — | — | [@DeFiTracer](https://x.com/DeFiTracer) | — |
 | [可按比赛节奏实时重排名的 NBA 球员数据扫描器](https://x.com/Tymaschoff/status/2132947777952874577) | — | — | [@Tymaschoff](https://x.com/Tymaschoff) | — |
 | [基于 Underdog 数据的体育数据看板](https://x.com/Nostroah/status/2131824625067733149) | — | — | [@Nostroah](https://x.com/Nostroah) | — |
 | [带互动观众的网页 DJ 混音台](https://x.com/shw1nm/status/2134355955471319251) | — | — | [@shw1nm](https://x.com/shw1nm) | — |
@@ -150,6 +154,7 @@
 | [无限微图形生成应用](https://x.com/jshguo/status/2131664817752559923) | — | — | [@jshguo](https://x.com/jshguo) | — |
 | [歧路旅人风格自定义角色生成器](https://x.com/That1AiGuy/status/2134321410965131464) | — | Claude | [@That1AiGuy](https://x.com/That1AiGuy) | — |
 | [八款设计工具中的桌面首屏设计对比](https://x.com/jrgarciadev/status/2135098075790373042) | high | — | [@jrgarciadev](https://x.com/jrgarciadev) | — |
+| [Bezier 产品着陆页](https://x.com/akivisualz/status/2136239506609066314) | — | — | [@akivisualz](https://x.com/akivisualz) | — |
 | [Monocode v2 界面小挂件](https://x.com/nikolay_dp/status/2131668615720308921) | — | — | [@nikolay_dp](https://x.com/nikolay_dp) | — |
 | [复古美学桌面小组件应用](https://x.com/rahulbhadoriiya/status/2131833957394305249) | — | Claude | [@rahulbhadoriiya](https://x.com/rahulbhadoriiya) | — |
 | [纯代码用户界面设计效果对比](https://x.com/vikktorrrre/status/2135358567465013699) | — | Claude | [@vikktorrrre](https://x.com/vikktorrrre) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135358567465013699) |

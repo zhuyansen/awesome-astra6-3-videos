@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，也叫 Astra 6.3）做的视频：它**写代码**做出来的 3D 场景、动画、游戏、物理模拟，和它**剪出来**的视频。共 **2426** 个，原帖播放都过 5,000，合计 360,191,742 次播放；其中 **301** 个是和 Claude、Gemini 等模型的同题对比，**380** 个附作者公开的提示词（127 条完整提示词）。每天自动更新（最近一次：2026-12-25）。
+X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，也叫 Astra 6.3）做的视频：它**写代码**做出来的 3D 场景、动画、游戏、物理模拟，和它**剪出来**的视频。共 **2471** 个，原帖播放都过 5,000，合计 363,145,097 次播放；其中 **310** 个是和 Claude、Gemini 等模型的同题对比，**385** 个附作者公开的提示词（127 条完整提示词）。每天自动更新（最近一次：2026-12-26）。
 
 在线浏览（点封面去 X 看原视频、提示词一键复制、按题材和对比对象筛选）：**[jasonzhu.ai/zh/prompts/gpt-6-3-astra](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra)**
 
@@ -21,14 +21,14 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
   </tr>
 </table>
 
-[3D 场景](#3d-场景)（796） · [动画与动效](#动画与动效)（543） · [视频剪辑](#视频剪辑)（198） · [游戏](#游戏)（538） · [物理与材质](#物理与材质)（64） · [机械原理](#机械原理)（32） · [模拟系统](#模拟系统)（82） · [网页与界面](#网页与界面)（150） · [矢量绘图](#矢量绘图)（23）
+[3D 场景](#3d-场景)（806） · [动画与动效](#动画与动效)（555） · [视频剪辑](#视频剪辑)（201） · [游戏](#游戏)（548） · [物理与材质](#物理与材质)（65） · [机械原理](#机械原理)（33） · [模拟系统](#模拟系统)（85） · [网页与界面](#网页与界面)（155） · [矢量绘图](#矢量绘图)（23）
 
-- **推理档位**（作者在模型名旁边写了才算，一个帖子写了几个就各算一次）：Max 21 · xhigh 15 · high 13 · medium 2 · low 1
-- **同题对比的对象**：Claude 233 · Gemini 52 · GPT-6.2 / GPT-6 32 · DeepSeek 9 · MiniMax 6 · Grok 5 · Kimi 4 · Qwen 4 · Meta Muse 1
+- **推理档位**（作者在模型名旁边写了才算，一个帖子写了几个就各算一次）：Max 22 · xhigh 16 · high 14 · medium 2 · low 1
+- **同题对比的对象**：Claude 240 · Gemini 54 · GPT-6.2 / GPT-6 32 · DeepSeek 9 · MiniMax 6 · Grok 5 · Kimi 4 · Qwen 4 · Meta Muse 1
 
 ## 3D 场景
 
-796 个作品 · [完整清单](cases/scene3d.zh-CN.md)
+806 个作品 · [完整清单](cases/scene3d.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 动画与动效
 
-543 个作品 · [完整清单](cases/motion.zh-CN.md)
+555 个作品 · [完整清单](cases/motion.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 视频剪辑
 
-198 个作品 · [完整清单](cases/video.zh-CN.md)
+201 个作品 · [完整清单](cases/video.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 游戏
 
-538 个作品 · [完整清单](cases/game.zh-CN.md)
+548 个作品 · [完整清单](cases/game.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 物理与材质
 
-64 个作品 · [完整清单](cases/physics.zh-CN.md)
+65 个作品 · [完整清单](cases/physics.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -103,22 +103,22 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 机械原理
 
-32 个作品 · [完整清单](cases/mechanics.zh-CN.md)
+33 个作品 · [完整清单](cases/mechanics.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [法拉利 458 Italia V8 发动机建造](https://x.com/Melothemyth777/status/2131670599596650608) | — | — | [@Melothemyth777](https://x.com/Melothemyth777) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131670599596650608) |
+| [仿生机械臂结构](https://x.com/yuriiblanco_/status/2136114962955125219) | — | — | [@yuriiblanco_](https://x.com/yuriiblanco_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136114962955125219) |
 | [纯代码生成的 3D 仿生机械手](https://x.com/carverfomo/status/2135772196307960020) | — | — | [@carverfomo](https://x.com/carverfomo) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135772196307960020) |
 | [充电钻工作原理交互演示](https://x.com/ali_nojoumi/status/2131749091768189081) | — | — | [@ali_nojoumi](https://x.com/ali_nojoumi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131749091768189081) |
 | [Cybertruck 交互式爆炸视图](https://x.com/DirtyTesLa/status/2131922729628799118) | — | Claude | [@DirtyTesLa](https://x.com/DirtyTesLa) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131922729628799118) |
 | [理查德米勒陀飞轮腕表机械结构](https://x.com/athensxbt/status/2134325367271829713) | — | Claude | [@athensxbt](https://x.com/athensxbt) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134325367271829713) |
 | [法拉利 458 V8 发动机](https://x.com/NaTanail_ohdm/status/2131771968193990992) | — | — | [@NaTanail_ohdm](https://x.com/NaTanail_ohdm) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131771968193990992) |
 | [SpaceX 星舰快速断开臂动画](https://x.com/ThreeDeDaniel/status/2134262710900772937) | — | — | [@ThreeDeDaniel](https://x.com/ThreeDeDaniel) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134262710900772937) |
-| [Blender 中的 iPhone 组装模拟](https://x.com/rahim_mirani/status/2132239966923313416) | — | — | [@rahim_mirani](https://x.com/rahim_mirani) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132239966923313416) |
 
 ## 模拟系统
 
-82 个作品 · [完整清单](cases/sim.zh-CN.md)
+85 个作品 · [完整清单](cases/sim.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 网页与界面
 
-150 个作品 · [完整清单](cases/ui.zh-CN.md)
+155 个作品 · [完整清单](cases/ui.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -163,7 +163,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 收录标准
 
-- 创作者本人的原帖，视频是原帖自带的，原帖播放不低于 5,000（快照 2026-12-25）。只有截图的帖子不收。
+- 创作者本人的原帖，视频是原帖自带的，原帖播放不低于 5,000（快照 2026-12-26）。只有截图的帖子不收。
 - 作者自己写的正文说用了 GPT-6.3 Astra，只在引用别人帖子里提到的不算，Astra 6.3 只做了一小部分的也不算。只收它写代码做出来的东西和它剪的视频；Sora、Veo、Seedance 直接出的片不收。同题对比照收。
 - 推理档位按作者的写法标注。**模型归属以作者自述为准，没有逐条复现。**
 - 提示词只收作者本人公开的：原帖正文、作者自己的回复、回复里的截图、作者给的链接，原文照录。没公开提示词的作品照常收录，提示词一栏留空。

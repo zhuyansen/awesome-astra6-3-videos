@@ -1,9 +1,10 @@
 # Simulations
 
-82 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+85 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [2026 Arima Kinen race pace prediction](https://x.com/ch99688876/status/2136053344099873233) | — | — | [@ch99688876](https://x.com/ch99688876) | — |
 | [Blackjack card prediction simulator](https://x.com/highrollers_xyz/status/2133572606758625764) | — | — | [@highrollers_xyz](https://x.com/highrollers_xyz) | — |
 | [Football match stats and pitch tracking from video](https://x.com/JoaMarrod1/status/2132161164578632078) | — | — | [@JoaMarrod1](https://x.com/JoaMarrod1) | — |
 | [3D UFO encounter reconstruction and simulation](https://x.com/everestchris6/status/2133607093362159773) | — | — | [@everestchris6](https://x.com/everestchris6) | — |
@@ -31,6 +32,7 @@
 | [Star Wars galaxy flight simulator](https://x.com/PBarbaste/status/2135787619485147520) | — | Claude | [@PBarbaste](https://x.com/PBarbaste) | — |
 | [3D model train simulator in garage](https://x.com/MatthewBerman/status/2131479836329963803) | — | — | [@MatthewBerman](https://x.com/MatthewBerman) | — |
 | [Overnight driving simulator](https://x.com/wsn0672/status/2132361712733171934) | — | — | [@wsn0672](https://x.com/wsn0672) | — |
+| [Virtual tour interface](https://x.com/HamidoAI1/status/2136013271920722119) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Horse racing trajectory and speed analysis](https://x.com/Widekozo/status/2132462858474840420) | — | — | [@Widekozo](https://x.com/Widekozo) | — |
 | [Apartment 5 GHz Wi-Fi wave propagation simulation](https://x.com/sammy_capital/status/2134746600165568734) | — | — | [@sammy_capital](https://x.com/sammy_capital) | — |
 | [3D world explorer with real map data](https://x.com/talkaboutdesign/status/2131915898340421743) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131915898340421743) |
@@ -54,6 +56,7 @@
 | [Airplane seat crash safety simulation](https://x.com/offxaii/status/2134653947940134986) | — | — | [@offxaii](https://x.com/offxaii) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134653947940134986) |
 | [Three.js rocket launch simulation](https://x.com/Bhavani_00007/status/2135359578791673967) | — | Claude, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | — |
 | [Industrial digital twin dashboard](https://x.com/leo114119/status/2131581051671859606) | — | — | [@leo114119](https://x.com/leo114119) | — |
+| [Interactive Singapore bus 106 simulator](https://x.com/aldistefanusf/status/2136096331617989022) | — | — | [@aldistefanusf](https://x.com/aldistefanusf) | — |
 | [Buenos Aires 3D public transit simulator](https://x.com/0xBizk/status/2133294157292523657) | — | — | [@0xBizk](https://x.com/0xBizk) | — |
 | [Browser-based URSim robot simulator](https://x.com/neka_nat/status/2132465326906609964) | — | — | [@neka_nat](https://x.com/neka_nat) | — |
 | [Browser-based welding tool path simulation](https://x.com/JulianFried/status/2131577603496837252) | — | — | [@JulianFried](https://x.com/JulianFried) | — |

@@ -1,9 +1,10 @@
 # 模拟系统
 
-共 82 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 85 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [2026 有马纪念赛马走势预测](https://x.com/ch99688876/status/2136053344099873233) | — | — | [@ch99688876](https://x.com/ch99688876) | — |
 | [二十一点发牌预测模拟器](https://x.com/highrollers_xyz/status/2133572606758625764) | — | — | [@highrollers_xyz](https://x.com/highrollers_xyz) | — |
 | [基于足球视频的比赛数据与球场位置追踪](https://x.com/JoaMarrod1/status/2132161164578632078) | — | — | [@JoaMarrod1](https://x.com/JoaMarrod1) | — |
 | [UFO 目击事件 3D 重建与模拟](https://x.com/everestchris6/status/2133607093362159773) | — | — | [@everestchris6](https://x.com/everestchris6) | — |
@@ -31,6 +32,7 @@
 | [星球大战银河飞行模拟器](https://x.com/PBarbaste/status/2135787619485147520) | — | Claude | [@PBarbaste](https://x.com/PBarbaste) | — |
 | [车库里的 3D 模型火车模拟器](https://x.com/MatthewBerman/status/2131479836329963803) | — | — | [@MatthewBerman](https://x.com/MatthewBerman) | — |
 | [通宵制作的驾驶模拟器](https://x.com/wsn0672/status/2132361712733171934) | — | — | [@wsn0672](https://x.com/wsn0672) | — |
+| [虚拟漫游界面](https://x.com/HamidoAI1/status/2136013271920722119) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [赛马轨迹与速度分析](https://x.com/Widekozo/status/2132462858474840420) | — | — | [@Widekozo](https://x.com/Widekozo) | — |
 | [公寓 5GHz 无线信号穿墙传播模拟](https://x.com/sammy_capital/status/2134746600165568734) | — | — | [@sammy_capital](https://x.com/sammy_capital) | — |
 | [基于真实地图的 3D 世界探索模拟](https://x.com/talkaboutdesign/status/2131915898340421743) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131915898340421743) |
@@ -54,6 +56,7 @@
 | [飞机座位碰撞安全模拟](https://x.com/offxaii/status/2134653947940134986) | — | — | [@offxaii](https://x.com/offxaii) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134653947940134986) |
 | [Three.js 火箭发射模拟](https://x.com/Bhavani_00007/status/2135359578791673967) | — | Claude, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | — |
 | [工业数字孪生大屏](https://x.com/leo114119/status/2131581051671859606) | — | — | [@leo114119](https://x.com/leo114119) | — |
+| [新加坡 106 路公交车互动模拟器](https://x.com/aldistefanusf/status/2136096331617989022) | — | — | [@aldistefanusf](https://x.com/aldistefanusf) | — |
 | [布宜诺斯艾利斯 3D 公共交通模拟器](https://x.com/0xBizk/status/2133294157292523657) | — | — | [@0xBizk](https://x.com/0xBizk) | — |
 | [网页版 URSim 机器人模拟器](https://x.com/neka_nat/status/2132465326906609964) | — | — | [@neka_nat](https://x.com/neka_nat) | — |
 | [浏览器端焊接路径模拟](https://x.com/JulianFried/status/2131577603496837252) | — | — | [@JulianFried](https://x.com/JulianFried) | — |

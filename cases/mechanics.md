@@ -1,6 +1,6 @@
 # Machines & cutaways
 
-32 works, 9 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+33 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@
 | [Circuit board layout in KiCad](https://x.com/Michaelskywal/status/2131537854820188383) | — | Claude | [@Michaelskywal](https://x.com/Michaelskywal) | — |
 | [Four-layer USB-C hub PCB at five effort levels](https://x.com/Michaelskywal/status/2134063500330733643) | — | — | [@Michaelskywal](https://x.com/Michaelskywal) | — |
 | [Ferrari 458 Italia V8 engine build](https://x.com/Melothemyth777/status/2131670599596650608) | — | — | [@Melothemyth777](https://x.com/Melothemyth777) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131670599596650608) |
+| [Humanoid robotic arm mechanism](https://x.com/yuriiblanco_/status/2136114962955125219) | — | — | [@yuriiblanco_](https://x.com/yuriiblanco_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136114962955125219) |
 | [High-density multi-layer PCB layout](https://x.com/Kellyv_ai/status/2131740127005483303) | — | GPT-6.2 / GPT-6 | [@Kellyv_ai](https://x.com/Kellyv_ai) | — |
 | [Liu Qian magic trick breakdown](https://x.com/lixf888/status/2132465601356709994) | — | — | [@lixf888](https://x.com/lixf888) | — |
 | [Code-generated 3D humanoid robotic hand](https://x.com/carverfomo/status/2135772196307960020) | — | — | [@carverfomo](https://x.com/carverfomo) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135772196307960020) |

@@ -1,6 +1,6 @@
 # Physics & materials
 
-64 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+65 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [Coffee spill simulation across mug widths](https://x.com/RDX_arXS/status/2134383453239914805) | — | — | [@RDX_arXS](https://x.com/RDX_arXS) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134383453239914805) |
 | [Custom game engine generating fluid VFX](https://x.com/yugen_matuni/status/2132015660586967538) | — | — | [@yugen_matuni](https://x.com/yugen_matuni) | — |
 | [Laundry folding physics reproduction](https://x.com/RanCheng10/status/2132391464336527573) | — | Claude | [@RanCheng10](https://x.com/RanCheng10) | — |
+| [Interactive 360-degree character with click physics](https://x.com/0x_Taylor/status/2136169233436627378) | — | — | [@0x_Taylor](https://x.com/0x_Taylor) | — |
 | [Realistic WebGPU water simulation in browser](https://x.com/chetanankola/status/2132068458120847505) | — | — | [@chetanankola](https://x.com/chetanankola) | — |
 | [Real-time browser river and water simulation](https://x.com/rehan_shei/status/2132964165874782597) | — | — | [@rehan_shei](https://x.com/rehan_shei) | — |
 | [New Glenn rocket explosion Blender recreation](https://x.com/jacksonhvisuals/status/2132583559240294737) | — | — | [@jacksonhvisuals](https://x.com/jacksonhvisuals) | — |
