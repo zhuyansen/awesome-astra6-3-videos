@@ -1,6 +1,6 @@
 # 物理与材质
 
-共 83 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 85 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -82,8 +82,10 @@
 | [交互式湿墨水动态绘画模拟](https://x.com/zavrenn/status/2132558668512264470) | — | — | [@zavrenn](https://x.com/zavrenn) | — |
 | [动力沙物理模拟](https://x.com/ivanfioravanti/status/2131512567596192180) | xhigh | Claude | [@ivanfioravanti](https://x.com/ivanfioravanti) | — |
 | [Three.js 声控裂纹与碎裂雕像](https://x.com/YildizDikme/status/2131815048704057476) | — | — | [@YildizDikme](https://x.com/YildizDikme) | — |
+| [二次元软体物理模拟对比](https://x.com/david_ca6/status/2138751150698442956) | — | Claude | [@david_ca6](https://x.com/david_ca6) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2138751150698442956) |
 | [物理建模吉他、贝斯与鼓组](https://x.com/fuoeba/status/2135744853694918958) | — | — | [@fuoeba](https://x.com/fuoeba) | — |
 | [海浪与浅水光影模拟](https://x.com/georgevibing/status/2134558741496242552) | — | — | [@georgevibing](https://x.com/georgevibing) | — |
 | [随小提琴协奏曲音高飞舞的蝴蝶物理模拟](https://x.com/HomeiMiyashita/status/2136857799279985041) | — | — | [@HomeiMiyashita](https://x.com/HomeiMiyashita) | — |
 | [网球击球球拍弦受力物理模拟](https://x.com/axultan/status/2131517420846424520) | — | — | [@axultan](https://x.com/axultan) | — |
+| [全身骨骼运动引擎](https://x.com/Recob86/status/2138790141108056224) | — | Claude, Gemini | [@Recob86](https://x.com/Recob86) | — |
 | [折叠与揉皱卫生纸受力物理模拟](https://x.com/0xTimQ/status/2135402400685170737) | — | — | [@0xTimQ](https://x.com/0xTimQ) | — |

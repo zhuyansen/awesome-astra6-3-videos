@@ -1,6 +1,6 @@
 # Websites & UI
 
-174 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+175 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@
 | [UI and BI dashboard design](https://x.com/issui_ikeda/status/2131529364982641010) | — | Claude | [@issui_ikeda](https://x.com/issui_ikeda) | — |
 | [Interactive Voice UI](https://x.com/guanmo_ai/status/2132279655222931646) | — | — | [@guanmo_ai](https://x.com/guanmo_ai) | — |
 | [Gen Z finance app UI](https://x.com/freddyfvng/status/2135519407141224744) | — | Claude, Gemini | [@freddyfvng](https://x.com/freddyfvng) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135519407141224744) |
+| [Personal portfolio website](https://x.com/natal1e_c/status/2138475753402761555) | — | — | [@natal1e_c](https://x.com/natal1e_c) | — |
 | [Luxury real estate hero UI with 3D controls](https://x.com/HamidoAI1/status/2132042244148384153) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Project built in 48 hours](https://x.com/RealFedeURU/status/2134952268621615420) | — | — | [@RealFedeURU](https://x.com/RealFedeURU) | — |
 | [Interactive 3D law office tour](https://x.com/HamidoAI1/status/2136550796741222418) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |

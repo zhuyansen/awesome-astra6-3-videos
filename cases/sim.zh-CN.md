@@ -1,6 +1,6 @@
 # 模拟系统
 
-共 105 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 106 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | [金门公园从沙丘变森林的演变](https://x.com/snowmaker/status/2138419057980568034) | — | — | [@snowmaker](https://x.com/snowmaker) | — |
 | [有马纪念赛马模拟](https://x.com/kaityou0514/status/2136793447856214357) | — | — | [@kaityou0514](https://x.com/kaityou0514) | — |
 | [高速公路拥堵与自适应车流模拟](https://x.com/trailorxbt/status/2134633162428809691) | — | — | [@trailorxbt](https://x.com/trailorxbt) | — |
+| [模拟钓鱼](https://x.com/akokoi1/status/2138501505481421224) | — | Grok | [@akokoi1](https://x.com/akokoi1) | — |
 | [迦太基围城战](https://x.com/cbot_build/status/2131515350026260753) | — | — | [@cbot_build](https://x.com/cbot_build) | — |
 | [逼真海洋生态模拟器](https://x.com/pter/status/2131511624758669562) | — | — | [@pter](https://x.com/pter) | — |
 | [2026 年有马纪念赛马走势模拟](https://x.com/ch99688876/status/2136767079466606850) | — | — | [@ch99688876](https://x.com/ch99688876) | — |

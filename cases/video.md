@@ -1,6 +1,6 @@
 # Video editing
 
-217 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+218 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@
 | [Close-view detail reveal video edit](https://x.com/ClaraOnAI/status/2131859663721558394) | — | — | [@ClaraOnAI](https://x.com/ClaraOnAI) | — |
 | [Multi-agent CLI and MCP interface demo video](https://x.com/brackin/status/2134013110071779792) | — | Grok | [@brackin](https://x.com/brackin) | — |
 | [Jensen Huang viral hype video edit](https://x.com/venturetwins/status/2131858940925448696) | — | — | [@venturetwins](https://x.com/venturetwins) | — |
+| [Studio video edited by Astra](https://x.com/rileybrown/status/2138490606544384333) | — | — | [@rileybrown](https://x.com/rileybrown) | — |
 | [OtoMAD audio-video remix edit](https://x.com/reosteldam/status/2131839275226554387) | — | — | [@reosteldam](https://x.com/reosteldam) | — |
 | [Salmon Run gameplay review and edit](https://x.com/studyalot0303/status/2133208996886745310) | — | — | [@studyalot0303](https://x.com/studyalot0303) | — |
 | [Flag football NFL-style highlight edit](https://x.com/toyotamasan/status/2131512331918258258) | — | — | [@toyotamasan](https://x.com/toyotamasan) | — |

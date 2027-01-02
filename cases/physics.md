@@ -1,6 +1,6 @@
 # Physics & materials
 
-83 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+85 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -82,8 +82,10 @@
 | [Interactive wet-ink living painting simulation](https://x.com/zavrenn/status/2132558668512264470) | — | — | [@zavrenn](https://x.com/zavrenn) | — |
 | [Kinetic sand simulation](https://x.com/ivanfioravanti/status/2131512567596192180) | xhigh | Claude | [@ivanfioravanti](https://x.com/ivanfioravanti) | — |
 | [Sound-reactive cracking statue in Three.js](https://x.com/YildizDikme/status/2131815048704057476) | — | — | [@YildizDikme](https://x.com/YildizDikme) | — |
+| [Anime soft-body jiggle physics simulator](https://x.com/david_ca6/status/2138751150698442956) | — | Claude | [@david_ca6](https://x.com/david_ca6) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2138751150698442956) |
 | [Physically modeled guitar, bass, and drums](https://x.com/fuoeba/status/2135744853694918958) | — | — | [@fuoeba](https://x.com/fuoeba) | — |
 | [Ocean wave and shallow water light simulation](https://x.com/georgevibing/status/2134558741496242552) | — | — | [@georgevibing](https://x.com/georgevibing) | — |
 | [Butterfly flight physics synced to violin concerto](https://x.com/HomeiMiyashita/status/2136857799279985041) | — | — | [@HomeiMiyashita](https://x.com/HomeiMiyashita) | — |
 | [Tennis shot string load physics](https://x.com/axultan/status/2131517420846424520) | — | — | [@axultan](https://x.com/axultan) | — |
+| [Full human skeleton motion engine](https://x.com/Recob86/status/2138790141108056224) | — | Claude, Gemini | [@Recob86](https://x.com/Recob86) | — |
 | [Folded vs scrunched toilet paper simulation](https://x.com/0xTimQ/status/2135402400685170737) | — | — | [@0xTimQ](https://x.com/0xTimQ) | — |

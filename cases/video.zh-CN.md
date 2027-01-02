@@ -1,6 +1,6 @@
 # 视频剪辑
 
-共 217 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 218 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@
 | [基于参考画面的特写细节展示剪辑](https://x.com/ClaraOnAI/status/2131859663721558394) | — | — | [@ClaraOnAI](https://x.com/ClaraOnAI) | — |
 | [多智能体 CLI 与 MCP 接口演示视频](https://x.com/brackin/status/2134013110071779792) | — | Grok | [@brackin](https://x.com/brackin) | — |
 | [黄仁勋爆款混剪视频](https://x.com/venturetwins/status/2131858940925448696) | — | — | [@venturetwins](https://x.com/venturetwins) | — |
+| [工作室实拍视频剪辑](https://x.com/rileybrown/status/2138490606544384333) | — | — | [@rileybrown](https://x.com/rileybrown) | — |
 | [音 MAD 鬼畜混剪视频](https://x.com/reosteldam/status/2131839275226554387) | — | — | [@reosteldam](https://x.com/reosteldam) | — |
 | [鲑鱼跑游戏录像评分与剪辑](https://x.com/studyalot0303/status/2133208996886745310) | — | — | [@studyalot0303](https://x.com/studyalot0303) | — |
 | [腰旗橄榄球 NFL 风格集锦剪辑](https://x.com/toyotamasan/status/2131512331918258258) | — | — | [@toyotamasan](https://x.com/toyotamasan) | — |

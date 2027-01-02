@@ -1,6 +1,6 @@
 # Simulations
 
-105 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+106 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | [Golden Gate Park transformation from sand dunes](https://x.com/snowmaker/status/2138419057980568034) | — | — | [@snowmaker](https://x.com/snowmaker) | — |
 | [Arima Kinen horse race simulation](https://x.com/kaityou0514/status/2136793447856214357) | — | — | [@kaityou0514](https://x.com/kaityou0514) | — |
 | [Highway traffic jam and adaptive pacing simulation](https://x.com/trailorxbt/status/2134633162428809691) | — | — | [@trailorxbt](https://x.com/trailorxbt) | — |
+| [Fishing simulation](https://x.com/akokoi1/status/2138501505481421224) | — | Grok | [@akokoi1](https://x.com/akokoi1) | — |
 | [The Siege of Carthage](https://x.com/cbot_build/status/2131515350026260753) | — | — | [@cbot_build](https://x.com/cbot_build) | — |
 | [Realistic ocean ecosystem simulator](https://x.com/pter/status/2131511624758669562) | — | — | [@pter](https://x.com/pter) | — |
 | [2026 Arima Kinen race pace simulation](https://x.com/ch99688876/status/2136767079466606850) | — | — | [@ch99688876](https://x.com/ch99688876) | — |

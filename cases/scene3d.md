@@ -1,6 +1,6 @@
 # 3D scenes
 
-916 works, 155 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+920 works, 155 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -356,6 +356,7 @@
 | [3D house floor plan and painting placement](https://x.com/enginozoren/status/2132224649237078322) | — | — | [@enginozoren](https://x.com/enginozoren) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132224649237078322) |
 | [Kowloon Walled City 3D reconstruction](https://x.com/pourteaux/status/2131530787300180040) | — | — | [@pourteaux](https://x.com/pourteaux) | — |
 | [Interactive 3D reconstructed Berlin apartment](https://x.com/CongrongX/status/2134700348128604425) | — | — | [@CongrongX](https://x.com/CongrongX) | — |
+| [Sydney Harbour NYE fireworks](https://x.com/arena/status/2138691993899553082) | — | Claude, Gemini | [@arena](https://x.com/arena) | — |
 | [Three.js magic spells and arena recreation](https://x.com/BlendiByl/status/2134011732544634880) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [3D recreation of Epang Palace](https://x.com/hungryturbo/status/2133214459690991762) | — | — | [@hungryturbo](https://x.com/hungryturbo) | — |
 | [Interactive 3D Taj Mahal history site](https://x.com/thisiskp_/status/2132196428973842526) | — | — | [@thisiskp_](https://x.com/thisiskp_) | — |
@@ -400,6 +401,7 @@
 | [3D temple recreation](https://x.com/meghanaagnur/status/2132364231676969231) | — | — | [@meghanaagnur](https://x.com/meghanaagnur) | — |
 | [Real-time 3D Noah's Ark exploration](https://x.com/XRXLukePark/status/2131824549230784640) | — | — | [@XRXLukePark](https://x.com/XRXLukePark) | — |
 | [Procedural 3D street scene from concept art](https://x.com/_kzr/status/2133435142341591186) | — | — | [@_kzr](https://x.com/_kzr) | — |
+| [Multi-task coding and 3D scene comparison](https://x.com/devdivygoyal/status/2138805643188596778) | — | Claude, Grok | [@devdivygoyal](https://x.com/devdivygoyal) | — |
 | [Wandering Earth 2 space elevator 3D scene](https://x.com/alin_zone/status/2131943022376231270) | — | — | [@alin_zone](https://x.com/alin_zone) | — |
 | [Pocket watch 3D model comparison](https://x.com/HONRYMODEL/status/2137881339697537252) | — | — | [@HONRYMODEL](https://x.com/HONRYMODEL) | — |
 | [Three.js visual effects addition](https://x.com/norio/status/2131738492812288397) | — | — | [@norio](https://x.com/norio) | — |
@@ -556,6 +558,7 @@
 | [Architectural perspective on a webpage](https://x.com/uncle_render/status/2131707659145658774) | — | — | [@uncle_render](https://x.com/uncle_render) | — |
 | [Blender scene synced to Erik Satie](https://x.com/sound4movement/status/2131475534291083549) | — | — | [@sound4movement](https://x.com/sound4movement) | — |
 | [Realistic human 3D visual in Blender](https://x.com/_itzRami/status/2133915900180832290) | — | — | [@_itzRami](https://x.com/_itzRami) | — |
+| [Blender recreation of OpenAI Ada demo](https://x.com/xikhar/status/2138620300820709806) | — | — | [@xikhar](https://x.com/xikhar) | — |
 | [One-shot Three.js 3D scene](https://x.com/farzyness/status/2131514683064807466) | — | — | [@farzyness](https://x.com/farzyness) | — |
 | [Lombard Street in San Francisco without motels](https://x.com/strimblez/status/2135883645714055305) | — | — | [@strimblez](https://x.com/strimblez) | — |
 | [Steve Jobs Theater 3D recreation](https://x.com/www_val_fr/status/2136115286009110927) | — | — | [@www_val_fr](https://x.com/www_val_fr) | — |
@@ -594,6 +597,7 @@
 | [Anime 3D RPG visual effects](https://x.com/EternalLink3D/status/2131942595605721306) | — | — | [@EternalLink3D](https://x.com/EternalLink3D) | — |
 | [WebGPU GTA VI map viewer with wind simulation](https://x.com/firtoz/status/2132241597643264272) | — | — | [@firtoz](https://x.com/firtoz) | — |
 | [Unity and Blender 3D project](https://x.com/mertcobanov/status/2132568203884659028) | — | — | [@mertcobanov](https://x.com/mertcobanov) | — |
+| [Dynamic sky and thunder weather system](https://x.com/chetanankola/status/2138556116108038447) | — | — | [@chetanankola](https://x.com/chetanankola) | — |
 | [Blender 3D model from store reference photos](https://x.com/maxt3chno/status/2133337236150370397) | — | — | [@maxt3chno](https://x.com/maxt3chno) | — |
 | [3D character modeling, rigging, and animation](https://x.com/saschkaunseld/status/2135492242555224416) | — | — | [@saschkaunseld](https://x.com/saschkaunseld) | — |
 | [Real-time ocean wave rendering scene](https://x.com/cfenghub/status/2133708570353106972) | — | — | [@cfenghub](https://x.com/cfenghub) | — |

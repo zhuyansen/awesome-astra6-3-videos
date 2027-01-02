@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 916 个作品，其中 155 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 920 个作品，其中 155 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -356,6 +356,7 @@
 | [3D 房屋平面图与挂画布局](https://x.com/enginozoren/status/2132224649237078322) | — | — | [@enginozoren](https://x.com/enginozoren) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132224649237078322) |
 | [九龙城寨 3D 场景重建](https://x.com/pourteaux/status/2131530787300180040) | — | — | [@pourteaux](https://x.com/pourteaux) | — |
 | [可交互的三维重建柏林公寓场景](https://x.com/CongrongX/status/2134700348128604425) | — | — | [@CongrongX](https://x.com/CongrongX) | — |
+| [悉尼港跨年烟花秀](https://x.com/arena/status/2138691993899553082) | — | Claude, Gemini | [@arena](https://x.com/arena) | — |
 | [Three.js 魔法特效与竞技场场景复刻](https://x.com/BlendiByl/status/2134011732544634880) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [阿房宫三维场景还原](https://x.com/hungryturbo/status/2133214459690991762) | — | — | [@hungryturbo](https://x.com/hungryturbo) | — |
 | [交互式 3D 泰姬陵历史网站](https://x.com/thisiskp_/status/2132196428973842526) | — | — | [@thisiskp_](https://x.com/thisiskp_) | — |
@@ -400,6 +401,7 @@
 | [3D 寺庙建筑复原](https://x.com/meghanaagnur/status/2132364231676969231) | — | — | [@meghanaagnur](https://x.com/meghanaagnur) | — |
 | [实时 3D 诺亚方舟探索场景](https://x.com/XRXLukePark/status/2131824549230784640) | — | — | [@XRXLukePark](https://x.com/XRXLukePark) | — |
 | [基于概念图的程序化 3D 街道场景](https://x.com/_kzr/status/2133435142341591186) | — | — | [@_kzr](https://x.com/_kzr) | — |
+| [多任务编程与 3D 场景对比测试](https://x.com/devdivygoyal/status/2138805643188596778) | — | Claude, Grok | [@devdivygoyal](https://x.com/devdivygoyal) | — |
 | [《流浪地球 2》太空电梯三维场景重建](https://x.com/alin_zone/status/2131943022376231270) | — | — | [@alin_zone](https://x.com/alin_zone) | — |
 | [怀表 3D 模型对比](https://x.com/HONRYMODEL/status/2137881339697537252) | — | — | [@HONRYMODEL](https://x.com/HONRYMODEL) | — |
 | [Three.js 视觉特效追加演示](https://x.com/norio/status/2131738492812288397) | — | — | [@norio](https://x.com/norio) | — |
@@ -556,6 +558,7 @@
 | [网页端建筑透视展示](https://x.com/uncle_render/status/2131707659145658774) | — | — | [@uncle_render](https://x.com/uncle_render) | — |
 | [配合萨蒂音乐的 Blender 3D 场景](https://x.com/sound4movement/status/2131475534291083549) | — | — | [@sound4movement](https://x.com/sound4movement) | — |
 | [Blender 写实人物三维视觉效果](https://x.com/_itzRami/status/2133915900180832290) | — | — | [@_itzRami](https://x.com/_itzRami) | — |
+| [Blender 代码复刻 OpenAI Ada 演示](https://x.com/xikhar/status/2138620300820709806) | — | — | [@xikhar](https://x.com/xikhar) | — |
 | [单次生成的 Three.js 3D 场景](https://x.com/farzyness/status/2131514683064807466) | — | — | [@farzyness](https://x.com/farzyness) | — |
 | [无汽车旅馆版旧金山九曲花街场景](https://x.com/strimblez/status/2135883645714055305) | — | — | [@strimblez](https://x.com/strimblez) | — |
 | [史蒂夫·乔布斯剧院 3D 场景还原](https://x.com/www_val_fr/status/2136115286009110927) | — | — | [@www_val_fr](https://x.com/www_val_fr) | — |
@@ -594,6 +597,7 @@
 | [动漫风 3D RPG 视觉特效](https://x.com/EternalLink3D/status/2131942595605721306) | — | — | [@EternalLink3D](https://x.com/EternalLink3D) | — |
 | [带风力模拟的 WebGPU 版 GTA6 地图浏览器](https://x.com/firtoz/status/2132241597643264272) | — | — | [@firtoz](https://x.com/firtoz) | — |
 | [Unity 与 Blender 3D 作品](https://x.com/mertcobanov/status/2132568203884659028) | — | — | [@mertcobanov](https://x.com/mertcobanov) | — |
+| [动态天空与雷暴天气系统](https://x.com/chetanankola/status/2138556116108038447) | — | — | [@chetanankola](https://x.com/chetanankola) | — |
 | [根据商店参考图制作的 Blender 三维模型](https://x.com/maxt3chno/status/2133337236150370397) | — | — | [@maxt3chno](https://x.com/maxt3chno) | — |
 | [三维角色建模、绑定与动画](https://x.com/saschkaunseld/status/2135492242555224416) | — | — | [@saschkaunseld](https://x.com/saschkaunseld) | — |
 | [实时渲染海浪三维场景](https://x.com/cfenghub/status/2133708570353106972) | — | — | [@cfenghub](https://x.com/cfenghub) | — |

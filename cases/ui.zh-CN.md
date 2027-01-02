@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 174 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 175 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@
 | [UI 与商业智能看板设计](https://x.com/issui_ikeda/status/2131529364982641010) | — | Claude | [@issui_ikeda](https://x.com/issui_ikeda) | — |
 | [交互式语音界面](https://x.com/guanmo_ai/status/2132279655222931646) | — | — | [@guanmo_ai](https://x.com/guanmo_ai) | — |
 | [面向 Z 世代的理财应用界面](https://x.com/freddyfvng/status/2135519407141224744) | — | Claude, Gemini | [@freddyfvng](https://x.com/freddyfvng) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135519407141224744) |
+| [个人作品集网站](https://x.com/natal1e_c/status/2138475753402761555) | — | — | [@natal1e_c](https://x.com/natal1e_c) | — |
 | [带 3D 控制的奢华房产网页首屏](https://x.com/HamidoAI1/status/2132042244148384153) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [48 小时完成的项目](https://x.com/RealFedeURU/status/2134952268621615420) | — | — | [@RealFedeURU](https://x.com/RealFedeURU) | — |
 | [交互式 3D 律师事务所导览](https://x.com/HamidoAI1/status/2136550796741222418) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
